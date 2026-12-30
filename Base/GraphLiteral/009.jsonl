@@ -1,0 +1,493 @@
+{"key": "2689015182", "hash": 2689015182, "en": "cannot use,, controller invalid", "zh": "cannot use,, controller invalid"}
+{"key": "3844868431", "hash": 3844868431, "en": "cannot use,, could not determine mutagen amount in inv", "zh": "cannot use,, could not determine mutagen amount in inv"}
+{"key": "1611515460", "hash": 1611515460, "en": "cannot use,, could not determine needed mutagen amount", "zh": "cannot use,, could not determine needed mutagen amount"}
+{"key": "1799158494", "hash": 1799158494, "en": "cannot use,, strider invalid in blueprint used", "zh": "cannot use,, strider invalid in blueprint used"}
+{"key": "409249041", "hash": 409249041, "en": "cant use cause theres not enough mutagen", "zh": "cant use cause theres not enough mutagen"}
+{"key": "2357133825", "hash": 2357133825, "en": "cast Failed to PlayerPawn: Damage Cause >> ", "zh": "cast Failed to PlayerPawn: Damage Cause >> "}
+{"key": "1304596086", "hash": 1304596086, "en": "cast SUCCESS to PlayerPawn: Damage Cause >> ", "zh": "cast SUCCESS to PlayerPawn: Damage Cause >> "}
+{"key": "1810259298", "hash": 1810259298, "en": "cast fail", "zh": "cast fail"}
+{"key": "670765693", "hash": 670765693, "en": "cast true", "zh": "cast true"}
+{"key": "1733329901", "hash": 1733329901, "en": "ce EndSlate", "zh": "ce EndSlate"}
+{"key": "1099110926", "hash": 1099110926, "en": "ce UpdateWorldEndDayTime ", "zh": "ce UpdateWorldEndDayTime "}
+{"key": "3647312883", "hash": 3647312883, "en": "change chest attachment to ", "zh": "change chest attachment to "}
+{"key": "4162125006", "hash": 4162125006, "en": "change head attachment to ", "zh": "change head attachment to "}
+{"key": "1982180637", "hash": 1982180637, "en": "changed state to ", "zh": "changed state to "}
+{"key": "1929960858", "hash": 1929960858, "en": "cheat ce PlayEndCinematic", "zh": "cheat ce PlayEndCinematic"}
+{"key": "2830160765", "hash": 2830160765, "en": "cheat ce TestAscend 0", "zh": "cheat ce TestAscend 0"}
+{"key": "1291847797", "hash": 1291847797, "en": "cheat fly", "zh": "cheat fly"}
+{"key": "4077195172", "hash": 4077195172, "en": "cheat spi -4511 19677 -208709 0 0", "zh": "cheat spi -4511 19677 -208709 0 0"}
+{"key": "2864914938", "hash": 2864914938, "en": "cheat spi 72876 -68021 486364 83.30 -5.31", "zh": "cheat spi 72876 -68021 486364 83.30 -5.31"}
+{"key": "2816110737", "hash": 2816110737, "en": "checkEnablers", "zh": "checkEnablers"}
+{"key": "3355605498", "hash": 3355605498, "en": "clamped", "zh": "clamped"}
+{"key": "2838455477", "hash": 2838455477, "en": "clearing impact locations with count ", "zh": "clearing impact locations with count "}
+{"key": "2116133998", "hash": 2116133998, "en": "climb", "zh": "climb"}
+{"key": "397700955", "hash": 397700955, "en": "climb={climb}, enforcer={enforcer}, result={result}", "zh": "climb={climb}, enforcer={enforcer}, result={result}"}
+{"key": "574855839", "hash": 574855839, "en": "climbing picks", "zh": "climbing picks"}
+{"key": "1710889518", "hash": 1710889518, "en": "close", "zh": "关闭"}
+{"key": "3715512174", "hash": 3715512174, "en": "color", "zh": "color"}
+{"key": "2762114612", "hash": 2762114612, "en": "colorName", "zh": "colorName"}
+{"key": "1230933528", "hash": 1230933528, "en": "completed: glitches ", "zh": "completed: glitches "}
+{"key": "4082722309", "hash": 4082722309, "en": "console", "zh": "console"}
+{"key": "3358246552", "hash": 3358246552, "en": "constantly rotate", "zh": "constantly rotate"}
+{"key": "2093079001", "hash": 2093079001, "en": "controller invalid", "zh": "controller invalid"}
+{"key": "1618354401", "hash": 1618354401, "en": "cost", "zh": "cost"}
+{"key": "604043199", "hash": 604043199, "en": "could not obtain explorer note info", "zh": "could not obtain explorer note info"}
+{"key": "3549727569", "hash": 3549727569, "en": "couldnt give armor for some reason", "zh": "couldnt give armor for some reason"}
+{"key": "463257216", "hash": 463257216, "en": "courageRoarMessage", "zh": "courageRoarMessage"}
+{"key": "4082063396", "hash": 4082063396, "en": "creature", "zh": "creature"}
+{"key": "27234164", "hash": 27234164, "en": "cur", "zh": "cur"}
+{"key": "2237254496", "hash": 2237254496, "en": "cur_health", "zh": "cur_health"}
+{"key": "1872263742", "hash": 1872263742, "en": "curr", "zh": "curr"}
+{"key": "1512780080", "hash": 1512780080, "en": "current", "zh": "current"}
+{"key": "2243663877", "hash": 2243663877, "en": "current clientside index ", "zh": "current clientside index "}
+{"key": "1270252427", "hash": 1270252427, "en": "current point name :", "zh": "current point name :"}
+{"key": "4242376775", "hash": 4242376775, "en": "currentMode", "zh": "currentMode"}
+{"key": "1493637912", "hash": 1493637912, "en": "current_dot", "zh": "current_dot"}
+{"key": "1813340015", "hash": 1813340015, "en": "curve ", "zh": "curve "}
+{"key": "1775709715", "hash": 1775709715, "en": "custint", "zh": "custint"}
+{"key": "2499854152", "hash": 2499854152, "en": "d", "zh": "d"}
+{"key": "2444353046", "hash": 2444353046, "en": "d ", "zh": "d "}
+{"key": "2322994271", "hash": 2322994271, "en": "damage scale ", "zh": "damage scale "}
+{"key": "4205946687", "hash": 4205946687, "en": "damaged", "zh": "damaged"}
+{"key": "2465054660", "hash": 2465054660, "en": "damp", "zh": "damp"}
+{"key": "213298494", "hash": 213298494, "en": "deactivate", "zh": "deactivate"}
+{"key": "1524070824", "hash": 1524070824, "en": "deactivate cause no more vailid dinos", "zh": "deactivate cause no more vailid dinos"}
+{"key": "25589928", "hash": 25589928, "en": "deactivate on weapon fire", "zh": "deactivate on weapon fire"}
+{"key": "4017994748", "hash": 4017994748, "en": "deactivated", "zh": "deactivated"}
+{"key": "2834366028", "hash": 2834366028, "en": "deactivated from damage", "zh": "deactivated from damage"}
+{"key": "1799292054", "hash": 1799292054, "en": "deactivated on attack 2", "zh": "deactivated on attack 2"}
+{"key": "3440493351", "hash": 3440493351, "en": "didnt count: was an under net shot", "zh": "didnt count: was an under net shot"}
+{"key": "303335696", "hash": 303335696, "en": "dino", "zh": "dino"}
+{"key": "1776647326", "hash": 1776647326, "en": "dinoVal", "zh": "dinoVal"}
+{"key": "992215523", "hash": 992215523, "en": "dinos", "zh": "恐龙"}
+{"key": "1578320543", "hash": 1578320543, "en": "dir", "zh": "dir"}
+{"key": "4163369665", "hash": 4163369665, "en": "disable dodge", "zh": "disable dodge"}
+{"key": "347062036", "hash": 347062036, "en": "disableland", "zh": "disableland"}
+{"key": "3850047645", "hash": 3850047645, "en": "dist     ", "zh": "dist     "}
+{"key": "3181308872", "hash": 3181308872, "en": "dmg", "zh": "dmg"}
+{"key": "3810468000", "hash": 3810468000, "en": "dmgtype", "zh": "dmgtype"}
+{"key": "2725349691", "hash": 2725349691, "en": "do attack ", "zh": "do attack "}
+{"key": "690500181", "hash": 690500181, "en": "dodge buff", "zh": "dodge buff"}
+{"key": "1129211955", "hash": 1129211955, "en": "doesnt has collision", "zh": "doesnt has collision"}
+{"key": "203597580", "hash": 203597580, "en": "dont reverse", "zh": "dont reverse"}
+{"key": "3172406468", "hash": 3172406468, "en": "dot", "zh": "dot"}
+{"key": "767350829", "hash": 767350829, "en": "e", "zh": "e"}
+{"key": "1562107528", "hash": 1562107528, "en": "e ", "zh": "e "}
+{"key": "40538702", "hash": 40538702, "en": "early end Big Spacebar Leap", "zh": "early end Big Spacebar Leap"}
+{"key": "2426878024", "hash": 2426878024, "en": "end histop iset velocity", "zh": "end histop iset velocity"}
+{"key": "140203521", "hash": 140203521, "en": "end point location ", "zh": "end point location "}
+{"key": "3771012852", "hash": 3771012852, "en": "enforcer", "zh": "执行者"}
+{"key": "1745087758", "hash": 1745087758, "en": "error: could not find next explorer note to unlock", "zh": "error: could not find next explorer note to unlock"}
+{"key": "371009289", "hash": 371009289, "en": "error: fish count required per player is not set", "zh": "error: fish count required per player is not set"}
+{"key": "1000391850", "hash": 1000391850, "en": "error: fish weight required per player is not set", "zh": "error: fish weight required per player is not set"}
+{"key": "4292706839", "hash": 4292706839, "en": "error: please set \"required min total fish\" or change success requirements", "zh": "error: please set \"required min total fish\" or change success requirements"}
+{"key": "3642643349", "hash": 3642643349, "en": "error: please set \"required min total random scale\" or change success requirements", "zh": "error: please set \"required min total random scale\" or change success requirements"}
+{"key": "3018082383", "hash": 3018082383, "en": "escort", "zh": "escort"}
+{"key": "1162244779", "hash": 1162244779, "en": "evt", "zh": "evt"}
+{"key": "3169341927", "hash": 3169341927, "en": "explorer note index manager cast fail", "zh": "explorer note index manager cast fail"}
+{"key": "2402863255", "hash": 2402863255, "en": "extend {0} {1}", "zh": "extend {0} {1}"}
+{"key": "1057585091", "hash": 1057585091, "en": "f", "zh": "f"}
+{"key": "3549747563", "hash": 3549747563, "en": "f ", "zh": "f "}
+{"key": "4084284073", "hash": 4084284073, "en": "failed TimerToPreventUnderNetShots, probably under net shot", "zh": "failed TimerToPreventUnderNetShots, probably under net shot"}
+{"key": "3936844546", "hash": 3936844546, "en": "failed onshot has started trick detection", "zh": "failed onshot has started trick detection"}
+{"key": "1900015228", "hash": 1900015228, "en": "failed to get target, retying later", "zh": "failed to get target, retying later"}
+{"key": "2491415933", "hash": 2491415933, "en": "failed to give player explorer note: client check failed", "zh": "failed to give player explorer note: client check failed"}
+{"key": "695441595", "hash": 695441595, "en": "failed to give player explorer note: explorernoteindexmanager cast fail", "zh": "failed to give player explorer note: explorernoteindexmanager cast fail"}
+{"key": "2177813323", "hash": 2177813323, "en": "failed to give player explorer note: shooterplayer controller cast fail", "zh": "failed to give player explorer note: shooterplayer controller cast fail"}
+{"key": "917926151", "hash": 917926151, "en": "failed to give player explorer note::no explorer note index found", "zh": "failed to give player explorer note::no explorer note index found"}
+{"key": "816077464", "hash": 816077464, "en": "false", "zh": "false"}
+{"key": "4078841577", "hash": 4078841577, "en": "fast", "zh": "fast"}
+{"key": "1755891155", "hash": 1755891155, "en": "fearRoarMessage", "zh": "fearRoarMessage"}
+{"key": "3631385099", "hash": 3631385099, "en": "feather", "zh": "feather"}
+{"key": "2433532119", "hash": 2433532119, "en": "final ", "zh": "final "}
+{"key": "768169317", "hash": 768169317, "en": "fly", "zh": "飞"}
+{"key": "2477213933", "hash": 2477213933, "en": "food consumed", "zh": "消耗的食物"}
+{"key": "4173862234", "hash": 4173862234, "en": "for some reason passed a check for the item but failed immediately after getting a ref", "zh": "for some reason passed a check for the item but failed immediately after getting a ref"}
+{"key": "2240814112", "hash": 2240814112, "en": "for whatever reason, out of bounds in target array", "zh": "for whatever reason, out of bounds in target array"}
+{"key": "3294525902", "hash": 3294525902, "en": "force flee ", "zh": "force flee "}
+{"key": "582450650", "hash": 582450650, "en": "force initial Big Spacebar Leap ended", "zh": "force initial Big Spacebar Leap ended"}
+{"key": "3017436375", "hash": 3017436375, "en": "forcegc", "zh": "forcegc"}
+{"key": "3068367851", "hash": 3068367851, "en": "forward ", "zh": "forward "}
+{"key": "306326253", "hash": 306326253, "en": "fov back to normal", "zh": "fov back to normal"}
+{"key": "2570909796", "hash": 2570909796, "en": "fur", "zh": "fur"}
+{"key": "573228594", "hash": 573228594, "en": "fwd ", "zh": "fwd "}
+{"key": "2276790438", "hash": 2276790438, "en": "g", "zh": "g"}
+{"key": "694772361", "hash": 694772361, "en": "got a new target  ", "zh": "got a new target  "}
+{"key": "3788594980", "hash": 3788594980, "en": "grappling hooks", "zh": "爪钩[grappling hooks]"}
+{"key": "3755344112", "hash": 3755344112, "en": "h", "zh": "h"}
+{"key": "4157967818", "hash": 4157967818, "en": "hack failed so taking away ", "zh": "hack failed so taking away "}
+{"key": "2826702362", "hash": 2826702362, "en": "hard set ", "zh": "hard set "}
+{"key": "3088647948", "hash": 3088647948, "en": "has collision ", "zh": "has collision "}
+{"key": "3339890398", "hash": 3339890398, "en": "has mate boost, so cloak has AOE effect", "zh": "has mate boost, so cloak has AOE effect"}
+{"key": "2560748663", "hash": 2560748663, "en": "has mate boost, so roar has AOE effect", "zh": "has mate boost, so roar has AOE effect"}
+{"key": "781235108", "hash": 781235108, "en": "has saddle", "zh": "has saddle"}
+{"key": "4112926925", "hash": 4112926925, "en": "hello3", "zh": "hello3"}
+{"key": "4222113568", "hash": 4222113568, "en": "hidden", "zh": "hidden"}
+{"key": "2728508363", "hash": 2728508363, "en": "hide dino for teleport ", "zh": "hide dino for teleport "}
+{"key": "1060413316", "hash": 1060413316, "en": "hit dino name", "zh": "hit dino name"}
+{"key": "2754028444", "hash": 2754028444, "en": "hpdmg", "zh": "hpdmg"}
+{"key": "1735026581", "hash": 1735026581, "en": "i", "zh": "i"}
+{"key": "2762125298", "hash": 2762125298, "en": "in attack", "zh": "in attack"}
+{"key": "1329758263", "hash": 1329758263, "en": "index   ", "zh": "index   "}
+{"key": "352488096", "hash": 352488096, "en": "inf", "zh": "inf"}
+{"key": "165974157", "hash": 165974157, "en": "infOverkill", "zh": "infOverkill"}
+{"key": "2995054024", "hash": 2995054024, "en": "infdmg", "zh": "infdmg"}
+{"key": "407739190", "hash": 407739190, "en": "instigator", "zh": "instigator"}
+{"key": "2098950655", "hash": 2098950655, "en": "intensity", "zh": "intensity"}
+{"key": "3725589057", "hash": 3725589057, "en": "interval to check for proper fish count", "zh": "interval to check for proper fish count"}
+{"key": "1839673475", "hash": 1839673475, "en": "is Big Spacebar Leap cooldown active ended", "zh": "is Big Spacebar Leap cooldown active ended"}
+{"key": "3148366436", "hash": 3148366436, "en": "is blocked by ", "zh": "is blocked by "}
+{"key": "173734870", "hash": 173734870, "en": "is done dying", "zh": "is done dying"}
+{"key": "3049497444", "hash": 3049497444, "en": "is in initial Big Spacebar Leap ended", "zh": "is in initial Big Spacebar Leap ended"}
+{"key": "452761590", "hash": 452761590, "en": "is mid stomp", "zh": "is mid stomp"}
+{"key": "2403762707", "hash": 2403762707, "en": "is not allied with ", "zh": "非盟友 "}
+{"key": "490398763", "hash": 490398763, "en": "is pve", "zh": "is pve"}
+{"key": "3276778320", "hash": 3276778320, "en": "is teleport cooldown active ended", "zh": "is teleport cooldown active ended"}
+{"key": "2123035526", "hash": 2123035526, "en": "item", "zh": "item"}
+{"key": "2478808063", "hash": 2478808063, "en": "itemVal", "zh": "itemVal"}
+{"key": "2087927378", "hash": 2087927378, "en": "item_name", "zh": "item_name"}
+{"key": "4157997523", "hash": 4157997523, "en": "ithis many spotss firing with  this many spots ", "zh": "ithis many spotss firing with  this many spots "}
+{"key": "3178340332", "hash": 3178340332, "en": "jump", "zh": "jump"}
+{"key": "2888388512", "hash": 2888388512, "en": "key", "zh": "key"}
+{"key": "1354012583", "hash": 1354012583, "en": "l", "zh": "l"}
+{"key": "866976650", "hash": 866976650, "en": "l   ", "zh": "l   "}
+{"key": "577812158", "hash": 577812158, "en": "ladders", "zh": "ladders"}
+{"key": "229894502", "hash": 229894502, "en": "laser count ", "zh": "laser count "}
+{"key": "3287600438", "hash": 3287600438, "en": "last inventory slot is unavailable", "zh": "last inventory slot is unavailable"}
+{"key": "2928766984", "hash": 2928766984, "en": "lat", "zh": "lat"}
+{"key": "623202879", "hash": 623202879, "en": "launch a ", "zh": "launch a "}
+{"key": "2880067036", "hash": 2880067036, "en": "launch b ", "zh": "launch b "}
+{"key": "1728075074", "hash": 1728075074, "en": "launch c ", "zh": "launch c "}
+{"key": "2708430021", "hash": 2708430021, "en": "launch e ", "zh": "launch e "}
+{"key": "803232550", "hash": 803232550, "en": "launch f ", "zh": "launch f "}
+{"key": "2660064442", "hash": 2660064442, "en": "launch vec ", "zh": "launch vec "}
+{"key": "3280538122", "hash": 3280538122, "en": "launched player", "zh": "launched player"}
+{"key": "1460448630", "hash": 1460448630, "en": "launching", "zh": "launching"}
+{"key": "2950928744", "hash": 2950928744, "en": "leveled up, increase armor value", "zh": "leveled up, increase armor value"}
+{"key": "1993674012", "hash": 1993674012, "en": "loc", "zh": "loc"}
+{"key": "2677150293", "hash": 2677150293, "en": "loc={loc}, dir={dir}, fromCrosshair={accurate}", "zh": "loc={loc}, dir={dir}, fromCrosshair={accurate}"}
+{"key": "3512114177", "hash": 3512114177, "en": "localized filepath", "zh": "localized filepath"}
+{"key": "1186267913", "hash": 1186267913, "en": "location ", "zh": "location "}
+{"key": "2406825112", "hash": 2406825112, "en": "location   ", "zh": "location   "}
+{"key": "2227164609", "hash": 2227164609, "en": "lon", "zh": "lon"}
+{"key": "317223185", "hash": 317223185, "en": "loop ", "zh": "loop "}
+{"key": "251631553", "hash": 251631553, "en": "lost ref to item, so destroy self", "zh": "lost ref to item, so destroy self"}
+{"key": "2320143161", "hash": 2320143161, "en": "low Big Spacebar Leap friction ended", "zh": "low Big Spacebar Leap friction ended"}
+{"key": "3892900034", "hash": 3892900034, "en": "m", "zh": "米"}
+{"key": "397131132", "hash": 397131132, "en": "m]", "zh": "米]"}
+{"key": "1797064268", "hash": 1797064268, "en": "manual play land anim", "zh": "manual play land anim"}
+{"key": "3041937693", "hash": 3041937693, "en": "manually deactivate with no players", "zh": "manually deactivate with no players"}
+{"key": "2145551327", "hash": 2145551327, "en": "max", "zh": "max"}
+{"key": "2828216325", "hash": 2828216325, "en": "max_health", "zh": "max_health"}
+{"key": "3374621419", "hash": 3374621419, "en": "maxinf", "zh": "maxinf"}
+{"key": "2853591115", "hash": 2853591115, "en": "maxplayercount", "zh": "maxplayercount"}
+{"key": "3781649666", "hash": 3781649666, "en": "med", "zh": "med"}
+{"key": "2953631244", "hash": 2953631244, "en": "mesh", "zh": "mesh"}
+{"key": "3625377579", "hash": 3625377579, "en": "midchar", "zh": "midchar"}
+{"key": "3170825254", "hash": 3170825254, "en": "mount", "zh": "骑上"}
+{"key": "2273336267", "hash": 2273336267, "en": "move_water", "zh": "move_water"}
+{"key": "3657027228", "hash": 3657027228, "en": "movement changed notify", "zh": "movement changed notify"}
+{"key": "1374744406", "hash": 1374744406, "en": "multicast start jumping", "zh": "multicast start jumping"}
+{"key": "3326887903", "hash": 3326887903, "en": "multicast started Big Spacebar Leap 2", "zh": "multicast started Big Spacebar Leap 2"}
+{"key": "2782474276", "hash": 2782474276, "en": "multicast started teleport 2", "zh": "multicast started teleport 2"}
+{"key": "603926393", "hash": 603926393, "en": "mutagen count", "zh": "mutagen count"}
+{"key": "26845765", "hash": 26845765, "en": "name", "zh": "name"}
+{"key": "2577138844", "hash": 2577138844, "en": "natural armor value const set to ", "zh": "natural armor value const set to "}
+{"key": "2753361732", "hash": 2753361732, "en": "net set state", "zh": "net set state"}
+{"key": "306700465", "hash": 306700465, "en": "net set state ", "zh": "net set state "}
+{"key": "3730937487", "hash": 3730937487, "en": "next", "zh": "next"}
+{"key": "3518178651", "hash": 3518178651, "en": "nl", "zh": "nl"}
+{"key": "2975461301", "hash": 2975461301, "en": "no line of sight ", "zh": "no line of sight "}
+{"key": "2491063447", "hash": 2491063447, "en": "no loops on ", "zh": "no loops on "}
+{"key": "3393137107", "hash": 3393137107, "en": "no retry targets", "zh": "no retry targets"}
+{"key": "2733790742", "hash": 2733790742, "en": "nofishloot", "zh": "nofishloot"}
+{"key": "2479075130", "hash": 2479075130, "en": "not facing forward", "zh": "not facing forward"}
+{"key": "2538260819", "hash": 2538260819, "en": "num", "zh": "num"}
+{"key": "1256778803", "hash": 1256778803, "en": "num1", "zh": "num1"}
+{"key": "1482507229", "hash": 1482507229, "en": "num2", "zh": "num2"}
+{"key": "3772851384", "hash": 3772851384, "en": "num3", "zh": "num3"}
+{"key": "2100698113", "hash": 2100698113, "en": "num4", "zh": "num4"}
+{"key": "1357697191", "hash": 1357697191, "en": "number", "zh": "number"}
+{"key": "1533697707", "hash": 1533697707, "en": "obj gc", "zh": "obj gc"}
+{"key": "543458389", "hash": 543458389, "en": "on Big Spacebar Leap land", "zh": "on Big Spacebar Leap land"}
+{"key": "1155614173", "hash": 1155614173, "en": "on start jump", "zh": "on start jump"}
+{"key": "2677190486", "hash": 2677190486, "en": "oob color array", "zh": "oob color array"}
+{"key": "1017646835", "hash": 1017646835, "en": "open", "zh": "open"}
+{"key": "872588058", "hash": 872588058, "en": "or wait ", "zh": "or wait "}
+{"key": "4134987044", "hash": 4134987044, "en": "owl", "zh": "owl"}
+{"key": "1249607552", "hash": 1249607552, "en": "p", "zh": "p"}
+{"key": "2161881888", "hash": 2161881888, "en": "pass target 1 ", "zh": "pass target 1 "}
+{"key": "240432323", "hash": 240432323, "en": "pass target 2 ", "zh": "pass target 2 "}
+{"key": "2800991841", "hash": 2800991841, "en": "passing in fuel amount ", "zh": "passing in fuel amount "}
+{"key": "2435044512", "hash": 2435044512, "en": "passing in impact locations for shot ", "zh": "passing in impact locations for shot "}
+{"key": "1495033389", "hash": 1495033389, "en": "pc invalid", "zh": "pc invalid"}
+{"key": "3852916488", "hash": 3852916488, "en": "pct", "zh": "pct"}
+{"key": "2744615379", "hash": 2744615379, "en": "pitch", "zh": "pitch"}
+{"key": "3356807223", "hash": 3356807223, "en": "play land anim", "zh": "play land anim"}
+{"key": "3240156228", "hash": 3240156228, "en": "player invalid", "zh": "player invalid"}
+{"key": "99076363", "hash": 99076363, "en": "player successfully activated HLNA teleport to ", "zh": "player successfully activated HLNA teleport to "}
+{"key": "1606840020", "hash": 1606840020, "en": "playrate ", "zh": "playrate "}
+{"key": "854053780", "hash": 854053780, "en": "poison", "zh": "中毒"}
+{"key": "2696703401", "hash": 2696703401, "en": "pow", "zh": "pow"}
+{"key": "3841210108", "hash": 3841210108, "en": "prefix", "zh": "prefix"}
+{"key": "1796604417", "hash": 1796604417, "en": "prev strider ref was invalid", "zh": "prev strider ref was invalid"}
+{"key": "341535031", "hash": 341535031, "en": "prev strider to hack invalid", "zh": "prev strider to hack invalid"}
+{"key": "3939446811", "hash": 3939446811, "en": "prev strider to hack seems fine", "zh": "prev strider to hack seems fine"}
+{"key": "2224989410", "hash": 2224989410, "en": "prevent Big Spacebar Leap anim at first ended", "zh": "prevent Big Spacebar Leap anim at first ended"}
+{"key": "702994462", "hash": 702994462, "en": "print string manual has item ", "zh": "print string manual has item "}
+{"key": "4073134309", "hash": 4073134309, "en": "q", "zh": "q"}
+{"key": "4195842952", "hash": 4195842952, "en": "qty", "zh": "qty"}
+{"key": "3215211850", "hash": 3215211850, "en": "radar hud elems ", "zh": "radar hud elems "}
+{"key": "2319825834", "hash": 2319825834, "en": "range", "zh": "range"}
+{"key": "1494081796", "hash": 1494081796, "en": "raw", "zh": "raw"}
+{"key": "2493946632", "hash": 2493946632, "en": "recharge", "zh": "recharge"}
+{"key": "1071578974", "hash": 1071578974, "en": "recharge aeral boost", "zh": "recharge aeral boost"}
+{"key": "3357112516", "hash": 3357112516, "en": "recieve ", "zh": "recieve "}
+{"key": "1340338136", "hash": 1340338136, "en": "refreshed", "zh": "refreshed"}
+{"key": "2053393555", "hash": 2053393555, "en": "region", "zh": "region"}
+{"key": "3962693299", "hash": 3962693299, "en": "release Big Spacebar Leap", "zh": "release Big Spacebar Leap"}
+{"key": "3812684513", "hash": 3812684513, "en": "release jump", "zh": "release jump"}
+{"key": "4234421838", "hash": 4234421838, "en": "release teleport", "zh": "release teleport"}
+{"key": "2354050128", "hash": 2354050128, "en": "remove all attachments", "zh": "remove all attachments"}
+{"key": "871685964", "hash": 871685964, "en": "request clientside holding leap", "zh": "request clientside holding leap"}
+{"key": "2090124052", "hash": 2090124052, "en": "request jump", "zh": "request jump"}
+{"key": "2486747170", "hash": 2486747170, "en": "request quick teleport", "zh": "request quick teleport"}
+{"key": "2019708542", "hash": 2019708542, "en": "reset character movement", "zh": "reset character movement"}
+{"key": "1514604180", "hash": 1514604180, "en": "reset skiff 3", "zh": "reset skiff 3"}
+{"key": "3552706114", "hash": 3552706114, "en": "resetboss", "zh": "resetboss"}
+{"key": "384343337", "hash": 384343337, "en": "respawn rare fish after timer", "zh": "respawn rare fish after timer"}
+{"key": "1905976867", "hash": 1905976867, "en": "restore save data!", "zh": "恢复存档数据！"}
+{"key": "4031459055", "hash": 4031459055, "en": "result", "zh": "result"}
+{"key": "3500805567", "hash": 3500805567, "en": "retry with this many targets: ", "zh": "retry with this many targets: "}
+{"key": "1489948782", "hash": 1489948782, "en": "s", "zh": "s"}
+{"key": "3246618799", "hash": 3246618799, "en": "s >", "zh": " 秒 >"}
+{"key": "2978123989", "hash": 2978123989, "en": "s left)", "zh": "s left)"}
+{"key": "3111465311", "hash": 3111465311, "en": "s nearby.", "zh": "s nearby."}
+{"key": "2596776366", "hash": 2596776366, "en": "s)", "zh": "s)"}
+{"key": "2563086495", "hash": 2563086495, "en": "s...)", "zh": "s...)"}
+{"key": "2124062309", "hash": 2124062309, "en": "s]", "zh": "s]"}
+{"key": "3566425838", "hash": 3566425838, "en": "s_", "zh": "s_"}
+{"key": "1039264051", "hash": 1039264051, "en": "sav ed amount of mutagen needed", "zh": "sav ed amount of mutagen needed"}
+{"key": "995420914", "hash": 995420914, "en": "save siege cannon data", "zh": "save siege cannon data"}
+{"key": "2576966489", "hash": 2576966489, "en": "sec", "zh": "sec"}
+{"key": "3607268813", "hash": 3607268813, "en": "secondary roar", "zh": "secondary roar"}
+{"key": "425091975", "hash": 425091975, "en": "send ", "zh": "send "}
+{"key": "1417875449", "hash": 1417875449, "en": "set cached out  combo count to ", "zh": "set cached out  combo count to "}
+{"key": "1310744040", "hash": 1310744040, "en": "set cached out combo count to ", "zh": "set cached out combo count to "}
+{"key": "2519839425", "hash": 2519839425, "en": "set current tame affinity", "zh": "set current tame affinity"}
+{"key": "1513551542", "hash": 1513551542, "en": "set current tame affinity B ", "zh": "set current tame affinity B "}
+{"key": "2238928244", "hash": 2238928244, "en": "set current tame affinity C", "zh": "set current tame affinity C"}
+{"key": "413429197", "hash": 413429197, "en": "set current tame affinity D", "zh": "set current tame affinity D"}
+{"key": "392923868", "hash": 392923868, "en": "set playerpos -19000.000000 36000.000000 -91500.000000", "zh": "set playerpos -19000.000000 36000.000000 -91500.000000"}
+{"key": "3139800093", "hash": 3139800093, "en": "set relative rot ", "zh": "set relative rot "}
+{"key": "4247751224", "hash": 4247751224, "en": "set rot A", "zh": "set rot A"}
+{"key": "865557633", "hash": 865557633, "en": "set server strider to hack", "zh": "set server strider to hack"}
+{"key": "2506463346", "hash": 2506463346, "en": "set skiff movement input axis", "zh": "set skiff movement input axis"}
+{"key": "3009460924", "hash": 3009460924, "en": "settimeofday 8:30", "zh": "settimeofday 8:30"}
+{"key": "1666689666", "hash": 1666689666, "en": "shield durability B at ", "zh": "shield durability B at "}
+{"key": "3281743998", "hash": 3281743998, "en": "shield durability at ", "zh": "shield durability at "}
+{"key": "1246892882", "hash": 1246892882, "en": "sit on", "zh": "sit on"}
+{"key": "136531838", "hash": 136531838, "en": "slomo ", "zh": "slomo "}
+{"key": "3671845099", "hash": 3671845099, "en": "slot", "zh": "slot"}
+{"key": "2377353914", "hash": 2377353914, "en": "slot {slot}: item type: {item}, ammo type: {type}, mesh: {mesh}", "zh": "slot {slot}: item type: {item}, ammo type: {type}, mesh: {mesh}"}
+{"key": "1634848099", "hash": 1634848099, "en": "slot_idx", "zh": "slot_idx"}
+{"key": "3362670341", "hash": 3362670341, "en": "slow", "zh": "slow"}
+{"key": "3270126670", "hash": 3270126670, "en": "so can loop from 1 to ", "zh": "so can loop from 1 to "}
+{"key": "976941217", "hash": 976941217, "en": "socket", "zh": "socket"}
+{"key": "3118446161", "hash": 3118446161, "en": "soft cancel", "zh": "soft cancel"}
+{"key": "2909265694", "hash": 2909265694, "en": "something", "zh": "something"}
+{"key": "1954691568", "hash": 1954691568, "en": "something's wrong, pattern didnt save", "zh": "something's wrong, pattern didnt save"}
+{"key": "3428153374", "hash": 3428153374, "en": "spawn additional fish", "zh": "spawn additional fish"}
+{"key": "1142080977", "hash": 1142080977, "en": "spawn particle at ", "zh": "spawn particle at "}
+{"key": "2714045683", "hash": 2714045683, "en": "spawn platform saddle", "zh": "spawn platform saddle"}
+{"key": "2085670377", "hash": 2085670377, "en": "spawn platform saddle 2", "zh": "spawn platform saddle 2"}
+{"key": "3303844492", "hash": 3303844492, "en": "spawn platform saddle 3", "zh": "spawn platform saddle 3"}
+{"key": "1497076277", "hash": 1497076277, "en": "spawn platform saddle 4", "zh": "spawn platform saddle 4"}
+{"key": "3783783760", "hash": 3783783760, "en": "spawn platform saddle 5", "zh": "spawn platform saddle 5"}
+{"key": "1700627932", "hash": 1700627932, "en": "stack", "zh": "组"}
+{"key": "3783244266", "hash": 3783244266, "en": "stacks", "zh": "组"}
+{"key": "2339117656", "hash": 2339117656, "en": "stacks {0} time {1}", "zh": "stacks {0} time {1}"}
+{"key": "2287909483", "hash": 2287909483, "en": "start 1", "zh": "start 1"}
+{"key": "2599097733", "hash": 2599097733, "en": "start 2", "zh": "start 2"}
+{"key": "379063796", "hash": 379063796, "en": "start Big Spacebar Leap collapsed", "zh": "start Big Spacebar Leap collapsed"}
+{"key": "2059966812", "hash": 2059966812, "en": "start charging", "zh": "start charging"}
+{"key": "4049625456", "hash": 4049625456, "en": "start lower charge", "zh": "start lower charge"}
+{"key": "3309658587", "hash": 3309658587, "en": "stat", "zh": "stat"}
+{"key": "3872315181", "hash": 3872315181, "en": "statName", "zh": "statName"}
+{"key": "1899049253", "hash": 1899049253, "en": "statValue", "zh": "statValue"}
+{"key": "4093430493", "hash": 4093430493, "en": "state", "zh": "state"}
+{"key": "3349076961", "hash": 3349076961, "en": "steamcommunity.com/sharedfiles/filedetails/?id=", "zh": "steamcommunity.com/sharedfiles/filedetails/?id="}
+{"key": "853505962", "hash": 853505962, "en": "stop hovering ", "zh": "stop hovering "}
+{"key": "2392950800", "hash": 2392950800, "en": "stopjump2", "zh": "stopjump2"}
+{"key": "1396446539", "hash": 1396446539, "en": "string", "zh": "string"}
+{"key": "858850652", "hash": 858850652, "en": "structures", "zh": "structures"}
+{"key": "1952878005", "hash": 1952878005, "en": "suffix", "zh": "suffix"}
+{"key": "2517502321", "hash": 2517502321, "en": "survivetheark.com", "zh": "survivetheark.com"}
+{"key": "1278193803", "hash": 1278193803, "en": "swim", "zh": "swim"}
+{"key": "1559627785", "hash": 1559627785, "en": "swimming ", "zh": "swimming "}
+{"key": "3306809559", "hash": 3306809559, "en": "t", "zh": "t"}
+{"key": "1604283967", "hash": 1604283967, "en": "target", "zh": "target"}
+{"key": "2393624059", "hash": 2393624059, "en": "teleport", "zh": "teleport"}
+{"key": "3795883500", "hash": 3795883500, "en": "teleport to direction", "zh": "teleport to direction"}
+{"key": "3014303727", "hash": 3014303727, "en": "th", "zh": "th"}
+{"key": "93541956", "hash": 93541956, "en": "the explorer note failed to unlock, try again one last time", "zh": "the explorer note failed to unlock, try again one last time"}
+{"key": "4193272887", "hash": 4193272887, "en": "theres line of sight", "zh": "theres line of sight"}
+{"key": "3012278428", "hash": 3012278428, "en": "thus loop ", "zh": "thus loop "}
+{"key": "352407561", "hash": 352407561, "en": "time", "zh": "time"}
+{"key": "1035756798", "hash": 1035756798, "en": "times", "zh": "times"}
+{"key": "3515104341", "hash": 3515104341, "en": "trick", "zh": "trick"}
+{"key": "2444518502", "hash": 2444518502, "en": "tried refueling from main source, but the new amount is less than the old amount", "zh": "tried refueling from main source, but the new amount is less than the old amount"}
+{"key": "3561296522", "hash": 3561296522, "en": "tried to set server strider", "zh": "tried to set server strider"}
+{"key": "3352638309", "hash": 3352638309, "en": "true", "zh": "true"}
+{"key": "795045977", "hash": 795045977, "en": "try refill ", "zh": "try refill "}
+{"key": "262184756", "hash": 262184756, "en": "try to add", "zh": "try to add"}
+{"key": "4272396559", "hash": 4272396559, "en": "type", "zh": "type"}
+{"key": "2108002226", "hash": 2108002226, "en": "u", "zh": "u"}
+{"key": "3315427049", "hash": 3315427049, "en": "unlock a ", "zh": "unlock a "}
+{"key": "1259495690", "hash": 1259495690, "en": "unlock b ", "zh": "unlock b "}
+{"key": "2277007764", "hash": 2277007764, "en": "unlock c ", "zh": "unlock c "}
+{"key": "2373806221", "hash": 2373806221, "en": "unlock d ", "zh": "unlock d "}
+{"key": "1104635923", "hash": 1104635923, "en": "unlock e ", "zh": "unlock e "}
+{"key": "3478679536", "hash": 3478679536, "en": "unlock f ", "zh": "unlock f "}
+{"key": "2398261226", "hash": 2398261226, "en": "update anims", "zh": "update anims"}
+{"key": "3910902217", "hash": 3910902217, "en": "use", "zh": "use"}
+{"key": "3709012709", "hash": 3709012709, "en": "val", "zh": "val"}
+{"key": "2762252299", "hash": 2762252299, "en": "valid impregnate target = {x}, attack index = {y}, ready to impregnate = {z}", "zh": "valid impregnate target = {x}, attack index = {y}, ready to impregnate = {z}"}
+{"key": "370014266", "hash": 370014266, "en": "value", "zh": "value"}
+{"key": "380460368", "hash": 380460368, "en": "view angle: {ang}, arc power: {pow}", "zh": "view angle: {ang}, arc power: {pow}"}
+{"key": "380691880", "hash": 380691880, "en": "walk", "zh": "走路"}
+{"key": "241782767", "hash": 241782767, "en": "was not a valid upper basket entry", "zh": "was not a valid upper basket entry"}
+{"key": "454344568", "hash": 454344568, "en": "wave", "zh": "wave"}
+{"key": "3141941075", "hash": 3141941075, "en": "we some how tried to unlock an invalid index", "zh": "we some how tried to unlock an invalid index"}
+{"key": "2942976370", "hash": 2942976370, "en": "world rot aaa", "zh": "world rot aaa"}
+{"key": "3003276729", "hash": 3003276729, "en": "world rot and loc a", "zh": "world rot and loc a"}
+{"key": "3519437367", "hash": 3519437367, "en": "wrong basket", "zh": "wrong basket"}
+{"key": "2412730223", "hash": 2412730223, "en": "x", "zh": "x"}
+{"key": "3131439730", "hash": 3131439730, "en": "x ", "zh": "x "}
+{"key": "1228584818", "hash": 1228584818, "en": "x={x}, y={y}, z={z}", "zh": "x={x}, y={y}, z={z}"}
+{"key": "2960347462", "hash": 2960347462, "en": "xvel {0}  traveltime {1} yvel {2}", "zh": "xvel {0}  traveltime {1} yvel {2}"}
+{"key": "160328133", "hash": 160328133, "en": "x{0}", "zh": "x{0}"}
+{"key": "930295818", "hash": 930295818, "en": "y", "zh": "y"}
+{"key": "633774052", "hash": 633774052, "en": "z", "zh": "z"}
+{"key": "4169202959", "hash": 4169202959, "en": "z ", "zh": "z "}
+{"key": "848677033", "hash": 848677033, "en": "{0}", "zh": "{0}"}
+{"key": "3930640010", "hash": 3930640010, "en": "{0} ", "zh": "{0} "}
+{"key": "2069816517", "hash": 2069816517, "en": "{0} (x{1})", "zh": "{0} (x{1})"}
+{"key": "3180394459", "hash": 3180394459, "en": "{0} ({1}%)", "zh": "{0} ({1}%)"}
+{"key": "785976730", "hash": 785976730, "en": "{0} ({1}s)", "zh": "{0} ({1}s)"}
+{"key": "3531248045", "hash": 3531248045, "en": "{0} / {1}", "zh": "{0} / {1}"}
+{"key": "2008108290", "hash": 2008108290, "en": "{0} Addiction", "zh": "{0}成瘾度"}
+{"key": "3824582671", "hash": 3824582671, "en": "{0} Damage / {1} Seconds = {2} DPS", "zh": "{0} 伤害 / {1} 秒 = {2} DPS"}
+{"key": "1219154941", "hash": 1219154941, "en": "{0} Dmg {1}", "zh": "{0} Dmg {1}"}
+{"key": "1028622398", "hash": 1028622398, "en": "{0} Minute{1}", "zh": "  {0}分钟"}
+{"key": "3616651700", "hash": 3616651700, "en": "{0} POINTS", "zh": "{0} 特技分数"}
+{"key": "1706409549", "hash": 1706409549, "en": "{0} SCANNED", "zh": "{0} 已扫描出"}
+{"key": "1257865306", "hash": 1257865306, "en": "{0} SCANNED (NEAREST {1})", "zh": "{0} 已扫描出 (最近的是 {1})"}
+{"key": "1606834576", "hash": 1606834576, "en": "{0} WEight: {1} Max: {2} Level {3}", "zh": "{0} WEight: {1} Max: {2} Level {3}"}
+{"key": "1576553861", "hash": 1576553861, "en": "{0} per", "zh": "{0} 每支"}
+{"key": "2230554806", "hash": 2230554806, "en": "{0} spawn failed. Could not find ground near {1}", "zh": "{0} spawn failed. Could not find ground near {1}"}
+{"key": "2774861025", "hash": 2774861025, "en": "{0} {1}", "zh": "{0} {1}"}
+{"key": "834686647", "hash": 834686647, "en": "{0} {1}  {2} {3}", "zh": "{0} {1}  {2} {3}"}
+{"key": "2560281246", "hash": 2560281246, "en": "{0} {1} is required for Scout operation.", "zh": "开始侦查需要{0}个{1}。"}
+{"key": "3071054247", "hash": 3071054247, "en": "{0} {1} {2}", "zh": "{0} {1} {2}"}
+{"key": "3388718240", "hash": 3388718240, "en": "{0} {1} {2} {3}", "zh": "{0} {1} {2} {3}"}
+{"key": "971437725", "hash": 971437725, "en": "{0} {1}/{2}", "zh": "{0} {1}/{2}"}
+{"key": "3717611192", "hash": 3717611192, "en": "{0}%", "zh": "{0}%"}
+{"key": "3272181669", "hash": 3272181669, "en": "{0}% Chance to Spawn Space Whale", "zh": "{0}% Chance to Spawn Space Whale"}
+{"key": "332965357", "hash": 332965357, "en": "{0}. {1} remaining.", "zh": "{0}. {1} 剩余。"}
+{"key": "730817499", "hash": 730817499, "en": "{0}/{1}", "zh": "{0}/{1}"}
+{"key": "591512006", "hash": 591512006, "en": "{0}/{1} Element Required", "zh": "{0}/{1} 所需能量元素"}
+{"key": "2592701790", "hash": 2592701790, "en": "{0}/{1}{br}FULL", "zh": "{0}/{1}{br}满"}
+{"key": "4007297448", "hash": 4007297448, "en": "{0}: {1}", "zh": "{0}: {1}"}
+{"key": "2033966392", "hash": 2033966392, "en": "{0}\\n <RichColor Color=\"0, 1, 0, 1\">{1}</>: {2}", "zh": "{0}\\n <RichColor Color=\"0, 1, 0, 1\">{1}</>: {2}"}
+{"key": "2356596606", "hash": 2356596606, "en": "{0}\\n Level: <RichColor Color=\"0.05, 0.94, 0.84, 1\">{1}</>\\n", "zh": "{0}\\n 等级: <RichColor Color=\"0.05, 0.94, 0.84, 1\">{1}</>\\n"}
+{"key": "2067268196", "hash": 2067268196, "en": "{0}\\n<RichColor Color=\"0, 1, 0, 1\">Level: {1}</>\\n<RichColor Color=\"0, 1, 0, 1\">ALPHA XP: {2} (Max Level)</>", "zh": "{0}\\n<RichColor Color=\"0, 1, 0, 1\">等级: {1}</>\\n<RichColor Color=\"0, 1, 0, 1\">精英生物经验值: {2} (最高等级)</>"}
+{"key": "1963891519", "hash": 1963891519, "en": "{0}\\n<RichColor Color=\"0, 1, 0, 1\">Level: {1}</>\\n<RichColor Color=\"0, 1, 0, 1\">ALPHA XP: {2} / {3}</>", "zh": "{0}\\n<RichColor Color=\"0, 1, 0, 1\">等级: {1}</>\\n<RichColor Color=\"0, 1, 0, 1\">精英生物经验值: {2} / {3}</>"}
+{"key": "1581024038", "hash": 1581024038, "en": "{0}\\n\\n<RichColor Color=\"0, 1, 0, 1\">Scanning the Elemental Disturbances in caves may reveal hidden information.</>", "zh": "{0}\\n\\n<RichColor Color=\"0, 1, 0, 1\">在洞穴中扫描能量元素的扰动可能会揭示隐藏的信息。</>"}
+{"key": "1258417201", "hash": 1258417201, "en": "{0}\\n{1}", "zh": "{0}\\n{1}"}
+{"key": "2473252260", "hash": 2473252260, "en": "{0}\\n{2} <RichColor Color=\"0, 1, 0, 1\">{1}</> ", "zh": "{0}\\n{2} <RichColor Color=\"0, 1, 0, 1\">{1}</> "}
+{"key": "2201374314", "hash": 2201374314, "en": "{0}m", "zh": "{0}米"}
+{"key": "3841059271", "hash": 3841059271, "en": "{0}x", "zh": "{0}x"}
+{"key": "659497074", "hash": 659497074, "en": "{0}{1}", "zh": "{0}{1}"}
+{"key": "509464427", "hash": 509464427, "en": "{0}{1} {2} {3}{4} {5}", "zh": "{0}{1} {2} {3}{4} {5}"}
+{"key": "2341369743", "hash": 2341369743, "en": "{1} ({2}{0})", "zh": "{1} ({2}{0})"}
+{"key": "2482905821", "hash": 2482905821, "en": "{1} - Spawn Cooldown Time Remaining: {1h}", "zh": "{1} - 刷新的冷却时间还剩: {1h}"}
+{"key": "1757488392", "hash": 1757488392, "en": "{1} Unavailable - Exceeds Gauntlet Tame Limit", "zh": "{1} 无法使用 - 会超过本次挑战的驯服数量限制"}
+{"key": "1719493865", "hash": 1719493865, "en": "{1} Unavailable - Requires {2} Credits", "zh": "{1} 无法使用 - 需要 {2} 积分"}
+{"key": "3907674456", "hash": 3907674456, "en": "{1} {0}", "zh": "{1} {0}"}
+{"key": "2865718821", "hash": 2865718821, "en": "{1} {2}", "zh": "{1} {2}"}
+{"key": "2493876697", "hash": 2493876697, "en": "{1} {2} - Consumes {3} Credits", "zh": "{1} {2} - 消耗 {3} 积分"}
+{"key": "4164388218", "hash": 4164388218, "en": "{1}(x{0}) ", "zh": "{1}(x{0}) "}
+{"key": "606404895", "hash": 606404895, "en": "{1}/{2}", "zh": "{1}/{2}"}
+{"key": "1029624236", "hash": 1029624236, "en": "{2} {0} {1}", "zh": "{2} {0} {1}"}
+{"key": "1276873072", "hash": 1276873072, "en": "{2}{1} Gauntlet Credits", "zh": "{2}{1} 挑战积分"}
+{"key": "4158241781", "hash": 4158241781, "en": "{2}{1}{3}{4}{0}", "zh": "{2}{1}{3}{4}{0}"}
+{"key": "3599797031", "hash": 3599797031, "en": "{AltFire} STARFIGHTER MODE", "zh": "{AltFire} 星际战斗机模式"}
+{"key": "1145743220", "hash": 1145743220, "en": "{BlueTeamString}!!!", "zh": "{BlueTeamString}!!!"}
+{"key": "3681162664", "hash": 3681162664, "en": "{Camera} {num}", "zh": "{Camera} {num}"}
+{"key": "3419341426", "hash": 3419341426, "en": "{CantTeleport}: {Reason}", "zh": "{CantTeleport}: {Reason}"}
+{"key": "2865710995", "hash": 2865710995, "en": "{CantTeleport}: {Reason}{maxplayercount})", "zh": "{CantTeleport}: {Reason}{maxplayercount})"}
+{"key": "801072845", "hash": 801072845, "en": "{CaughtMostFishString}!!!", "zh": "{CaughtMostFishString}!!!"}
+{"key": "1078300691", "hash": 1078300691, "en": "{Crouch} STARFIGHTER MODE", "zh": "{Crouch} 星际战斗机模式"}
+{"key": "196120728", "hash": 196120728, "en": "{Distance}m - {BaseString}", "zh": "{Distance}米 - {BaseString}"}
+{"key": "4053253639", "hash": 4053253639, "en": "{Fire} ", "zh": "{Fire} "}
+{"key": "1309579231", "hash": 1309579231, "en": "{GivenWeaponNotificationString}", "zh": "{GivenWeaponNotificationString}"}
+{"key": "3784113204", "hash": 3784113204, "en": "{ID} has escaped the STA Endless arena. removing from mission.", "zh": "{ID} has escaped the STA Endless arena. removing from mission."}
+{"key": "92376698", "hash": 92376698, "en": "{InString}{NewLine}{Time}s", "zh": "{InString}{NewLine}{Time}秒"}
+{"key": "2978587937", "hash": 2978587937, "en": "{ItemDescription} {Current}/{Max}", "zh": "{ItemDescription} {Current}/{Max}"}
+{"key": "1488706643", "hash": 1488706643, "en": "{ItemDescription}{LineBreak}Gasoline: {Current}/{Max}", "zh": "{ItemDescription}{LineBreak}汽油: {当前}/{Max}"}
+{"key": "3996356834", "hash": 3996356834, "en": "{JoinedBlueTeamString}", "zh": "{JoinedBlueTeamString}"}
+{"key": "1608477031", "hash": 1608477031, "en": "{JoinedRedTeamString}", "zh": "{JoinedRedTeamString}"}
+{"key": "1343395989", "hash": 1343395989, "en": "{LostDino} was stolen by {Enemy}!", "zh": "{LostDino} was stolen by {Enemy}!"}
+{"key": "2833927077", "hash": 2833927077, "en": "{MostFishCaught}: {PlayerName}", "zh": "{MostFishCaught}: {PlayerName}"}
+{"key": "547539067", "hash": 547539067, "en": "{MoveForward+} ", "zh": "{MoveForward+} "}
+{"key": "3483331995", "hash": 3483331995, "en": "{MoveForward-} ", "zh": "{MoveForward-} "}
+{"key": "2208019833", "hash": 2208019833, "en": "{MoveRight+} ", "zh": "{MoveRight+} "}
+{"key": "1822822553", "hash": 1822822553, "en": "{MoveRight-} ", "zh": "{MoveRight-} "}
+{"key": "2201975327", "hash": 2201975327, "en": "{PlayerName} {OtherPlayerCaughtTheMostFishString}", "zh": "{PlayerName} {OtherPlayerCaughtTheMostFishString}"}
+{"key": "286262555", "hash": 286262555, "en": "{Point} Failed to spawn a dino due to table length mismatch. AttackingDinoSpawnweight : {ADSWeight} Attacking Dino Setup : {ADS}", "zh": "{Point} Failed to spawn a dino due to table length mismatch. AttackingDinoSpawnweight : {ADSWeight} Attacking Dino Setup : {ADS}"}
+{"key": "3714447496", "hash": 3714447496, "en": "{RedTeamString}!!!", "zh": "{RedTeamString}!!!"}
+{"key": "1800808199", "hash": 1800808199, "en": "{Targeting}", "zh": "{Targeting}"}
+{"key": "1935018638", "hash": 1935018638, "en": "{TieGameString}!!!", "zh": "{TieGameString}!!!"}
+{"key": "999481218", "hash": 999481218, "en": "{Use} During Barrel Roll To Tame", "zh": "{Use} 在翻滚过程中驯服"}
+{"key": "2695412648", "hash": 2695412648, "en": "{Use} Use Mutagen Now!", "zh": "{Use} 现在使用诱变剂!"}
+{"key": "3086880871", "hash": 3086880871, "en": "{YouCaught} {FishName}, {WithQuality}: {QualityValue}!", "zh": "{YouCaught} {FishName}, {WithQuality}: {QualityValue}!"}
+{"key": "3125692177", "hash": 3125692177, "en": "{YouCaught} {FishQuantity} {FishString}: {TotalWeightString} {FishTotalWeight}!", "zh": "{YouCaught} {FishQuantity} {FishString}: {TotalWeightString} {FishTotalWeight}!"}
+{"key": "1793942843", "hash": 1793942843, "en": "{act} Spawner {0} pitch {1} dist {2}", "zh": "{act} Spawner {0} pitch {1} dist {2}"}
+{"key": "1103594557", "hash": 1103594557, "en": "{beforekeytext}{Key}{afterkeytext}", "zh": "{beforekeytext}{Key}{afterkeytext}"}
+{"key": "992305391", "hash": 992305391, "en": "{camera} ({lat},{lon})", "zh": "{camera} ({lat},{lon})"}
+{"key": "1523507186", "hash": 1523507186, "en": "{channel} = {response}", "zh": "{channel} = {response}"}
+{"key": "2393781584", "hash": 2393781584, "en": "{color} ( {0} of {1} )</>", "zh": "{color} ( {0} of {1} )</>"}
+{"key": "2862270861", "hash": 2862270861, "en": "{current} / {max}", "zh": "{current} / {max}"}
+{"key": "4031618455", "hash": 4031618455, "en": "{dino} detected you!", "zh": "{dino} 发现你了!"}
+{"key": "3060021249", "hash": 3060021249, "en": "{dino} {DetectedEnemyString}", "zh": "{dino} {DetectedEnemyString}"}
+{"key": "192431228", "hash": 192431228, "en": "{dino} {DetectedYouString}", "zh": "{dino} {DetectedYouString}"}
+{"key": "3738580018", "hash": 3738580018, "en": "{d}/({p}%)", "zh": "{d}/({p}%)"}
+{"key": "3908267304", "hash": 3908267304, "en": "{inf}/{maxinf} ({pct}%)", "zh": "{inf}/{maxinf} ({pct}%)"}
+{"key": "2552884966", "hash": 2552884966, "en": "{name} ({sec} sec remaining)", "zh": "{name} ({sec} 秒剩余)"}
+{"key": "263987722", "hash": 263987722, "en": "{statName}: {statValue}", "zh": "{statName}: {statValue}"}
+{"key": "2062763727", "hash": 2062763727, "en": "{string} (00:{time})", "zh": "{string} (00:{time})"}
+{"key": "1960925166", "hash": 1960925166, "en": "{x} (+{y})", "zh": "{x} (+{y})"}
+{"key": "3570417361", "hash": 3570417361, "en": "{x}Seek Fish on Low Health", "zh": "{x}在低生命值时寻找鱼类"}
+{"key": "2488145263", "hash": 2488145263, "en": "|Boundary Radius:", "zh": "|Boundary Radius:"}
+{"key": "1493039685", "hash": 1493039685, "en": "|DesertDomePosition:", "zh": "|DesertDomePosition:"}
+{"key": "3378359929", "hash": 3378359929, "en": "|DesertDomeRadius:", "zh": "|DesertDomeRadius:"}
+{"key": "4201977605", "hash": 4201977605, "en": "|DomeTransitionDistance:", "zh": "|DomeTransitionDistance:"}
+{"key": "315675939", "hash": 315675939, "en": "|DomeTransitionFlip:", "zh": "|DomeTransitionFlip:"}
+{"key": "2004938667", "hash": 2004938667, "en": "|DomeTransitionInnerRadius:", "zh": "|DomeTransitionInnerRadius:"}
+{"key": "4172525198", "hash": 4172525198, "en": "|DomeTransitionOrigin:", "zh": "|DomeTransitionOrigin:"}
+{"key": "3390055609", "hash": 3390055609, "en": "|DomeTransitionOuterRadius:", "zh": "|DomeTransitionOuterRadius:"}
+{"key": "3056286795", "hash": 3056286795, "en": "|DomeTransitionRadius:", "zh": "|DomeTransitionRadius:"}
+{"key": "1960134987", "hash": 1960134987, "en": "|Inner Boundary Radius:", "zh": "|Inner Boundary Radius:"}
+{"key": "853166612", "hash": 853166612, "en": "|Locally Controller by Player: : ", "zh": "|Locally Controller by Player: : "}
+{"key": "1822915090", "hash": 1822915090, "en": "|Outer Boundary Radius:", "zh": "|Outer Boundary Radius:"}
+{"key": "1538619987", "hash": 1538619987, "en": "|PPVol Radius:", "zh": "|PPVol Radius:"}
+{"key": "2127767887", "hash": 2127767887, "en": "|PPVol Translate:", "zh": "|PPVol Translate:"}
+{"key": "2156931935", "hash": 2156931935, "en": "|Player: ", "zh": "|Player: "}
+{"key": "3572152128", "hash": 3572152128, "en": "|SkyMaterial is Weather: ", "zh": "|SkyMaterial is Weather: "}
+{"key": "1460245022", "hash": 1460245022, "en": "|SnowDomePosition:", "zh": "|SnowDomePosition:"}
+{"key": "2038585069", "hash": 2038585069, "en": "|SnowDomeRadius:", "zh": "|SnowDomeRadius:"}
+{"key": "3126585985", "hash": 3126585985, "en": "||PlayerCheck: ", "zh": "||PlayerCheck: "}
+{"key": "3088164701", "hash": 3088164701, "en": "}", "zh": "}"}
+{"key": "2135682861", "hash": 2135682861, "en": "} AT :: ", "zh": "} AT :: "}
+{"key": "2728880703", "hash": 2728880703, "en": "} AT ::  ", "zh": "} AT ::  "}

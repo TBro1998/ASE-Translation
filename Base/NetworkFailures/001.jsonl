@@ -1,0 +1,3 @@
+{"key": "ServiceUnavailable", "hash": 2133547168, "en": "Connection has been lost.", "zh": "已断线"}
+{"key": "ServiceDisconnected", "hash": 3681799786, "en": "You must be connected to the Xbox LIVE service to play online.", "zh": "你必须连接到Xbox Live才能游戏"}
+{"key": "MustBeSignedIn", "hash": 704405884, "en": "You must be signed in to play online", "zh": "你必须登录后才能在线游戏"}

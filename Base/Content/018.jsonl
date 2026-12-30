@@ -1,0 +1,500 @@
+{"key": "160321145", "hash": 160321145, "en": "Requirement 5", "zh": "要求5"}
+{"key": "456909207", "hash": 456909207, "en": "Requirement 6", "zh": "需要6"}
+{"key": "2743568114", "hash": 2743568114, "en": "Requirement 7", "zh": "要求7"}
+{"key": "4226061988", "hash": 4226061988, "en": "Requirement 8", "zh": "要求8"}
+{"key": "1129902529", "hash": 1129902529, "en": "Requirement 9", "zh": "要求9"}
+{"key": "1562519971", "hash": 1562519971, "en": "Requires Allow PVE Timer to be true; Allows switching at real-world (server-side) times.", "zh": "需要开启PVE 计时器；允许在现实世界（服务器端）时间中切换。"}
+{"key": "4104283109", "hash": 4104283109, "en": "Requires Charge Batteries to be activated.", "zh": "运行需要蓄电池。"}
+{"key": "2619803965", "hash": 2619803965, "en": "Requires Connection in Water", "zh": "需要接触水面"}
+{"key": "456609029", "hash": 456609029, "en": "Requires Deeper Water to Mate", "zh": "需要更深的水域才能交配"}
+{"key": "2183419371", "hash": 2183419371, "en": "Requires Element to be activated.", "zh": "运行需要能量元素。"}
+{"key": "2946429369", "hash": 2946429369, "en": "Requires Engram to Ride!", "zh": "需要解锁印痕才能骑乘!"}
+{"key": "2788561210", "hash": 2788561210, "en": "Requires Gasoline to operate. Put unrefined resources in this to refine them.", "zh": "需要汽油。放入合适的资源来精炼。"}
+{"key": "2079253134", "hash": 2079253134, "en": "Requires Lava to Mate", "zh": "需要熔岩才能交配"}
+{"key": "2396986388", "hash": 2396986388, "en": "Requires Max Addiction to Mate", "zh": "需要成瘾度全满才能交配"}
+{"key": "905664307", "hash": 905664307, "en": "Requires Nearby Foundation Support", "zh": "需要附近存在地基"}
+{"key": "1091041567", "hash": 1091041567, "en": "Requires Placement on Floor", "zh": "需要放置在平台上"}
+{"key": "2401556692", "hash": 2401556692, "en": "Requires Sunlit Location", "zh": "需要有日照的位置"}
+{"key": "1831171983", "hash": 1831171983, "en": "Requires Tek Generator power.  Consumes Element Shards while firing.  Has a variety of smart-targeting configuration options.", "zh": "需要泰克发电机供能。开火消耗元素碎片。拥有智能化设置选项。"}
+{"key": "129118808", "hash": 129118808, "en": "Requires Wood, Thatch, or Sparkpowder to activate.  Put unrefined resources in this to refine them.", "zh": "需要木头，茅草或者引火粉点火。把未精炼的资源放入以炼化。"}
+{"key": "417675274", "hash": 417675274, "en": "Requires a Tool to Harvest", "zh": "需要采集工具"}
+{"key": "575147957", "hash": 575147957, "en": "Requires electricity to activate. Lights a large area without adding much heat.", "zh": "需要电力。可照亮一大片区域，不会产生过多热量。"}
+{"key": "3981426160", "hash": 3981426160, "en": "Requires electricity to activate. Lights an area without adding much heat.", "zh": "需要电力。可照亮一片区域，不会产生过多热量。"}
+{"key": "2575697951", "hash": 2575697951, "en": "Requires electricity to run.  Consumes bullets while firing.  Can be configured to automatically attack hostiles within range.", "zh": "需要电力。开火时需要消耗子弹。可配置攻击模式。"}
+{"key": "1029588254", "hash": 1029588254, "en": "Requires electricity to run.  Keeps Cryopods alive forever!", "zh": "需要电力。可以让低温舱一直工作！"}
+{"key": "876804734", "hash": 876804734, "en": "Requires electricity to run.  Keeps perishables from spoiling for a long time.", "zh": "需要电力。可长期保存易腐品。"}
+{"key": "1887702363", "hash": 1887702363, "en": "Requires electricity to run.  Provides insulation from both the heat and the cold to an area.", "zh": "需要电力。可给一片区域的生物提供冷热抗性。"}
+{"key": "3765111799", "hash": 3765111799, "en": "Requires electricity to run. Provides increased firepower, but consumes FOUR bullets while firing.  Can be configured to automatically attack hostiles within range.", "zh": "需要电力。火力增加但是每次射击需要消耗四发子弹。可配置攻击模式。"}
+{"key": "103992366", "hash": 103992366, "en": "Reset the system", "zh": "重置系统"}
+{"key": "2739382569", "hash": 2739382569, "en": "ResetSpiderTamingVars", "zh": "ResetSpiderTamingVars"}
+{"key": "347397639", "hash": 347397639, "en": null, "zh": "黏脂[Resin]"}
+{"key": "2562916216", "hash": 2562916216, "en": "Resistant to stun beams", "zh": "对眩晕光束有抵抗力"}
+{"key": "2254955415", "hash": 2254955415, "en": "Resource", "zh": "资源"}
+{"key": "1416250083", "hash": 1416250083, "en": "Resource Attractor Rig", "zh": "资源收集器配件"}
+{"key": "3175284452", "hash": 3175284452, "en": "Resource Regen Increase", "zh": "资源再生速度提升"}
+{"key": "4254776575", "hash": 4254776575, "en": "Resources", "zh": "资源"}
+{"key": "2571723688", "hash": 2571723688, "en": "Resources - Common", "zh": "Resources - Common"}
+{"key": "235941380", "hash": 235941380, "en": "Resources - Rare", "zh": "Resources - Rare"}
+{"key": "2378445552", "hash": 2378445552, "en": "Resources - Uncommon", "zh": "Resources - Uncommon"}
+{"key": "1401375420", "hash": 1401375420, "en": "Respawned again.", "zh": "再次重生。"}
+{"key": "3943075805", "hash": 3943075805, "en": "Respite", "zh": "暂缓"}
+{"key": "1212470196", "hash": 1212470196, "en": "Rest of the items.", "zh": "其余的物品。"}
+{"key": "3344548419", "hash": 3344548419, "en": "Restless Geyser", "zh": "躁动的间歇泉"}
+{"key": "67805282", "hash": 67805282, "en": "Restless Pond", "zh": "躁动池塘"}
+{"key": "716754901", "hash": 716754901, "en": "Reta Forest", "zh": "雷塔森林"}
+{"key": "3201017403", "hash": 3201017403, "en": "Retrieve (Base)", "zh": "获取（基础）"}
+{"key": "245530312", "hash": 245530312, "en": "Retrieve The Items!", "zh": "获取那些物品！"}
+{"key": "2570869059", "hash": 2570869059, "en": "Retrieve an item", "zh": "获取一个物品"}
+{"key": "1022191729", "hash": 1022191729, "en": "Retrieve teeth from a school of Toothy Megalodons, then escape before you become something's next meal.", "zh": "从一群长着尖牙的巨齿鲨中取回牙齿，然后在你成为别人的腹中餐前成功逃生。"}
+{"key": "2524125218", "hash": 2524125218, "en": "Retrieve the skull of the Alpha X-Triceratops from its Volcanic stomping ground. Don't panic, there's just fire and lava everywhere.", "zh": "从岩浆之地取回精英X-三角龙的头骨。别慌，不过就是热了点而已。"}
+{"key": "3676803554", "hash": 3676803554, "en": "Retrieve your prize", "zh": "赚取你的奖励"}
+{"key": "3253364043", "hash": 3253364043, "en": "Retrieve_WaitEvent", "zh": "Retrieve_WaitEvent"}
+{"key": "738279777", "hash": 738279777, "en": "Retrieving mission description...", "zh": "检索任务描述..."}
+{"key": "3842532680", "hash": 3842532680, "en": "Retrieving scores...", "zh": "检索分数..."}
+{"key": "896002905", "hash": 896002905, "en": "Retro Sunglasses", "zh": "复古太阳镜"}
+{"key": "1862527966", "hash": 1862527966, "en": "Return to the mission area or be disqualified", "zh": "请返回任务区域，否则你将被取消资格"}
+{"key": "3467413461", "hash": 3467413461, "en": "Return to the mission area!", "zh": "请返回任务区域！"}
+{"key": "751205105", "hash": 751205105, "en": "Revealed Snow Globe", "zh": "显露的雪景球"}
+{"key": "221983489", "hash": 221983489, "en": "Revenge is a dish best served hot—with extra gravy! \n\nYou can use this to skin the appearance of a shirt into an ugly holiday sweater. ", "zh": "你可以使用这个皮肤来改变上衣的外观使其变成难看的节日毛衣。复仇是一道热菜，最好加上额外的肉汁!"}
+{"key": "2383002938", "hash": 2383002938, "en": "Reverse Log Order", "zh": "调整日志顺序"}
+{"key": "2635408464", "hash": 2635408464, "en": "Rex", "zh": "霸王龙"}
+{"key": "173280338", "hash": 173280338, "en": "Rex (1)", "zh": "Rex (1)"}
+{"key": "1912249389", "hash": 1912249389, "en": "Rex (1-2)", "zh": "Rex (1-2)"}
+{"key": "1523042885", "hash": 1523042885, "en": "Rex Bionic Costume", "zh": "霸王龙仿生时装"}
+{"key": "68569119", "hash": 68569119, "en": "Rex Bone Costume", "zh": "霸王龙骨架时装"}
+{"key": "1775574198", "hash": 1775574198, "en": "Rex Bone Helmet", "zh": "霸王龙骨制头盔"}
+{"key": "288555707", "hash": 288555707, "en": "Rex Dossier", "zh": "霸王龙图鉴"}
+{"key": "1412150523", "hash": 1412150523, "en": "Rex Egg", "zh": "霸王龙蛋[Rex Egg]"}
+{"key": "1842602007", "hash": 1842602007, "en": "Rex Ghost Costume", "zh": "幽灵霸王龙时装"}
+{"key": "1825766570", "hash": 1825766570, "en": "Rex Group", "zh": "霸王龙群"}
+{"key": "4224616657", "hash": 4224616657, "en": "Rex Saddle", "zh": "霸王龙鞍[Rex Saddle]"}
+{"key": "1775655620", "hash": 1775655620, "en": "Rex Stomped Glasses Saddle Skin", "zh": "霸王龙眼镜鞍皮肤"}
+{"key": "820384667", "hash": 820384667, "en": "Rex Tek Saddle", "zh": "霸王龙泰克鞍[Rex Tek Saddle]"}
+{"key": "3328693782", "hash": 3328693782, "en": "Rhino (1)", "zh": "Rhino (1)"}
+{"key": "2106948840", "hash": 2106948840, "en": "Rhino (1-2)", "zh": "Rhino (1-2)"}
+{"key": "2973727862", "hash": 2973727862, "en": "Rhino (1-3)", "zh": "Rhino (1-3)"}
+{"key": "1309762015", "hash": 1309762015, "en": "Rhoda Pond", "zh": "罗达池塘"}
+{"key": "4048317118", "hash": 4048317118, "en": "Rhynio (1)", "zh": "Rhynio (1)"}
+{"key": "1456028881", "hash": 1456028881, "en": null, "zh": "莱尼虫孵化"}
+{"key": "1684550259", "hash": 1684550259, "en": null, "zh": "莱尼虫费尔蒙[Rhynio Pheromone]"}
+{"key": "3360748354", "hash": 3360748354, "en": "Rhyniognatha", "zh": "莱尼虫"}
+{"key": "4068257376", "hash": 4068257376, "en": null, "zh": "莱尼虫图鉴"}
+{"key": "3189100721", "hash": 3189100721, "en": null, "zh": "莱尼虫费尔蒙[Rhyniognatha Pheromone]"}
+{"key": "3885073566", "hash": 3885073566, "en": null, "zh": "莱尼虫鞍[Rhyniognatha Saddle]"}
+{"key": "99813786", "hash": 99813786, "en": "Rich Text Block", "zh": "屏蔽富文本"}
+{"key": "1323325883", "hash": 1323325883, "en": "Ride", "zh": "骑乘"}
+{"key": "3773809691", "hash": 3773809691, "en": "Ride a skittish Gallimimus on this race through the biome's most blitseringly hot terrain.", "zh": "骑上一只似鸡龙进行比赛，以通过该生态圈中最炎热的地区。"}
+{"key": "972718448", "hash": 972718448, "en": "Ride as Passenger", "zh": "作为乘客骑乘"}
+{"key": "404555465", "hash": 404555465, "en": "Ride that Dino!", "zh": "骑上那个恐龙！"}
+{"key": "2669621294", "hash": 2669621294, "en": "Ridge Color", "zh": "Ridge Color"}
+{"key": "3100384838", "hash": 3100384838, "en": "Rifle", "zh": "步枪"}
+{"key": "1334209577", "hash": 1334209577, "en": "Right", "zh": "右"}
+{"key": "3480625377", "hash": 3480625377, "en": "Right as Santiago finished hijacking the obelisk, the station unleashed a horde of creatures in self-defense, so we blasted the controls and ran like hell. Fortunately, Mei Yin's battle instinct brought her back to reality just in time, and she led the charge through a throng of fangs and claws, while Santiago and I did what we could as we raced to keep up.\n\nEven though Santiago had prepared the platform for a quick getaway, it was a close call. I had to pull him through the portal just before it closed, but in the end, we made it. We're covered in guts and still a bit twitchy, but we made it!\nStrewth, what a day! I need a pint and the world's longest nap, stat.", "zh": "圣地亚哥刚黑进了方尖碑的系统，空间站就出于自卫释放了一大群生物，所以我们炸毁了控制器然后玩命地跑了起来。\n\n幸运的是，美盈的战斗本能在关键时刻拉回了现实，她带着头冲进了那一大堆獠牙和尖爪，而圣地亚哥和我则一边追着她的脚步，一边尽可能地清扫障碍。\n\n尽管圣地亚哥已经在平台上准备了一个快速传送通道，但是我们也只是勉强赶上了。我在传送门关闭之前硬生生地把他拉了进来，不过我们最终还是成功了。我们身上沾满了内脏，而且仍然有些不安，但是我们成功了！\n\n天啊，今天真刺激！我要来一壶酒，然后好好地睡上一觉。"}
+{"key": "1030192679", "hash": 1030192679, "en": "Right before things went crazy, Santiago mentioned something about human cloning chambers over the radio. That's the only explanation for this comeback tour of mine that makes any sense: I'm a clone. So does that mean I'm just a copy of the original, or is it possible that my consciousness was stored somewhere and then put into a new body?\n\nThis is so weird, especially since it's never happened to anyone before. We lost plenty of people back on that station, but not one of them ever came back to life. Death was a one way ticket, period. So why am I the only exception? Is it that voice, did it do this to me?\n\nOkay, that's creepy. The voice just answered me. It said, \"Yes.\"", "zh": "在事态变得疯狂之前，圣地亚哥在无线电中提到过关于人类克隆室的事情。这是我能够复活的唯一合理解释。我是一个克隆体。\n\n所以这是否意味着我只是原版的一个复制品，或者我的意识是否有可能被储存在某个地方，然后被放入了一个新的身体？\n\n这真的好诡异，尤其是这种事情其他人都没有经历过。在那个空间站上，我们失去了好多人，但是他们中没有一个复活。人死了就不能复活，就是这样。所以为什么我是唯一的一个例外？是不是因为那个声音，是不是它让我复活了？\n\n好吧，这有些吓人。那个声音刚刚回答了我。它说：“是的。”"}
+{"key": "2354617151", "hash": 2354617151, "en": "Right click for more options", "zh": "右键单击查看更多选项"}
+{"key": "833647019", "hash": 833647019, "en": "Rimrock Lake", "zh": "悬崖湖"}
+{"key": "4214191383", "hash": 4214191383, "en": "Riot", "zh": "防暴"}
+{"key": "3712621957", "hash": 3712621957, "en": "Riot Boots", "zh": "防暴靴[Riot Boots]"}
+{"key": "4115377740", "hash": 4115377740, "en": "Riot Chestpiece", "zh": "防暴胸甲[Riot Chestpiece]"}
+{"key": "4157233597", "hash": 4157233597, "en": "Riot Gauntlets", "zh": "防暴手套[Riot Gauntlets]"}
+{"key": "2803539111", "hash": 2803539111, "en": "Riot Helmet", "zh": "防暴帽[Riot Helmet]"}
+{"key": "3282899144", "hash": 3282899144, "en": "Riot Leggings", "zh": "防暴裤[Riot Leggings]"}
+{"key": "3610286077", "hash": 3610286077, "en": "Riot Shield", "zh": "防暴盾[Riot Shield]"}
+{"key": "1732973480", "hash": 1732973480, "en": "Rip It, Roll It, and Punch It!", "zh": "海龟总动员"}
+{"key": "2891412912", "hash": 2891412912, "en": "Rips through metal and armor when infused with Element and can chain hits to temporarily increase their speed and damage. Equipping this requires learning its Tekgram.", "zh": "注入了能量元素的光刃，可以破坏金属和护甲。连续攻击后可暂时提高攻击速度和伤害。\n需要先学会该泰克印痕技能才可装备。"}
+{"key": "3197476317", "hash": 3197476317, "en": "Rivalry!", "zh": "对抗！"}
+{"key": "1410095642", "hash": 1410095642, "en": "River Valley", "zh": "河谷"}
+{"key": "542677691", "hash": 542677691, "en": "River of the Fallen", "zh": "堕落之河"}
+{"key": "3497832681", "hash": 3497832681, "en": "Riverrock Expanse", "zh": "河岩旷野"}
+{"key": "619945241", "hash": 619945241, "en": "Roar", "zh": "咆哮"}
+{"key": "407003669", "hash": 407003669, "en": "Roar Boosted", "zh": "咆哮增益"}
+{"key": "2207580469", "hash": 2207580469, "en": "Roaring Rock", "zh": "轰鸣岩"}
+{"key": "1271366257", "hash": 1271366257, "en": "Rock", "zh": "岩石"}
+{"key": "3329955748", "hash": 3329955748, "en": "Rock Drake", "zh": "岩龙"}
+{"key": "2443577380", "hash": 2443577380, "en": "Rock Drake Dossier", "zh": "岩龙图鉴"}
+{"key": "2002665282", "hash": 2002665282, "en": "Rock Drake Egg", "zh": "岩龙蛋[Rock Drake Egg]"}
+{"key": "3585043228", "hash": 3585043228, "en": "Rock Drake Feather", "zh": "岩龙羽毛[Rock Drake Feather]"}
+{"key": "2138817658", "hash": 2138817658, "en": "Rock Drake Nest", "zh": "岩龙巢穴"}
+{"key": "3981814213", "hash": 3981814213, "en": "Rock Drake Saddle", "zh": "岩龙鞍[Rock Drake Saddle]"}
+{"key": "2379552144", "hash": 2379552144, "en": "Rock Drake Tek Saddle", "zh": "岩龙泰克鞍[Rock Drake Tek Saddle]"}
+{"key": "1943598285", "hash": 1943598285, "en": "Rock Elemental", "zh": "岩石巨人"}
+{"key": "3572159843", "hash": 3572159843, "en": "Rock Elemental Dossier", "zh": "岩石巨人图鉴"}
+{"key": "3338330357", "hash": 3338330357, "en": "Rock Golem (1)", "zh": "Rock Golem (1)"}
+{"key": "1246607420", "hash": 1246607420, "en": "Rock Golem Corpse", "zh": "岩石巨人尸体"}
+{"key": "871181848", "hash": 871181848, "en": "Rock Golem Saddle", "zh": "岩石巨人鞍[Rock Golem Saddle]"}
+{"key": "1200393911", "hash": 1200393911, "en": "RockDrake", "zh": "RockDrake"}
+{"key": "78584055", "hash": 78584055, "en": "RockGolem (1)", "zh": "RockGolem (1)"}
+{"key": "1637027759", "hash": 1637027759, "en": "Rockarrot", "zh": "胡萝卜[Rockarrot]"}
+{"key": "3087429629", "hash": 3087429629, "en": "Rockarrot Seed", "zh": "胡萝卜种子[Rockarrot Seed]"}
+{"key": "3908748760", "hash": 3908748760, "en": "Rockdrakes (1-2)", "zh": "Rockdrakes (1-2)"}
+{"key": "1170828284", "hash": 1170828284, "en": "Rocket", "zh": "Rocket"}
+{"key": "2989443851", "hash": 2989443851, "en": "Rocket Homing Missile", "zh": "制导火箭弹[Rocket Homing Missile]"}
+{"key": "2298562362", "hash": 2298562362, "en": "Rocket Launcher", "zh": "火箭发射器[Rocket Launcher]"}
+{"key": "238883764", "hash": 238883764, "en": "Rocket Pod", "zh": "火箭弹仓[Rocket Pod]"}
+{"key": "1005865161", "hash": 1005865161, "en": "Rocket Propelled Grenade", "zh": "火箭助推榴弹[Rocket Propelled Grenade]"}
+{"key": "2980221029", "hash": 2980221029, "en": "Rocket Turret", "zh": "火箭炮塔[Rocket Turret]"}
+{"key": "1657775420", "hash": 1657775420, "en": "Rocket-Launcher Turret", "zh": "火箭发射炮塔"}
+{"key": "206111208", "hash": 206111208, "en": "Rocks", "zh": "岩石"}
+{"key": "3794606359", "hash": 3794606359, "en": "Rockwell", "zh": "罗克韦尔"}
+{"key": "3728458575", "hash": 3728458575, "en": "Rockwell (Alpha)", "zh": "罗克韦尔（困难）"}
+{"key": "203112718", "hash": 203112718, "en": "Rockwell (Beta)", "zh": "罗克韦尔（中等）"}
+{"key": "2946079845", "hash": 2946079845, "en": "Rockwell (Gamma)", "zh": "罗克韦尔（简单）"}
+{"key": "3656380403", "hash": 3656380403, "en": "Rockwell Final Form Flag", "zh": "罗克韦尔最终形态旗帜"}
+{"key": "2425117681", "hash": 2425117681, "en": "Rockwell Final Form Trophy", "zh": "罗克韦尔最终形态战利品"}
+{"key": "2148911637", "hash": 2148911637, "en": "Rockwell Flag", "zh": "罗克韦尔旗帜"}
+{"key": "3469210326", "hash": 3469210326, "en": "Rockwell Gen2 Boss Flag", "zh": "罗克韦尔创世纪2Boss形态旗帜"}
+{"key": "125434177", "hash": 125434177, "en": "Rockwell Hologram", "zh": "罗克韦尔全息图"}
+{"key": "1718698309", "hash": 1718698309, "en": "Rockwell Node", "zh": "罗克韦尔节点"}
+{"key": "969055697", "hash": 969055697, "en": "Rockwell Prime", "zh": "终极罗克韦尔"}
+{"key": "2094544333", "hash": 2094544333, "en": "Rockwell Prime Tentacle", "zh": "终极罗克韦尔触手"}
+{"key": "3524355242", "hash": 3524355242, "en": "Rockwell Recipes: Allosaurus Kibble", "zh": "罗克韦尔配方：异特龙饲料"}
+{"key": "2240701147", "hash": 2240701147, "en": "Rockwell Recipes: Ankylosaurus Kibble", "zh": "罗克韦尔配方：甲龙饲料"}
+{"key": "1105994591", "hash": 1105994591, "en": "Rockwell Recipes: Archaeopteryx Kibble", "zh": "罗克韦尔配方：始祖鸟饲料"}
+{"key": "3061337382", "hash": 3061337382, "en": "Rockwell Recipes: Argentavis Kibble", "zh": "罗克韦尔配方：阿根廷巨鹰饲料"}
+{"key": "4015137503", "hash": 4015137503, "en": "Rockwell Recipes: Baryonyx Kibble", "zh": "罗克韦尔配方：重爪龙饲料"}
+{"key": "241661706", "hash": 241661706, "en": "Rockwell Recipes: Battle Tartare", "zh": "罗克韦尔配方：战斗鞑靼牛排"}
+{"key": "3088811865", "hash": 3088811865, "en": "Rockwell Recipes: Brontosaurus Kibble", "zh": "罗克韦尔配方：雷龙饲料"}
+{"key": "3575905375", "hash": 3575905375, "en": "Rockwell Recipes: Calien Soup", "zh": "罗克韦尔配方：卡琳汤"}
+{"key": "277995429", "hash": 277995429, "en": "Rockwell Recipes: Carbonemys Kibble", "zh": "罗克韦尔配方：淡水碳龟饲料"}
+{"key": "3830052194", "hash": 3830052194, "en": "Rockwell Recipes: Carnotaurus Kibble", "zh": "罗克韦尔配方：牛龙饲料"}
+{"key": "3628766364", "hash": 3628766364, "en": "Rockwell Recipes: Compy Kibble", "zh": "罗克韦尔配方：美颌龙饲料"}
+{"key": "2451863428", "hash": 2451863428, "en": "Rockwell Recipes: Decorative Coloring", "zh": "罗克韦尔配方：装饰染料"}
+{"key": "2635029121", "hash": 2635029121, "en": "Rockwell Recipes: Dilophosaur Kibble", "zh": "罗克韦尔配方：双脊龙饲料"}
+{"key": "2016630818", "hash": 2016630818, "en": "Rockwell Recipes: Dimetrodon Kibble", "zh": "罗克韦尔配方：异齿龙饲料"}
+{"key": "906600701", "hash": 906600701, "en": "Rockwell Recipes: Dimorphodon Kibble", "zh": "罗克韦尔配方：双型齿翼龙饲料"}
+{"key": "1238925547", "hash": 1238925547, "en": "Rockwell Recipes: Diplodocus Kibble", "zh": "罗克韦尔配方：梁龙饲料"}
+{"key": "1633570167", "hash": 1633570167, "en": "Rockwell Recipes: Dodo Kibble", "zh": "罗克韦尔配方：渡渡鸟饲料"}
+{"key": "1607374462", "hash": 1607374462, "en": "Rockwell Recipes: Egg-based Kibble", "zh": "罗克韦尔配方：恐龙蛋饲料"}
+{"key": "1416620486", "hash": 1416620486, "en": "Rockwell Recipes: Enduro Stew", "zh": "罗克韦尔配方：耐力炖汤"}
+{"key": "227791101", "hash": 227791101, "en": "Rockwell Recipes: Energy Brew", "zh": "罗克韦尔配方：能量药酒"}
+{"key": "1977984667", "hash": 1977984667, "en": "Rockwell Recipes: Focal Chili", "zh": "罗克韦尔配方：焦红辣椒"}
+{"key": "4290981237", "hash": 4290981237, "en": "Rockwell Recipes: Fria Curry", "zh": "罗克韦尔配方：佛利亚咖喱"}
+{"key": "1440296874", "hash": 1440296874, "en": "Rockwell Recipes: Gallimimus Kibble", "zh": "罗克韦尔配方：似鸡龙饲料"}
+{"key": "2998530018", "hash": 2998530018, "en": "Rockwell Recipes: Ichthyornis Kibble", "zh": "罗克韦尔配方：鱼鸟饲料"}
+{"key": "1524792306", "hash": 1524792306, "en": "Rockwell Recipes: Iguanodon Kibble", "zh": "罗克韦尔配方：禽龙饲料"}
+{"key": "688345214", "hash": 688345214, "en": "Rockwell Recipes: Kairuku Kibble", "zh": "罗克韦尔配方：远古企鹅饲料"}
+{"key": "3424610090", "hash": 3424610090, "en": "Rockwell Recipes: Kentrosaurus Kibble", "zh": "罗克韦尔配方：肯氏龙饲料"}
+{"key": "3425267618", "hash": 3425267618, "en": "Rockwell Recipes: Lazarus Chowder", "zh": "罗克韦尔配方：拉撒路杂烩"}
+{"key": "3292530484", "hash": 3292530484, "en": "Rockwell Recipes: Lystrosaurus Kibble", "zh": "罗克韦尔配方：水龙兽饲料"}
+{"key": "2428192944", "hash": 2428192944, "en": "Rockwell Recipes: Meat Jerky", "zh": "罗克韦尔配方：熟肉干"}
+{"key": "979780763", "hash": 979780763, "en": "Rockwell Recipes: Medical Brew", "zh": "罗克韦尔配方：医疗药酒"}
+{"key": "470826765", "hash": 470826765, "en": "Rockwell Recipes: Megalania Kibble", "zh": "罗克韦尔配方：古巨蜥饲料"}
+{"key": "3442240356", "hash": 3442240356, "en": "Rockwell Recipes: Megalosaurus Kibble", "zh": "罗克韦尔配方：斑龙饲料"}
+{"key": "3354315131", "hash": 3354315131, "en": "Rockwell Recipes: Microraptor Kibble", "zh": "罗克韦尔配方：小盗龙饲料"}
+{"key": "4271219050", "hash": 4271219050, "en": "Rockwell Recipes: Mindwipe Tonic", "zh": "罗克韦尔配方：遗忘汤"}
+{"key": "1223621289", "hash": 1223621289, "en": "Rockwell Recipes: Moschops Kibble", "zh": "罗克韦尔配方：麝足兽饲料"}
+{"key": "2039394477", "hash": 2039394477, "en": "Rockwell Recipes: Oviraptor Kibble", "zh": "罗克韦尔配方：窃蛋龙饲料"}
+{"key": "887963495", "hash": 887963495, "en": "Rockwell Recipes: Pachycephalosaurus Kibble", "zh": "罗克韦尔配方：肿头龙饲料"}
+{"key": "2119274814", "hash": 2119274814, "en": "Rockwell Recipes: Pachyrhinosaurus Kibble", "zh": "罗克韦尔配方：厚鼻龙饲料"}
+{"key": "524960306", "hash": 524960306, "en": "Rockwell Recipes: Parasaur Kibble", "zh": "罗克韦尔配方：副栉龙饲料"}
+{"key": "1012990167", "hash": 1012990167, "en": "Rockwell Recipes: Pegomastax Kibble", "zh": "罗克韦尔配方：双坚颌龙饲料"}
+{"key": "305267584", "hash": 305267584, "en": "Rockwell Recipes: Pelagornis Kibble", "zh": "罗克韦尔配方：伪齿鸟饲料"}
+{"key": "278483944", "hash": 278483944, "en": "Rockwell Recipes: Pteranodon Kibble", "zh": "罗克韦尔配方：无齿翼龙饲料"}
+{"key": "2215375741", "hash": 2215375741, "en": "Rockwell Recipes: Pulmonoscorpius Kibble", "zh": "罗克韦尔配方：巨蝎饲料"}
+{"key": "1394788739", "hash": 1394788739, "en": "Rockwell Recipes: Quetzalcoatlus Kibble", "zh": "罗克韦尔配方：风神翼龙饲料"}
+{"key": "2185475821", "hash": 2185475821, "en": "Rockwell Recipes: Raptor Kibble", "zh": "罗克韦尔配方：迅猛龙饲料"}
+{"key": "3601073553", "hash": 3601073553, "en": "Rockwell Recipes: Sarcosuchus Kibble", "zh": "罗克韦尔配方：帝鳄饲料"}
+{"key": "613660605", "hash": 613660605, "en": "Rockwell Recipes: Shadow Steak Saute", "zh": "罗克韦尔配方：暗影牛排"}
+{"key": "1201636690", "hash": 1201636690, "en": "Rockwell Recipes: Spinosaur Kibble", "zh": "罗克韦尔配方：棘背龙饲料"}
+{"key": "2725226374", "hash": 2725226374, "en": "Rockwell Recipes: Stegosaurus Kibble", "zh": "罗克韦尔配方：剑龙饲料"}
+{"key": "1078332169", "hash": 1078332169, "en": "Rockwell Recipes: Tapejara Kibble", "zh": "罗克韦尔配方：古神翼龙饲料"}
+{"key": "780468383", "hash": 780468383, "en": "Rockwell Recipes: Terror Bird Kibble", "zh": "罗克韦尔配方：骇鸟饲料"}
+{"key": "577814946", "hash": 577814946, "en": "Rockwell Recipes: Therizinosaur Kibble", "zh": "罗克韦尔配方：镰刀龙饲料"}
+{"key": "2555278617", "hash": 2555278617, "en": "Rockwell Recipes: Titanoboa Kibble", "zh": "罗克韦尔配方：泰坦巨蟒饲料"}
+{"key": "2100434560", "hash": 2100434560, "en": "Rockwell Recipes: Triceratops Kibble", "zh": "罗克韦尔配方：三角龙饲料"}
+{"key": "434517228", "hash": 434517228, "en": "Rockwell Recipes: Troodon Kibble", "zh": "罗克韦尔配方：伤齿龙饲料"}
+{"key": "201688434", "hash": 201688434, "en": "Rockwell Recipes: Tyrannosaurus Kibble", "zh": "罗克韦尔配方：霸王龙饲料"}
+{"key": "3420076320", "hash": 3420076320, "en": "Rockwell Record #1", "zh": "罗克韦尔的笔记#1"}
+{"key": "763781169", "hash": 763781169, "en": "Rockwell Record #10", "zh": "罗克韦尔的笔记#10"}
+{"key": "2503608148", "hash": 2503608148, "en": "Rockwell Record #11", "zh": "罗克韦尔的笔记#11"}
+{"key": "2274339002", "hash": 2274339002, "en": "Rockwell Record #12", "zh": "罗克韦尔的笔记#12"}
+{"key": "1060360159", "hash": 1060360159, "en": "Rockwell Record #13", "zh": "罗克韦尔的笔记#13"}
+{"key": "2732914534", "hash": 2732914534, "en": "Rockwell Record #14", "zh": "罗克韦尔的笔记#14"}
+{"key": "442011651", "hash": 442011651, "en": "Rockwell Record #15", "zh": "罗克韦尔的笔记#15"}
+{"key": "149766125", "hash": 149766125, "en": "Rockwell Record #16", "zh": "罗克韦尔的笔记#16"}
+{"key": "2958121096", "hash": 2958121096, "en": "Rockwell Record #17", "zh": "罗克韦尔的笔记#17"}
+{"key": "3895609566", "hash": 3895609566, "en": "Rockwell Record #18", "zh": "罗克韦尔的笔记#18"}
+{"key": "1351495611", "hash": 1351495611, "en": "Rockwell Record #19", "zh": "罗克韦尔的笔记#19"}
+{"key": "3647968974", "hash": 3647968974, "en": "Rockwell Record #2", "zh": "罗克韦尔的笔记#2"}
+{"key": "2735302610", "hash": 2735302610, "en": "Rockwell Record #20", "zh": "罗克韦尔的笔记#20"}
+{"key": "464847031", "hash": 464847031, "en": "Rockwell Record #21", "zh": "罗克韦尔的笔记#21"}
+{"key": "151039833", "hash": 151039833, "en": "Rockwell Record #22", "zh": "罗克韦尔的笔记#22"}
+{"key": "2981939260", "hash": 2981939260, "en": "Rockwell Record #23", "zh": "罗克韦尔的笔记#23"}
+{"key": "745271429", "hash": 745271429, "en": "Rockwell Record #24", "zh": "罗克韦尔的笔记#24"}
+{"key": "2497157088", "hash": 2497157088, "en": "Rockwell Record #25", "zh": "罗克韦尔的笔记#25"}
+{"key": "2254583822", "hash": 2254583822, "en": "Rockwell Record #26", "zh": "罗克韦尔的笔记#26"}
+{"key": "1054760811", "hash": 1054760811, "en": "Rockwell Record #27", "zh": "罗克韦尔的笔记#27"}
+{"key": "1723682621", "hash": 1723682621, "en": "Rockwell Record #28", "zh": "罗克韦尔的笔记#28"}
+{"key": "3724617816", "hash": 3724617816, "en": "Rockwell Record #29", "zh": "罗克韦尔的笔记#29"}
+{"key": "1641279915", "hash": 1641279915, "en": "Rockwell Record #3", "zh": "罗克韦尔的笔记#3"}
+{"key": "1872979788", "hash": 1872979788, "en": "Rockwell Record #30", "zh": "罗克韦尔的笔记#30"}
+{"key": "4228172050", "hash": 4228172050, "en": "Rockwell Record #4", "zh": "罗克韦尔的笔记#4"}
+{"key": "1152953975", "hash": 1152953975, "en": "Rockwell Record #5", "zh": "罗克韦尔的笔记#5"}
+{"key": "1443692953", "hash": 1443692953, "en": "Rockwell Record #6", "zh": "罗克韦尔的笔记#6"}
+{"key": "4004603644", "hash": 4004603644, "en": "Rockwell Record #7", "zh": "罗克韦尔的笔记#7"}
+{"key": "3067246250", "hash": 3067246250, "en": "Rockwell Record #8", "zh": "罗克韦尔的笔记#8"}
+{"key": "242094543", "hash": 242094543, "en": "Rockwell Record #9", "zh": "罗克韦尔的笔记#9"}
+{"key": "392733215", "hash": 392733215, "en": "Rockwell Tentacle", "zh": "罗克韦尔触手"}
+{"key": "624072566", "hash": 624072566, "en": "Rockwell Trophy (Alpha)", "zh": "罗克韦尔战利品（困难）"}
+{"key": "3087040272", "hash": 3087040272, "en": "Rockwell Trophy (Beta)", "zh": "罗克韦尔战利品（中等）"}
+{"key": "1418774620", "hash": 1418774620, "en": "Rockwell Trophy (Gamma)", "zh": "罗克韦尔战利品（简单）"}
+{"key": "1255929253", "hash": 1255929253, "en": "Rockwell is expelling mutagen.", "zh": "罗克韦尔正在释放诱变剂"}
+{"key": "1851017938", "hash": 1851017938, "en": null, "zh": "罗克韦尔终于不复存在了，因为肯定没有什么能在那场方舟的毁灭中幸存下来。"}
+{"key": "2150142946", "hash": 2150142946, "en": "Rockwell's Proliferation", "zh": "罗克韦尔增殖地"}
+{"key": "191988344", "hash": 191988344, "en": null, "zh": "罗克韦尔，你这个老家伙又成功了！ 母子都挺过来了，帖木儿是个让人骄傲的父亲，而你的头还贴在他的肩上。我是怎么成为帖木儿宴会上的贵宾的呢？我不能说我喜欢血腥的活动比如燃烧凤凰表演，但食物很美味。\n\n我也肯定会抓住帖木儿一时的善意，用方尖碑、神器和它们赋予凡人的无穷力量的耳语充斥他的耳朵。 这些想法可能需要时间才能付诸行动，但只要小心一些，我就有可能把他变成我的一枚棋子。"}
+{"key": "2303264330", "hash": 2303264330, "en": "RockwellTentacle", "zh": "罗克韦尔触手"}
+{"key": "3349865030", "hash": 3349865030, "en": "RockwellTentacle (Alpha)", "zh": "罗克韦尔触手（困难）"}
+{"key": "1303100619", "hash": 1303100619, "en": "RockwellTentacle (Beta)", "zh": "罗克韦尔触手（中等）"}
+{"key": "3054026092", "hash": 3054026092, "en": "RockwellTentacle (Gamma)", "zh": "罗克韦尔触手（简单）"}
+{"key": "1614353428", "hash": 1614353428, "en": "Rocky Rock", "zh": "石岩"}
+{"key": "3150262646", "hash": 3150262646, "en": "Roll Rat", "zh": "翻滚鼠"}
+{"key": "2127308872", "hash": 2127308872, "en": "Roll Rat Saddle", "zh": "翻滚鼠鞍[Roll Rat Saddle]"}
+{"key": "1597466618", "hash": 1597466618, "en": "Rolling River", "zh": "轰鸣湾"}
+{"key": "2410302302", "hash": 2410302302, "en": "Rolling River Falls", "zh": "轰鸣湾瀑布"}
+{"key": "3316457235", "hash": 3316457235, "en": "Rollrat (1-2)", "zh": "Rollrat (1-2)"}
+{"key": "1802131494", "hash": 1802131494, "en": "Romantic", "zh": "罗曼蒂克"}
+{"key": "3993128931", "hash": 3993128931, "en": "Roof", "zh": "屋顶"}
+{"key": "336777463", "hash": 336777463, "en": "Root", "zh": "Root"}
+{"key": "273144747", "hash": 273144747, "en": "Root Canyon", "zh": "根须峡谷"}
+{"key": "3430849830", "hash": 3430849830, "en": "Rooted", "zh": "树根缠绕"}
+{"key": "1066133995", "hash": 1066133995, "en": "Rope Ladder", "zh": "绳梯[Rope Ladder]"}
+{"key": "1782720694", "hash": 1782720694, "en": "Round", "zh": "周目"}
+{"key": "3138495344", "hash": 3138495344, "en": "Round Complete!", "zh": "已完成一个周目!"}
+{"key": "307835313", "hash": 307835313, "en": "Royalty Coloring", "zh": "皇家色染料[Royalty Coloring]"}
+{"key": "1552196068", "hash": 1552196068, "en": "Rubble Bear", "zh": "碎石恐熊"}
+{"key": "1668612741", "hash": 1668612741, "en": "Rubble Golem", "zh": "遗迹傀儡"}
+{"key": "4069258114", "hash": 4069258114, "en": "Ruffle Some Feathers", "zh": "怒羽冲冠"}
+{"key": "3923006130", "hash": 3923006130, "en": "Rug", "zh": "地毯"}
+{"key": "1754701982", "hash": 1754701982, "en": "Rugged Bluff", "zh": "崎岖峭壁"}
+{"key": "3015085022", "hash": 3015085022, "en": "Ruins of Etain", "zh": "伊泰恩废墟"}
+{"key": "2809293477", "hash": 2809293477, "en": "Ruins of Nosti", "zh": "诺斯蒂遗址"}
+{"key": "623787890", "hash": 623787890, "en": "Ruins of Nosti - Deep Well", "zh": "诺斯蒂遗址深井"}
+{"key": "470845410", "hash": 470845410, "en": "Ruins of Nosti - Descent", "zh": "诺斯蒂遗址斜坡"}
+{"key": "53357377", "hash": 53357377, "en": "Ruins of Nosti - Entrance", "zh": "诺斯蒂遗址入口"}
+{"key": "867798332", "hash": 867798332, "en": "Ruins of Nosti - Old City", "zh": "诺斯蒂遗址古城"}
+{"key": "2497453368", "hash": 2497453368, "en": "Run", "zh": "跑步"}
+{"key": "4222970041", "hash": 4222970041, "en": "RunPressed", "zh": "RunPressed"}
+{"key": "1580549673", "hash": 1580549673, "en": "RunReleased", "zh": "RunReleased"}
+{"key": "3546476607", "hash": 3546476607, "en": "RunTogglePressed", "zh": "RunTogglePressed"}
+{"key": "2664152484", "hash": 2664152484, "en": "RunToggleReleased", "zh": "RunToggleReleased"}
+{"key": "3548308994", "hash": 3548308994, "en": "Runes:", "zh": "符文："}
+{"key": "13090643", "hash": 13090643, "en": "Runestone", "zh": "符文石"}
+{"key": "3419375750", "hash": 3419375750, "en": "Runestones", "zh": "符文石"}
+{"key": "4239199513", "hash": 4239199513, "en": "Runheimr Forest", "zh": "鲁恩海姆森林"}
+{"key": "3823431558", "hash": 3823431558, "en": "Runheimr Mountains", "zh": "鲁恩海姆山"}
+{"key": "192482349", "hash": 192482349, "en": "Runheimr Stronghold", "zh": "鲁恩海姆堡垒"}
+{"key": "1127051317", "hash": 1127051317, "en": "Running", "zh": "运行中"}
+{"key": "4177297232", "hash": 4177297232, "en": "S", "zh": "S"}
+{"key": "677177832", "hash": 677177832, "en": "S.U.M.P", "zh": "人工集水区"}
+{"key": "3911529615", "hash": 3911529615, "en": "SADDLE", "zh": "鞍"}
+{"key": "3006318103", "hash": 3006318103, "en": "SANTIAGO", "zh": "圣地亚哥"}
+{"key": "1401519671", "hash": 1401519671, "en": null, "zh": "虚弱无力！"}
+{"key": "2574229010", "hash": 2574229010, "en": "SAVE", "zh": "保存"}
+{"key": "3494077884", "hash": 3494077884, "en": "SAVE A PRESET", "zh": "保存为预设"}
+{"key": "1900827445", "hash": 1900827445, "en": "SAVE FAVORITE", "zh": "保存收藏"}
+{"key": "3246131176", "hash": 3246131176, "en": "SAVE PAINT", "zh": "保存图画"}
+{"key": "1096537914", "hash": 1096537914, "en": "SAVED PAINTINGS", "zh": "已保存的图画"}
+{"key": "3133549064", "hash": 3133549064, "en": "SCORCHED EARTH", "zh": "焦土"}
+{"key": "1056096945", "hash": 1056096945, "en": "SCORCHED EARTH:\nPut your survival skills to the test as you find yourself stranded naked, dehydrated & starving in a vast desert. Even the most seasoned ARK survivors must quickly find water, hunt for food, harvest, craft items, and build shelter to have any chance for survival. Use skills honed on ARK's Island to kill, tame, breed, and ride the fantastical new creatures that have evolved to survive the Desert's ultra harsh conditions, including... DRAGONS!", "zh": "焦土：\n赤身裸体地被困在一片广袤的沙漠中，又饥又渴，即便是最老练的方舟生存者，想要存活下来也必须迅速找到水源，寻找食物，采集资源，制作道具并且搭建栖身之处。用从遥远的孤岛上磨炼出的技能来击杀，驯养，繁育和骑乘这些在沙漠超严苛条件下进化求存的神秘新生物，其中包括...双足翼龙！"}
+{"key": "1680509325", "hash": 1680509325, "en": "SCREEN SPACE AMBIENT OCCLUSION:", "zh": "屏幕空间环境光吸收："}
+{"key": "2596798205", "hash": 2596798205, "en": "SCROLL", "zh": "滚动"}
+{"key": "2654750888", "hash": 2654750888, "en": "SCUBA", "zh": "潜水服"}
+{"key": "4215463480", "hash": 4215463480, "en": "SCUBA Flippers", "zh": "潜水脚蹼[SCUBA Flippers]"}
+{"key": "4033626881", "hash": 4033626881, "en": "SCUBA Goggles", "zh": "潜水护目镜[SCUBA Goggles]"}
+{"key": "833501909", "hash": 833501909, "en": "SCUBA Leggings", "zh": "潜水裤[SCUBA Leggings]"}
+{"key": "1686681898", "hash": 1686681898, "en": "SCUBA Mask", "zh": "潜水面具[SCUBA Mask]"}
+{"key": "3093998992", "hash": 3093998992, "en": "SCUBA Tank", "zh": "潜水服[SCUBA Tank]"}
+{"key": "2783377894", "hash": 2783377894, "en": "SD (1-3)", "zh": "SD (1-3)"}
+{"key": "1606975752", "hash": 1606975752, "en": "SEARCHING...", "zh": "正在搜索……"}
+{"key": "122433061", "hash": 122433061, "en": "SECONDARY ATTACK", "zh": "副武器"}
+{"key": "1699880386", "hash": 1699880386, "en": "SELECT A PAINTING", "zh": "选择一个图画"}
+{"key": "2019157718", "hash": 2019157718, "en": "SELECT PLAYER TO VIEW", "zh": "选择需观察的玩家"}
+{"key": "3445946068", "hash": 3445946068, "en": "SELECT UNIT:", "zh": "选择单位:"}
+{"key": "3250445537", "hash": 3250445537, "en": "SELECTED GROUP:", "zh": "所选小组："}
+{"key": "2374756502", "hash": 2374756502, "en": "SEND", "zh": "发送"}
+{"key": "1454214508", "hash": 1454214508, "en": "SERVER INFO", "zh": "服务器信息"}
+{"key": "2278272978", "hash": 2278272978, "en": "SESSION", "zh": "服务器"}
+{"key": "1391139910", "hash": 1391139910, "en": "SESSION FILTER:", "zh": "筛选服务器："}
+{"key": "1448958000", "hash": 1448958000, "en": "SESSION LIST", "zh": "服务器列表"}
+{"key": "80915192", "hash": 80915192, "en": "SESSIONS ON CLUSTER", "zh": "集群服务器"}
+{"key": "354556655", "hash": 354556655, "en": "SET", "zh": "设置"}
+{"key": "773102129", "hash": 773102129, "en": "SET ACTIVE GROUP", "zh": "设为激活的小组"}
+{"key": "4162803841", "hash": 4162803841, "en": "SET GAMMA 1 (WHEN PERMITTED):", "zh": "设置伽马值1："}
+{"key": "2980679042", "hash": 2980679042, "en": "SET GAMMA 2 (WHEN PERMITTED):", "zh": "设置伽马值2："}
+{"key": "507076268", "hash": 507076268, "en": "SET PIN NUMBER", "zh": "设置密码"}
+{"key": "3454248053", "hash": 3454248053, "en": "SET TRANSPONDER FREQUENCY", "zh": "设置发射器频率"}
+{"key": "849852197", "hash": 849852197, "en": "SET TRIBE GOVERNANCE\n(ONLY ALLOWED ONCE!)", "zh": "设置部落管理模式\n(只能使用一次!)"}
+{"key": "2732848912", "hash": 2732848912, "en": "SFX VOLUME:", "zh": "音效音量："}
+{"key": "2826248125", "hash": 2826248125, "en": "SHELTER", "zh": "庇护所"}
+{"key": "895168235", "hash": 895168235, "en": "SHORE SLOPE:", "zh": "岸坡斜率："}
+{"key": "3288804170", "hash": 3288804170, "en": "SHORE TREE DENSITY:", "zh": "岸边树木密度："}
+{"key": "1846464433", "hash": 1846464433, "en": "SHORELINE START OFFSET:", "zh": "海岸线起始偏移量："}
+{"key": "1846559699", "hash": 1846559699, "en": "SHORELINE THICKNESS:", "zh": "海岸线宽度："}
+{"key": "3845533929", "hash": 3845533929, "en": "SHOULDERS", "zh": "肩部"}
+{"key": "1880199150", "hash": 1880199150, "en": "SHOW\nENGRAMS", "zh": "显示\n印痕"}
+{"key": "1632444007", "hash": 1632444007, "en": "SHOW CREATIVE MODE:", "zh": "显示建造模式："}
+{"key": "1946823667", "hash": 1946823667, "en": "SHOW FLOATING DAMAGE TEXT:", "zh": "显示浮动伤害信息："}
+{"key": "479571956", "hash": 479571956, "en": "SHOW ITEM SELECTOR BUTTON:", "zh": "显示物品选择器按钮："}
+{"key": "3424319729", "hash": 3424319729, "en": "SHOW MAP PLAYER LOCATION:", "zh": "小地图显示玩家位置："}
+{"key": "3838398504", "hash": 3838398504, "en": "SHOW PASSWORD PROTECTED:", "zh": "显示密码保护："}
+{"key": "2983358483", "hash": 2983358483, "en": "SIMPLE DISTANCE CHARACTER MOVEMENT:", "zh": "简化远处角色的动画效果："}
+{"key": "392857180", "hash": 392857180, "en": "SKIN COLOR", "zh": "皮肤颜色"}
+{"key": "646251464", "hash": 646251464, "en": "SKY QUALITY:", "zh": "天空品质："}
+{"key": "754790472", "hash": 754790472, "en": "SNOW BIOME LOCATION:", "zh": "雪地生物群落位置："}
+{"key": "2450608974", "hash": 2450608974, "en": "SNOW BIOME SIZE:", "zh": "雪地生物群落大小："}
+{"key": "263938962", "hash": 263938962, "en": "SNOW GRASS DENSITY:", "zh": "雪地草丛密度："}
+{"key": "1290567789", "hash": 1290567789, "en": "SNOW MOUNTAIN GRASS DENSITY:", "zh": "雪山草地密度："}
+{"key": "3282190743", "hash": 3282190743, "en": "SNOW MOUNTAINS TREE DENSITY:", "zh": "雪山树木密度："}
+{"key": "986050413", "hash": 986050413, "en": "SNOW SHORE TREE DENSITY:", "zh": "雪地岸边树木密度："}
+{"key": "3384149627", "hash": 3384149627, "en": "SNOW TREE DENSITY:", "zh": "雪地树木密度："}
+{"key": "2958671027", "hash": 2958671027, "en": "SORT\nITEMS BY", "zh": "按如下\n规则排序"}
+{"key": "462315468", "hash": 462315468, "en": "SORT BY DISTANCE", "zh": "按距离排序"}
+{"key": "3644317555", "hash": 3644317555, "en": "SORT BY:", "zh": "排序方式："}
+{"key": "2811687843", "hash": 2811687843, "en": "SORT IN ASCENDING ORDER", "zh": "升序排列"}
+{"key": "613261656", "hash": 613261656, "en": "SOUTH REGION 1 END:", "zh": "南部地区1终点："}
+{"key": "4129973613", "hash": 4129973613, "en": "SOUTH REGION 1 START:", "zh": "南部地区1起点："}
+{"key": "2090010736", "hash": 2090010736, "en": "SOUTH REGION 2 END:", "zh": "南部地区2终点："}
+{"key": "1060466130", "hash": 1060466130, "en": "SOUTH REGION 2 START:", "zh": "南部地区2起点："}
+{"key": "4256591191", "hash": 4256591191, "en": "SOUTH REGION 3 END:", "zh": "南部地区3终点："}
+{"key": "3471796344", "hash": 3471796344, "en": "SOUTH REGION 3 START:", "zh": "南部地区3起点："}
+{"key": "922541229", "hash": 922541229, "en": "SPAWN REGION", "zh": "出生区域"}
+{"key": "597289382", "hash": 597289382, "en": "SPAYED", "zh": "阉割了"}
+{"key": "3944575559", "hash": 3944575559, "en": "SPECIAL REWARD", "zh": "特别奖励"}
+{"key": "599801346", "hash": 599801346, "en": "SPECIAL:", "zh": "特殊："}
+{"key": "1624299027", "hash": 1624299027, "en": "SPEED", "zh": "速度"}
+{"key": "3119567469", "hash": 3119567469, "en": "SPEED:", "zh": "速度："}
+{"key": "3905368990", "hash": 3905368990, "en": "SPLIT ITEM", "zh": "拆分物品"}
+{"key": "4193896574", "hash": 4193896574, "en": "SPLIT ONE", "zh": "分出一个"}
+{"key": "3577956716", "hash": 3577956716, "en": "SPOILING TIME:", "zh": "腐坏时间："}
+{"key": "31568028", "hash": 31568028, "en": "STAMINA", "zh": "耐力"}
+{"key": "3162019310", "hash": 3162019310, "en": "STAMINA:", "zh": "耐力："}
+{"key": "2441137734", "hash": 2441137734, "en": "START", "zh": "开始"}
+{"key": "3372732797", "hash": 3372732797, "en": "START MISSION", "zh": "开始任务"}
+{"key": "2865925521", "hash": 2865925521, "en": "START TRACKING", "zh": "开始追踪"}
+{"key": "3392733048", "hash": 3392733048, "en": "STATS", "zh": "属性"}
+{"key": "278535312", "hash": 278535312, "en": "STATUS NOTIFICATIONS:", "zh": "状态通知："}
+{"key": "3515959647", "hash": 3515959647, "en": "STEAM DISCOUNT CODE: \n%s", "zh": "Steam优惠码: \n%s"}
+{"key": "4232238620", "hash": 4232238620, "en": "STOP EXPLORER NOTE AUDIO ON CLOSE:", "zh": "关闭时停止探险家的笔记音频：\n"}
+{"key": "4003101679", "hash": 4003101679, "en": "STOP TRACKING", "zh": "停止追踪"}
+{"key": "3874838749", "hash": 3874838749, "en": "STORAGE", "zh": "存储空间"}
+{"key": "3274083433", "hash": 3274083433, "en": "STORAGE MODE", "zh": "存储与维修模式"}
+{"key": "250253918", "hash": 250253918, "en": "STORY ARKS", "zh": "主线方舟"}
+{"key": "1634613379", "hash": 1634613379, "en": "STRAFE LEFT:", "zh": "向左平移："}
+{"key": "117166750", "hash": 117166750, "en": "STRAFE RIGHT:", "zh": "向右平移："}
+{"key": "476528736", "hash": 476528736, "en": "STRUCTURE DAMAGE:", "zh": "建筑物攻击伤害的系数："}
+{"key": "858901551", "hash": 858901551, "en": "STRUCTURE DMG REPAIR COOLDOWN:", "zh": "建筑物修复冷却时间的系数："}
+{"key": "569999611", "hash": 569999611, "en": "STRUCTURE OWNERSHIP", "zh": "建筑所有权"}
+{"key": "2659559430", "hash": 2659559430, "en": "STRUCTURE PREVENT RESOURCE RADIUS MULTIPLIER:", "zh": "建筑物周围禁止资源刷新半径的系数："}
+{"key": "4059150518", "hash": 4059150518, "en": "STRUCTURE REQUIRES REPAIRS UPON STORAGE", "zh": " 将建筑物修复后才能收起它放入背包"}
+{"key": "694454062", "hash": 694454062, "en": "STRUCTURE RESISTANCE:", "zh": "建筑物承受伤害的系数："}
+{"key": "3142788941", "hash": 3142788941, "en": "STRUGGLING!", "zh": "奋力挣扎!"}
+{"key": "1415218204", "hash": 1415218204, "en": "STUN", "zh": "STUN"}
+{"key": "3772247140", "hash": 3772247140, "en": "SUB SURFACE SCATTERING (REQUIRES RESTART):", "zh": "子表面散射（需要重启）："}
+{"key": "105059379", "hash": 105059379, "en": "SUBTOTAL", "zh": "小计"}
+{"key": "4045223561", "hash": 4045223561, "en": "SUCCESS!", "zh": "成功!"}
+{"key": "2626307332", "hash": 2626307332, "en": "SUPERLONGLASTNAME", "zh": "SUPERLONGLASTNAME"}
+{"key": "4050080835", "hash": 4050080835, "en": "SUPERMAN", "zh": "超人"}
+{"key": "343880365", "hash": 343880365, "en": "SUPPLIED", "zh": "补给"}
+{"key": "1612517896", "hash": 1612517896, "en": "SUPPLY CRATE LOOT QUALITY:", "zh": "补给箱奖励品质："}
+{"key": "3619632600", "hash": 3619632600, "en": "SURVIVAL GUIDE", "zh": "生存指南"}
+{"key": "441264747", "hash": 441264747, "en": "SURVIVETHEARK.COM", "zh": "方舟：生存进化"}
+{"key": "400318931", "hash": 400318931, "en": "SURVIVOR PROFILE", "zh": "生存者资料"}
+{"key": "3897629783", "hash": 3897629783, "en": "SW", "zh": "西南部"}
+{"key": "189607436", "hash": 189607436, "en": "SW (1)", "zh": "SW (1)"}
+{"key": "4096293330", "hash": 4096293330, "en": "SW 1", "zh": "西南部 1"}
+{"key": "3869103676", "hash": 3869103676, "en": "SW 2", "zh": "西南部 2"}
+{"key": "1579266393", "hash": 1579266393, "en": "SW 3", "zh": "西南部 3"}
+{"key": "4129852455", "hash": 4129852455, "en": "SW Tropics", "zh": "西南部热带海岛"}
+{"key": "2907935064", "hash": 2907935064, "en": "Saber (1-2)", "zh": "Saber (1-2)"}
+{"key": "1643745734", "hash": 1643745734, "en": "Saber (1-3)", "zh": "Saber (1-3)"}
+{"key": "1123298349", "hash": 1123298349, "en": "Saber (2-4)", "zh": "Saber (2-4)"}
+{"key": "2982620047", "hash": 2982620047, "en": "Saber Coast", "zh": "军刀海岸"}
+{"key": "1571580983", "hash": 1571580983, "en": "Saber Crest", "zh": "军刀山顶"}
+{"key": "1578294391", "hash": 1578294391, "en": "Saber Jungle", "zh": "军刀丛林"}
+{"key": "3271374489", "hash": 3271374489, "en": "Saber Lagoon", "zh": "军刀环礁岛"}
+{"key": "3690303264", "hash": 3690303264, "en": "Saber Reef", "zh": "军刀礁"}
+{"key": "4009798195", "hash": 4009798195, "en": "Saber Ridge", "zh": "军刀岭"}
+{"key": "3731378234", "hash": 3731378234, "en": "Saber Slalom", "zh": "剑齿虎障碍滑雪"}
+{"key": "42845719", "hash": 42845719, "en": "Sabertooth", "zh": "剑齿虎"}
+{"key": "3976759329", "hash": 3976759329, "en": "Sabertooth (1-2)", "zh": "Sabertooth (1-2)"}
+{"key": "2577521962", "hash": 2577521962, "en": "Sabertooth Dossier", "zh": "剑齿虎图鉴"}
+{"key": "1963221141", "hash": 1963221141, "en": "Sabertooth Saddle", "zh": "剑齿虎鞍[Sabertooth Saddle]"}
+{"key": "3257943465", "hash": 3257943465, "en": "Sabertooth Salmon", "zh": "剑齿鲑鱼"}
+{"key": "1026811905", "hash": 1026811905, "en": "Sabertooth Salmon Dossier", "zh": "剑齿鲑鱼图鉴"}
+{"key": "575477309", "hash": 575477309, "en": "Sable Pools", "zh": "紫貂池"}
+{"key": "2777876841", "hash": 2777876841, "en": "Saddle", "zh": "鞍"}
+{"key": "245586529", "hash": 245586529, "en": "Saddle BPs", "zh": "鞍具蓝图"}
+{"key": "159226055", "hash": 159226055, "en": "Saddle can craft metal items on the go!", "zh": "随时可以制作金属物品的鞍子！"}
+{"key": "2483781492", "hash": 2483781492, "en": "Saddle can craft useful chemical supplies on the go!", "zh": "随时可以制作化学物品的鞍子！"}
+{"key": "3991002582", "hash": 3991002582, "en": "Saddles", "zh": "鞍"}
+{"key": "1310701668", "hash": 1310701668, "en": "Saddles (Quality)", "zh": "鞍 (质量)"}
+{"key": "2651605548", "hash": 2651605548, "en": "Saddles T1", "zh": "Saddles T1"}
+{"key": "2360993218", "hash": 2360993218, "en": "Saddles T2", "zh": "Saddles T2"}
+{"key": "872776359", "hash": 872776359, "en": "Saddles T3", "zh": "Saddles T3"}
+{"key": "1423101508", "hash": 1423101508, "en": "Sadly, my Fria Curry trials cannot begin immediately, as the volunteers have a much more difficult journey to Rockwell Manor than I. After all, I couldn't very well carry every one of them on Archimedes. Yes, the Argentavis could clutch one in his talons, but I've always found the practice to be barbaric. The rest of the ARK may be embroiled in feudal savagery, but a gentleman always maintains his class and dignity!\n\nAt any rate, I must have my assistants renovate the guest compound. Naturally I would never let strangers into the manor proper, but there's no reason their stay should not reflect my civilized standards.", "zh": "很遗憾，志愿者们要来一趟罗克韦尔庄园并非易事，所以我的菲拉咖喱试验还不能马上开展。我总不能让阿基米德把他们都带上来。\n\n没错，阿根廷巨鹰可以用爪子攫住一个人，可我总觉得那种做法太过野蛮。大部分方舟尚属封建蛮夷之地，但是一位绅士绝不会放弃自己的风度和尊严！\n\n无论如何，我一定要让助手们整理好客房。我当然不会让陌生人深入庄园，但也没有道理不以礼相待。"}
+{"key": "3253661982", "hash": 3253661982, "en": "Safari Hat", "zh": "探险帽"}
+{"key": "2138884762", "hash": 2138884762, "en": "Safely carries a lot of water, but is also a bit heavy.", "zh": "可随身携带许多水，但水瓶本身有点重。"}
+{"key": "1010787717", "hash": 1010787717, "en": "Safely carries a lot of water, but is also a bit heavy. Cools you down when drinking from it!", "zh": "可随身携带许多水，但水瓶本身有点重。喝一口冰爽一下吧！"}
+{"key": "2412024961", "hash": 2412024961, "en": "Safely carries a sizable amount of water, and is reasonably lightweight.", "zh": "可随身携带大量水，水壶本身重量较轻。"}
+{"key": "600994992", "hash": 600994992, "en": "Safely carries a sizable amount of water, and is reasonably lightweight. Cools you down when drinking from it!", "zh": "可随身携带大量水，水壶本身重量较轻。喝一口冰爽一下吧！"}
+{"key": "9036943", "hash": 9036943, "en": "Sail", "zh": "船帆"}
+{"key": "1863225193", "hash": 1863225193, "en": "Sailor's Rest", "zh": "水手之栖"}
+{"key": "1807312557", "hash": 1807312557, "en": "Salmon (1-3)", "zh": "Salmon (1-3)"}
+{"key": "1114755679", "hash": 1114755679, "en": "Salmon (2-3)", "zh": "Salmon (2-3)"}
+{"key": "3437797773", "hash": 3437797773, "en": "Salmon 1-2", "zh": "Salmon 1-2"}
+{"key": "1951713000", "hash": 1951713000, "en": "Salmon 1-3", "zh": "Salmon 1-3"}
+{"key": "2980017596", "hash": 2980017596, "en": "Salmon Three To Five", "zh": "鲑鱼3-5"}
+{"key": "3999472939", "hash": 3999472939, "en": "Salute", "zh": "致敬"}
+{"key": "3734988042", "hash": 3734988042, "en": "Sanctuary", "zh": "庇护所"}
+{"key": "692215983", "hash": 692215983, "en": "Sanctuary Central (Recommended)", "zh": "庇护所中心 (推荐)"}
+{"key": "1912498083", "hash": 1912498083, "en": "Sanctuary East (Recommended)", "zh": "庇护所东部 (推荐)"}
+{"key": "2937993336", "hash": 2937993336, "en": "Sanctuary Obelisk", "zh": "庇护所方尖碑"}
+{"key": "2848891860", "hash": 2848891860, "en": "Sanctuary Park", "zh": "庇护所公园"}
+{"key": "941963608", "hash": 941963608, "en": "Sanctuary Parkway", "zh": "庇护所林荫大道"}
+{"key": "2489196769", "hash": 2489196769, "en": "Sanctuary South (Recommended)", "zh": "庇护所南部 (推荐)"}
+{"key": "2547942061", "hash": 2547942061, "en": "Sanctuary South East (Recommended)", "zh": "庇护所东南部 (推荐)"}
+{"key": "2481006473", "hash": 2481006473, "en": "Sanctuary West", "zh": "庇护所西部"}
+{"key": "3489187193", "hash": 3489187193, "en": "Sand", "zh": "沙[Sand]"}
+{"key": "2816427773", "hash": 2816427773, "en": "Sand Storm", "zh": "沙尘暴"}
+{"key": "3248361153", "hash": 3248361153, "en": "Sandfoot Plains", "zh": "沙脚平原"}
+{"key": "999788109", "hash": 999788109, "en": "Sands of Change", "zh": "变革沙滩"}
+{"key": "2396550360", "hash": 2396550360, "en": "Sands of The Four Mouths", "zh": "四河入海沙滩"}
+{"key": "3882153908", "hash": 3882153908, "en": "Sands of The Four Mouths (Hard)", "zh": "四河入海沙滩 (困难)"}
+{"key": "277728332", "hash": 277728332, "en": "Sandworms (2)", "zh": "Sandworms (2)"}
+{"key": "2930383800", "hash": 2930383800, "en": "Sanguine Drain", "zh": "血液榨取"}
+{"key": "3677484483", "hash": 3677484483, "en": "Sanguine Elixir", "zh": "血之灵药"}
+{"key": "3309280521", "hash": 3309280521, "en": "Sanic", "zh": "音速"}
+{"key": "4095303163", "hash": 4095303163, "en": "Santa Costume", "zh": "圣诞老人时装"}
+{"key": "82259401", "hash": 82259401, "en": "Santa Emote", "zh": "“圣诞老人笑声”表情"}
+{"key": "1818643572", "hash": 1818643572, "en": "Santa Hat", "zh": "圣诞帽"}
+{"key": "3171481725", "hash": 3171481725, "en": "Santa Laugh", "zh": "圣诞老人笑声"}
+{"key": "935552672", "hash": 935552672, "en": "Santiago's Axe", "zh": "圣地亚哥的斧头"}
+{"key": "4190763055", "hash": 4190763055, "en": "Santiago's Log #1", "zh": "圣地亚哥的日志#1"}
+{"key": "1286642690", "hash": 1286642690, "en": "Santiago's Log #10", "zh": "圣地亚哥的日志#10"}
+{"key": "4094491495", "hash": 4094491495, "en": "Santiago's Log #11", "zh": "圣地亚哥的日志#11"}
+{"key": "3870905481", "hash": 3870905481, "en": "Santiago's Log #12", "zh": "圣地亚哥的日志#12"}
+{"key": "1577399276", "hash": 1577399276, "en": "Santiago's Log #13", "zh": "圣地亚哥的日志#13"}
+{"key": "3285322581", "hash": 3285322581, "en": "Santiago's Log #14", "zh": "圣地亚哥的日志#14"}
+{"key": "2070834224", "hash": 2070834224, "en": "Santiago's Log #15", "zh": "圣地亚哥的日志#15"}
+{"key": "1776010206", "hash": 1776010206, "en": "Santiago's Log #16", "zh": "圣地亚哥的日志#16"}
+{"key": "3513230523", "hash": 3513230523, "en": "Santiago's Log #17", "zh": "圣地亚哥的日志#17"}
+{"key": "2298787053", "hash": 2298787053, "en": "Santiago's Log #18", "zh": "圣地亚哥的日志#18"}
+{"key": "834196360", "hash": 834196360, "en": "Santiago's Log #19", "zh": "圣地亚哥的日志#19"}
+{"key": "3950794689", "hash": 3950794689, "en": "Santiago's Log #2", "zh": "圣地亚哥的日志#2"}
+{"key": "3258948577", "hash": 3258948577, "en": "Santiago's Log #20", "zh": "圣地亚哥的日志#20"}
+{"key": "2055470212", "hash": 2055470212, "en": "Santiago's Log #21", "zh": "圣地亚哥的日志#21"}
+{"key": "1748390762", "hash": 1748390762, "en": "Santiago's Log #22", "zh": "圣地亚哥的日志#22"}
+{"key": "3498718223", "hash": 3498718223, "en": "Santiago's Log #23", "zh": "圣地亚哥的日志#23"}
+{"key": "1297943734", "hash": 1297943734, "en": "Santiago's Log #24", "zh": "圣地亚哥的日志#24"}
+{"key": "4125191123", "hash": 4125191123, "en": "Santiago's Log #25", "zh": "圣地亚哥的日志#25"}
+{"key": "3881092157", "hash": 3881092157, "en": "Santiago's Log #26", "zh": "圣地亚哥的日志#26"}
+{"key": "1609081688", "hash": 1609081688, "en": "Santiago's Log #27", "zh": "圣地亚哥的日志#27"}
+{"key": "126595854", "hash": 126595854, "en": "Santiago's Log #28", "zh": "圣地亚哥的日志#28"}
+{"key": "3208107115", "hash": 3208107115, "en": "Santiago's Log #29", "zh": "圣地亚哥的日志#29"}
+{"key": "1405104292", "hash": 1405104292, "en": "Santiago's Log #3", "zh": "圣地亚哥的日志#3"}
+{"key": "244685695", "hash": 244685695, "en": "Santiago's Log #30", "zh": "圣地亚哥的日志#30"}
+{"key": "3457615901", "hash": 3457615901, "en": "Santiago's Log #4", "zh": "圣地亚哥的日志#4"}
+{"key": "1990946680", "hash": 1990946680, "en": "Santiago's Log #5", "zh": "圣地亚哥的日志#5"}
+{"key": "1679736982", "hash": 1679736982, "en": "Santiago's Log #6", "zh": "圣地亚哥的日志#6"}
+{"key": "3701647347", "hash": 3701647347, "en": "Santiago's Log #7", "zh": "圣地亚哥的日志#7"}
+{"key": "2227287973", "hash": 2227287973, "en": "Santiago's Log #8", "zh": "圣地亚哥的日志#8"}

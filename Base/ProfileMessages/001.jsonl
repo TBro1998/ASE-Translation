@@ -1,0 +1,10 @@
+{"key": "DLCNotInstalledGStadia", "hash": 2700435902, "en": "Additional Game Content Not Purchased", "zh": "未购买额外游戏内容"}
+{"key": "DLCNotInstalledStadia", "hash": 2700435902, "en": "Additional Game Content Not Purchased", "zh": "未购买额外游戏内容"}
+{"key": "DLCNotInstalled", "hash": 1216246316, "en": "DLC Not Installed", "zh": "DLC未安装"}
+{"key": "DLCPleaseDownloadFromStoreInvite", "hash": 3532287493, "en": "Invitation failed. The required DLC has not yet been installed. Continue to the store to install it?", "zh": "邀请失败。所需要的DLC尚未安装。是否继续到商店安装它？"}
+{"key": "SignInChange", "hash": 3757841581, "en": "Sign in status change occurred.", "zh": "登录情况已经改变"}
+{"key": "DLCPleaseDownloadFromStore", "hash": 1232271059, "en": "The required DLC has not yet been installed. Continue to the store to install it?", "zh": "尚未安装所需的DLC。前往商店吗？"}
+{"key": "DLCPleaseDownloadFromStoreGStadia", "hash": 1818839872, "en": "The required additional game content has not yet been purchased. Go to the Stadia store to purchase the Add On Content.", "zh": "尚未购买所需的额外游戏内容，请到商店购买额外内容。"}
+{"key": "DLCPleaseDownloadFromStoreStadia", "hash": 1818839872, "en": "The required additional game content has not yet been purchased. Go to the Stadia store to purchase the Add On Content.", "zh": "尚未购买所需的额外游戏内容，请到商店购买额外内容。"}
+{"key": "NeedLicense", "hash": 1488387202, "en": "The signed in users do not have a license for this game. Please purchase ShooterGame from the Xbox Marketplace or sign in a user with a valid license.", "zh": "登陆用户没有游戏权限。请从Xbox市场购买Shooter Game或者使用有效账户登陆"}
+{"key": "PairingChanged", "hash": 242822555, "en": "Your controller has been paired to another profile, would you like to switch to this new profile now? Selecting YES will sign out of the previous profile.", "zh": "你的控制器已经加载了另外的资料，你想现在就切换到它吗？选择 YES 会登出先前的资料"}

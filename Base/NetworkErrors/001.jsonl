@@ -1,0 +1,18 @@
+{"key": "ServerAtCapacitySS", "hash": 3136152730, "en": "A maximum of '{0}' splitscreen players are allowed", "zh": "最多允许 {0} 个分屏玩家"}
+{"key": "GenericConnectionFailed", "hash": 821884316, "en": "Connection Failed.", "zh": "连接失败。"}
+{"key": "CreateSessionFailed", "hash": 2683122791, "en": "Failed to create session.", "zh": "无法创建对话"}
+{"key": "HostClosedConnection", "hash": 1998898636, "en": "Host closed the connection.", "zh": "主机已经关闭了连接。"}
+{"key": "HostHasLeft", "hash": 603210548, "en": "Host has left the game.", "zh": "主机已经离开游戏"}
+{"key": "ServerHostingDifferentGame", "hash": 4095657670, "en": "Incompatible game connection.", "zh": "不兼容的游戏连接。"}
+{"key": "InvalidAttempt", "hash": 2965038130, "en": "Invalid Attempt, already authenticating.", "zh": "Invalid Attempt, already authenticating."}
+{"key": "InvalidPlayerController", "hash": 654574499, "en": "Invalid Player Controller", "zh": "玩家控制器无效"}
+{"key": "InvalidPassword", "hash": 1334081322, "en": "Invalid Server Password.", "zh": "服务器密码无效"}
+{"key": "InvalidAuthToken", "hash": 2197501327, "en": "Invalid authentication token.", "zh": "Steam验证码无效"}
+{"key": "JoinSessionFailed", "hash": 2173316595, "en": "Join failed.", "zh": "无法加入游戏"}
+{"key": "NETDISCONNECTMSG", "hash": 2805310133, "en": "NETDISCONNECT MSG", "zh": "网络连接断开的消息"}
+{"key": "OSSMissing", "hash": 4164724327, "en": "OSS missing", "zh": "开放源码软件缺失"}
+{"key": "ClientReliableBufferOverflow", "hash": 2336311915, "en": "Outgoing reliable buffer overflow", "zh": "Outgoing reliable buffer overflow"}
+{"key": "GenericPendingConnectionFailed", "hash": 3246518009, "en": "Pending Connection Failed.", "zh": "Pending Connection Failed."}
+{"key": "ServerAtCapacity", "hash": 1247497205, "en": "Server full.", "zh": "服务器已满。"}
+{"key": "HostQuit", "hash": 2102247661, "en": "The host has quit the match.", "zh": "主机已经退出比赛"}
+{"key": "TravelSessionFailed", "hash": 3953813560, "en": "Travel to Session failed.", "zh": "传送到游戏失败"}

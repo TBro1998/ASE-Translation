@@ -1,0 +1,500 @@
+{"key": "2215504812", "hash": 2215504812, "en": "Failed to add", "zh": "添加失败"}
+{"key": "448665565", "hash": 448665565, "en": "Failed to fetch your survivors list, please try again later.", "zh": "无法获取您的生存者列表，请稍后再试。"}
+{"key": "715460188", "hash": 715460188, "en": "Farming takes a long time, but gives long-term results.", "zh": "种植需要花费大量时间，但是可以一劳永逸。"}
+{"key": "1354701884", "hash": 1354701884, "en": "Fast Travel (Drops Items)", "zh": "快速传送 (掉落物品)"}
+{"key": "4065137133", "hash": 4065137133, "en": "Favorite", "zh": "收藏"}
+{"key": "1366998140", "hash": 1366998140, "en": "Feed %s To Tame", "zh": "喂养%s来驯养"}
+{"key": "1297243580", "hash": 1297243580, "en": "Feed %s to comfort %s!", "zh": "喂 %s 以安抚 %s!"}
+{"key": "3280407454", "hash": 3280407454, "en": "Female ", "zh": "雌性 "}
+{"key": "3543199212", "hash": 3543199212, "en": "Fences are great for keeping your dinosaurs safe while you're logged off the island.", "zh": "栅栏可以在你下线后有效保护好你的恐龙。"}
+{"key": "1532351364", "hash": 1532351364, "en": "Fertilizer: %i", "zh": "\n\n\n\n\n化肥: %i"}
+{"key": "3431682260", "hash": 3431682260, "en": "Finding Game", "zh": "寻找游戏"}
+{"key": "4013505230", "hash": 4013505230, "en": "Fire is the most simple tool for warming the body, cooking food, and for keeping warm. Any source will do!", "zh": "火焰是温暖身体，烧制食物最简单的工具。任何可燃物都可以用！"}
+{"key": "3421781167", "hash": 3421781167, "en": "Fire keeps you warm, so pull out your Torch or stand near a Campfire if you're too cold.", "zh": "火焰可以温暖你的身体，所以当你感到寒冷时拿出火把或者待在篝火边吧。"}
+{"key": "1432948125", "hash": 1504970047, "en": "Floating HUDs Allowed\n", "zh": "浮动HUD 已启用\n"}
+{"key": "2584649565", "hash": 1731079053, "en": "Floating HUDs Disabled\n", "zh": "浮动HUD 已禁用\n"}
+{"key": "787225589", "hash": 787225589, "en": "Follow Dist: %s", "zh": "跟随距离: %s"}
+{"key": "4058094031", "hash": 4058094031, "en": "Following: %s", "zh": "正在跟随: %s"}
+{"key": "1684901575", "hash": 1684901575, "en": "Following: %s, Dist: %s", "zh": "正在跟随: %s, 距离: %s"}
+{"key": "1316732856", "hash": 1316732856, "en": "Food: ", "zh": "食物: "}
+{"key": "2257281714", "hash": 2257281714, "en": "For Mission: ", "zh": "任务："}
+{"key": "3373487397", "hash": 3373487397, "en": "Foundation", "zh": "地基"}
+{"key": "658215421", "hash": 658215421, "en": "Freeze ", "zh": "冻结 "}
+{"key": "4280443354", "hash": 4280443354, "en": "Fruitling", "zh": "结果期"}
+{"key": "4199508969", "hash": 4199508969, "en": "GAME MODES", "zh": "游戏模式"}
+{"key": "1686348825", "hash": 1686348825, "en": "GAMMA", "zh": "简单"}
+{"key": "133520334", "hash": 133520334, "en": "GAMMA (%s)", "zh": "简单 (%s)"}
+{"key": "4216452060", "hash": 4216452060, "en": "GENESIS", "zh": "创世纪1"}
+{"key": "3359655815", "hash": 3359655815, "en": "GENESIS PART 2", "zh": "创世纪2 "}
+{"key": "1950034892", "hash": 1950034892, "en": "GENESIS: PART 1", "zh": "创世纪1"}
+{"key": "1720615970", "hash": 1720615970, "en": "GENESIS: PART 2", "zh": "创世纪2"}
+{"key": "228908787", "hash": 228908787, "en": "GHz]", "zh": "GHz]"}
+{"key": "447346111", "hash": 447346111, "en": "GROUP: ", "zh": "小组： "}
+{"key": "3852415973", "hash": 3852415973, "en": "Game Mode", "zh": "游戏模式"}
+{"key": "1244206633", "hash": 1244206633, "en": "Gender: Female", "zh": "性别：雌性"}
+{"key": "177439519", "hash": 177439519, "en": "Gender: Male", "zh": "性别：雄性"}
+{"key": "406130611", "hash": 406130611, "en": "Gender: N/A", "zh": "性别：无"}
+{"key": "1994877171", "hash": 1994877171, "en": "Generating procedural ARK", "zh": "正在生成随机方舟"}
+{"key": "1227960384", "hash": 1227960384, "en": "Genesis", "zh": "创世纪"}
+{"key": "2977713392", "hash": 2977713392, "en": "Gestation: %.1f%%", "zh": "妊娠进度：%.1f%%"}
+{"key": "3603518638", "hash": 3603518638, "en": "Gestation: %.1f%% (%s)", "zh": "妊娠进度：%.1f%% (%s)"}
+{"key": "1447312032", "hash": 1447312032, "en": "Global", "zh": "全服"}
+{"key": "1435413686", "hash": 1435413686, "en": "Grasslands have the largest creatures and plenty of resources. Beware of giant carnivores!", "zh": "草原上有着体型最大的生物和丰富的资源。但是要当心那些巨型食肉动物！"}
+{"key": "2034438928", "hash": 2034438928, "en": "Greenhouse Effect: %.1f %%", "zh": "\n\n\n\n\n温室加成：%.1f %%"}
+{"key": "527485707", "hash": 527485707, "en": "Grind (%i)", "zh": "研磨 (%i)"}
+{"key": "2851007513", "hash": 2851007513, "en": "Grind All", "zh": "全部研磨"}
+{"key": "672823187", "hash": 672823187, "en": "Growthling", "zh": "茂盛期"}
+{"key": "2999105056", "hash": 1042323136, "en": "Hardcore Mode\n", "zh": "硬汉模式\n"}
+{"key": "1332757148", "hash": 1332757148, "en": "Harvest This!", "zh": "采集这个！"}
+{"key": "1851695822", "hash": 1851695822, "en": "Hatchets get more Wood, Stone, and Hide than picks.", "zh": "斧头比镐子可以采集到更多的木头，石头和兽皮。"}
+{"key": "359408058", "hash": 359408058, "en": "Head Hair Style: ", "zh": "头部发型： "}
+{"key": "3891437097", "hash": 3891437097, "en": "Health: ", "zh": "生命值: "}
+{"key": "3406468518", "hash": 3406468518, "en": "Health: %.0f/%.0f", "zh": "生命值: %.0f/%.0f"}
+{"key": "3460530355", "hash": 3460530355, "en": "Hexagons", "zh": "六角币"}
+{"key": "1352743142", "hash": 1352743142, "en": "Hide ", "zh": "隐藏 [Hide ]"}
+{"key": "1899425478", "hash": 1899425478, "en": "Hide Embryo Stats", "zh": "隐藏胚胎属性"}
+{"key": "3027221575", "hash": 3027221575, "en": "Hide Hat", "zh": "隐藏头盔[Hide Hat]"}
+{"key": "546374199", "hash": 546374199, "en": "High", "zh": "远"}
+{"key": "2581822449", "hash": 2581822449, "en": "Highest", "zh": "最远"}
+{"key": "797716849", "hash": 797716849, "en": "Hit this to harvest resources.", "zh": "单击开火键收集资源"}
+{"key": "3356543239", "hash": 3356543239, "en": "Hold to Colorize", "zh": "长按以上色"}
+{"key": "3401487086", "hash": 3401487086, "en": "Hold to Extend Ladder", "zh": "长按以延长绳梯"}
+{"key": "319884242", "hash": 319884242, "en": "Hold to Open ", "zh": "长按以开启 "}
+{"key": "848945916", "hash": 848945916, "en": "Hold to Retract Ladder", "zh": "长按以缩短绳梯"}
+{"key": "1775786458", "hash": 1775786458, "en": "Hold to Unfreeze ", "zh": "长按以解冻 "}
+{"key": "236776231", "hash": 236776231, "en": "Host BuildId Mismatch", "zh": "主机ID不符合"}
+{"key": "3023736190", "hash": 3023736190, "en": "Host Connection Timeout", "zh": "主机连接超时"}
+{"key": "4141512889", "hash": 4141512889, "en": "Host Dedicated Server", "zh": "主机专用服务器"}
+{"key": "1757242543", "hash": 1757242543, "en": "Host Pending Connection Timeout", "zh": "主机连接超时"}
+{"key": "1901506937", "hash": 1901506937, "en": "Host: %s (%i m)", "zh": "主机：%s (%i 米)"}
+{"key": "3797705193", "hash": 3797705193, "en": "If the Tribe leader leaves the Tribe, the next person in line to succeed becomes the new Tribe leader.", "zh": "假如部落领袖离开了部落，那下一个顺位者自动继承为新领袖。"}
+{"key": "2431077220", "hash": 2431077220, "en": "Imprint on %s", "zh": "留痕于 %s"}
+{"key": "3582055001", "hash": 3582055001, "en": "Imprinted By: ", "zh": "留痕者："}
+{"key": "2728433769", "hash": 2728433769, "en": "Imprinting +%i%%!", "zh": "留痕度 +%i%%!"}
+{"key": "700677863", "hash": 700677863, "en": "Increase Tribe Inventory Access Rank: %i", "zh": "增加物品栏等级: %i"}
+{"key": "3482595229", "hash": 3482595229, "en": "Incubating (%s)", "zh": "孵化中 (%s)"}
+{"key": "3179507570", "hash": 3179507570, "en": "Incubating... (%s)", "zh": "孵化中...(%s)"}
+{"key": "544313203", "hash": 544313203, "en": "Incubation Boost: %.1f%%", "zh": "孵化提升：%.1f%%"}
+{"key": "1079301218", "hash": 1079301218, "en": "Indoors", "zh": "室内"}
+{"key": "55853036", "hash": 55853036, "en": "Ineligible for mission: %s", "zh": "不符合任务要求：%s"}
+{"key": "3137400886", "hash": 3137400886, "en": "Inside prep area for mission:", "zh": "位于任务准备区中："}
+{"key": "4008337693", "hash": 4008337693, "en": "Inspect", "zh": "查看"}
+{"key": "4063864405", "hash": 4063864405, "en": "Insufficient Resources to Repair", "zh": "修复材料不足"}
+{"key": "1704504204", "hash": 1704504204, "en": "Insufficient Stamina to jump!", "zh": "耐力不足，无法跳跃！"}
+{"key": "969399994", "hash": 969399994, "en": "Insufficient Stamina!", "zh": "耐力不足！"}
+{"key": "1994984084", "hash": 1994984084, "en": "Inventory is too heavy to climb!", "zh": "负重无法攀爬！"}
+{"key": "1706493206", "hash": 1706493206, "en": "Inventory is too heavy to jump!", "zh": "你过重了，无法跳跃！"}
+{"key": "1026632713", "hash": 1026632713, "en": "Invite To Alliance '%s'", "zh": "邀请联盟%s"}
+{"key": "1883527459", "hash": 1883527459, "en": "Is your Door too high to step into? Build a ramp beneath it!", "zh": "你把大门造的太高了？在门口放一块斜板吧！"}
+{"key": "3276302692", "hash": 3276302692, "en": "It's easy to get lost on the ARK, remember to check your map! It's an invaluable survival tool.", "zh": "身处方舟世界太容易迷路了，记得随时查看你的地图！它是一件无价的求生工具。"}
+{"key": "3763054366", "hash": 3763054366, "en": "Item Container", "zh": "物品容器"}
+{"key": "3897604648", "hash": 3897604648, "en": "Item Downloads Disabled", "zh": "物品下载 已禁用"}
+{"key": "20584597", "hash": 20584597, "en": "Item Not Uploaded", "zh": "物品未被上传"}
+{"key": "1805828950", "hash": 1805828950, "en": "Item Rating: %.2f", "zh": "物品等级: %.2f"}
+{"key": "526352557", "hash": 526352557, "en": "Items Not Allowed", "zh": "无法传输物品"}
+{"key": "966318538", "hash": 966318538, "en": "JOIN", "zh": "加入"}
+{"key": "2040839607", "hash": 2040839607, "en": "JOIN LAST PLAYED SESSION", "zh": "加入之前的服务器"}
+{"key": "720863158", "hash": 720863158, "en": "Joining a tribe has many benefits. Invite your friends, and rule the ARK!", "zh": "加入部落有许多好处。邀请你的朋友来一起体验方舟吧！"}
+{"key": "2118794415", "hash": 2118794415, "en": "Joining server %s...", "zh": "加入服务器 %s"}
+{"key": "1780744285", "hash": 1780744285, "en": "Joining session...", "zh": "正加入游戏…"}
+{"key": "2857297041", "hash": 2857297041, "en": "Jump", "zh": "跳跃"}
+{"key": "4009984691", "hash": 4009984691, "en": "Jungles have more trees than any biome. They also have smaller, faster creatures.", "zh": "丛林中的树木比其他地貌环境多很多。其中的生物也更小更迅捷。"}
+{"key": "3088245503", "hash": 3088245503, "en": "Juvenile ", "zh": "幼崽 "}
+{"key": "2197808152", "hash": 2197808152, "en": "Keeping a cache of items off the beaten track and away from other players can get you back on your feet if you die!", "zh": "把你暂时不需要的东西藏在远离人烟的地方，可以帮助你复活后迅速恢复元气！"}
+{"key": "3182462738", "hash": 3182462738, "en": "Kicked", "zh": "被移除"}
+{"key": "882752952", "hash": 882752952, "en": "Kicked: You were idle for too long!", "zh": "已被踢出：长时间不活跃！"}
+{"key": "518994905", "hash": 518994905, "en": "King Titan Terminal", "zh": "君王泰坦终端"}
+{"key": "3493908835", "hash": 3493908835, "en": "LAN", "zh": "局域网"}
+{"key": "848967398", "hash": 502348450, "en": "LEARN \"", "zh": "学习“"}
+{"key": "4254337070", "hash": 4254337070, "en": "LEAVE GAME", "zh": "离开游戏"}
+{"key": "3911825498", "hash": 3911825498, "en": "LEVEL-UP IS AVAILABLE! Access Inventory To Apply It!", "zh": "升级了！打开物品栏加点！"}
+{"key": "291906262", "hash": 291906262, "en": "LOADING FAILED", "zh": "加载失败"}
+{"key": "31588409", "hash": 31588409, "en": "LOADING...", "zh": "正在加载……"}
+{"key": "1391712323", "hash": 1391712323, "en": "LOST ISLAND", "zh": "失落之岛"}
+{"key": "1922777348", "hash": 1922777348, "en": "LUNAR BIOME MISSIONS", "zh": "月球生态圈任务"}
+{"key": "3949726096", "hash": 3949726096, "en": "Ladder", "zh": "梯子"}
+{"key": "3031519315", "hash": 3031519315, "en": "Latitude: %.2f - Longitude: %.2f", "zh": "\n纬度: %.2f - 经度: %.2f"}
+{"key": "603929018", "hash": 603929018, "en": "Learn Engram", "zh": "学习印痕技能"}
+{"key": "3291308735", "hash": 194091872, "en": "Learn on\nAberration\n", "zh": "需在\n畸变中学习\n"}
+{"key": "26503969", "hash": 572669870, "en": "Learn on\nExtinction\n", "zh": "需在\n灭绝中学习\n"}
+{"key": "2371119910", "hash": 1369753880, "en": "Learn on\nGenesis\n", "zh": "需在\n创世纪1中学习\n"}
+{"key": "2510717824", "hash": 1314135505, "en": "Learn on\nGenesis 2\n", "zh": "需在\n创世纪2中学习\n"}
+{"key": "3517957856", "hash": 3300482829, "en": "Learn on\nScorched Earth\n", "zh": "需在\n焦土中学习\n"}
+{"key": "2665004256", "hash": 2665004256, "en": "Learned Engram: %s", "zh": "已学习的印痕：%s"}
+{"key": "4079200773", "hash": 4079200773, "en": "Learned Tekgram: %s", "zh": "已学习的泰克印痕：%s"}
+{"key": "3977883943", "hash": 3977883943, "en": "Leave Tribe", "zh": "离开部落"}
+{"key": "4226423583", "hash": 4226423583, "en": "Left/Right Arrows to Cycle Target, Spacebar to Detach", "zh": "左/右箭头切换目标，[Spacebar] 空格键分离，[Delete] 打开景深菜单"}
+{"key": "1373332855", "hash": 1373332855, "en": "Left/Right Arrows to Next Tribe Member", "zh": "左/右箭切换下一个部落成员"}
+{"key": "3062582093", "hash": 3062582093, "en": "Light Fire", "zh": "点火"}
+{"key": "3259723675", "hash": 3259723675, "en": "Loading procedural ARK from the cache", "zh": "正在从缓存中加载随机方舟"}
+{"key": "1825421995", "hash": 1825421995, "en": "Local", "zh": "本地"}
+{"key": "176079536", "hash": 176079536, "en": "Location", "zh": "地点"}
+{"key": "2372028996", "hash": 2372028996, "en": "Lock", "zh": "上锁"}
+{"key": "143338928", "hash": 143338928, "en": "Locked", "zh": "已锁"}
+{"key": "1206628776", "hash": 1206628776, "en": "Login lock invalid!", "zh": "登录锁无效！"}
+{"key": "2165434709", "hash": 2165434709, "en": "Loot crates cannot be purchased while swimming or falling.", "zh": "游泳或坠落时无法购买战利品箱。"}
+{"key": "4024618519", "hash": 4024618519, "en": "Lost/timedout connection to host.", "zh": "与主机丢失连接/超时"}
+{"key": "2156087113", "hash": 2156087113, "en": "Lost/timedout pending connection to host.", "zh": "连接主机时丢失连接/超时"}
+{"key": "2979993132", "hash": 2979993132, "en": "Low", "zh": "近"}
+{"key": "962716548", "hash": 962716548, "en": "Lowest", "zh": "最近"}
+{"key": "2326104980", "hash": 2326104980, "en": "MISSION AVAILABLE", "zh": "任务可用"}
+{"key": "3279829253", "hash": 3279829253, "en": "MISSION COMPLETED", "zh": "任务完成"}
+{"key": "3327364808", "hash": 3327364808, "en": "MISSION WILL BE AVAILABLE IN %s", "zh": "任务在 %s 后可用"}
+{"key": "1225794546", "hash": 1225794546, "en": "MOVE SELECTED ITEM TO", "zh": "移动选中物品至"}
+{"key": "2898181449", "hash": 2898181449, "en": "MY SURVIVORS", "zh": "我的生存者"}
+{"key": "4065738872", "hash": 4065738872, "en": "MYSTERIOUS ARK", "zh": "神秘的方舟"}
+{"key": "238289224", "hash": 238289224, "en": "Male ", "zh": "雄性 "}
+{"key": "911643637", "hash": 911643637, "en": "Male and Female animals can often be distinguished by their color patterns, with the males of many species tending to have brighter colors.", "zh": "生物通常可以按照它们的颜色来区分雄雌，雄性生物往往颜色更加鲜艳。"}
+{"key": "1034168155", "hash": 984342720, "en": "Map Player Location Disabled\n", "zh": "地图玩家位置 已禁用\n"}
+{"key": "3928917320", "hash": 1940242364, "en": "Map Player Location Enabled\n", "zh": "地图玩家位置 已启用\n"}
+{"key": "1376857370", "hash": 1376857370, "en": "Map save not found on disk!", "zh": "未能在磁盘上找到地图存档！"}
+{"key": "4187949143", "hash": 721122521, "en": "Map: %s\n\n", "zh": "地图: %s  \n\n"}
+{"key": "3704931537", "hash": 3704931537, "en": "Marker Already Exists", "zh": "标记已存在"}
+{"key": "3827632082", "hash": 3827632082, "en": "Mating: %.1f%%", "zh": "交配进度：%.1f%%"}
+{"key": "2287304776", "hash": 2287304776, "en": "Maturation: %.1f%%", "zh": "发育进度：%.1f%%"}
+{"key": "2430768777", "hash": 2430768777, "en": "Max No. of markers reached", "zh": "标记数量已达上限"}
+{"key": "2333074505", "hash": 2333074505, "en": "Maximum Items Reached", "zh": "达到最大物品数量"}
+{"key": "3111834598", "hash": 3111834598, "en": "Maximum Survivor Level %i to Open", "zh": "打开需生存者低于 %i 级"}
+{"key": "3403603394", "hash": 3403603394, "en": "Maximum Survivors Reached", "zh": "达到最大生存者数量"}
+{"key": "3678539620", "hash": 3678539620, "en": "Me", "zh": "我"}
+{"key": "3469406434", "hash": 3469406434, "en": "Medium", "zh": "中"}
+{"key": "2948935827", "hash": 2948935827, "en": "Melee Attack to Apply More Coloring!", "zh": "点击攻击键来使用更多染料！"}
+{"key": "912489373", "hash": 912489373, "en": "Melee Attack to Harvest", "zh": "攻击来采集资源"}
+{"key": "3425515391", "hash": 3425515391, "en": "Merge-Tribe Accept Invitation To Tribe: %s", "zh": "联合部落接受部落: %s邀请"}
+{"key": "1157751519", "hash": 1157751519, "en": "Midling", "zh": "幼苗期"}
+{"key": "1995707264", "hash": 1261661415, "en": "Mission Completed.\n", "zh": "任务已完成。\n"}
+{"key": "162938505", "hash": 162938505, "en": "Mission In Progress %s", "zh": "正在进行中的任务 %s"}
+{"key": "3814711168", "hash": 3814711168, "en": "Mission is unsupported and marked complete", "zh": "任务不受支持并标记为完成"}
+{"key": "1000287830", "hash": 903828444, "en": "Mod Description: %s \n", "zh": "Mod描述: %s \n"}
+{"key": "1775573881", "hash": 3472527370, "en": "Mod Name: %s\n", "zh": "Mod名称: %s\n"}
+{"key": "2295657887", "hash": 2295657887, "en": "Mod Version Mismatch", "zh": "Mod版本不符"}
+{"key": "2785190957", "hash": 2785190957, "en": "Mount", "zh": "驾驶"}
+{"key": "1621199271", "hash": 1621199271, "en": "Mountains are one of the only places to find Metal, but the strongest carnivores live there.", "zh": "山上是少数几个可以找到金属的地方之一，但是各种凶悍的食肉动物也常出没于那里。"}
+{"key": "366930307", "hash": 366930307, "en": "Move to water to Mate.", "zh": "移至水中交配。"}
+{"key": "2648985497", "hash": 2648985497, "en": "Must at least level %i", "zh": "必须至少 %i 级"}
+{"key": "2936236341", "hash": 2936236341, "en": "Must be after %s and before %s", "zh": "必须在 %s 之后和 %s 之前"}
+{"key": "4026837957", "hash": 4026837957, "en": "Must be after %s or before %s", "zh": "必须在 %s 之后或 %s 之前"}
+{"key": "1542416224", "hash": 1542416224, "en": "Must be at least level %d to start this mission.", "zh": "必须至少达到 %d 级才能开始此任务。"}
+{"key": "956158267", "hash": 956158267, "en": "Must be between levels %i and %i", "zh": "必须在 %i 和 %i 级之间"}
+{"key": "2222056136", "hash": 2222056136, "en": "Must complete Pre-Req Mission: %s", "zh": "必须完成前置任务：%s"}
+{"key": "2709122339", "hash": 2709122339, "en": "N/A", "zh": "无"}
+{"key": "1473499048", "hash": 1473499048, "en": "NAME", "zh": "名称"}
+{"key": "2971263988", "hash": 2971263988, "en": "NAME (ASC)", "zh": "名称（升序）"}
+{"key": "2864131145", "hash": 2864131145, "en": "NAME (DESC)", "zh": "名称（降序）"}
+{"key": "1162917178", "hash": 1162917178, "en": "NAME YOUR CHARACTER PRESET", "zh": "输入预设角色的名称"}
+{"key": "1724339252", "hash": 1724339252, "en": "NAME YOUR NEW ALLIANCE", "zh": "输入新联盟的名称"}
+{"key": "408046295", "hash": 408046295, "en": "NAME YOUR NEW GROUP", "zh": "输入新群组的名称"}
+{"key": "1996681549", "hash": 1996681549, "en": "NEUTERED", "zh": "绝育"}
+{"key": "1696348506", "hash": 1696348506, "en": "NO AMMO", "zh": "无弹药"}
+{"key": "1403121270", "hash": 1403121270, "en": "NO FUEL", "zh": "无燃料"}
+{"key": "2758066884", "hash": 2758066884, "en": "NON-DEDICATED ARKS", "zh": "非专用主机方舟"}
+{"key": "3823009799", "hash": 3823009799, "en": "NON-DEDICATED SESSIONS", "zh": "非专用主机游戏"}
+{"key": "4035614393", "hash": 4035614393, "en": "Name It!", "zh": "起个名字！"}
+{"key": "2177756303", "hash": 2177756303, "en": "Name Your %s!", "zh": "给你的%s起名字!"}
+{"key": "1214218224", "hash": 1214218224, "en": "Narcoberries can knock out even the toughest of creatures. They're a potent tranquilizer.", "zh": "黑色浆果可以迷倒最凶悍的生物。他们是强效镇定剂。"}
+{"key": "331837657", "hash": 331837657, "en": "Network Failure Message", "zh": "网络错误信息"}
+{"key": "955083829", "hash": 955083829, "en": "Neuter", "zh": "绝育"}
+{"key": "2682956532", "hash": 2682956532, "en": "Neutral", "zh": "中立"}
+{"key": "2100211812", "hash": 2100211812, "en": "New Tribe", "zh": "新部落"}
+{"key": "1623950186", "hash": 1623950186, "en": "Night vision is Off", "zh": "夜视功能关闭"}
+{"key": "2025708871", "hash": 2025708871, "en": "Night vision is On", "zh": "夜视功能开启"}
+{"key": "2139585469", "hash": 2139585469, "en": "No Character", "zh": "无角色"}
+{"key": "3934022225", "hash": 3934022225, "en": "No Fertilizer to deposit.", "zh": "没有可添加的化肥。"}
+{"key": "2123149219", "hash": 2123149219, "en": "No Warning", "zh": "无警告"}
+{"key": "1118937835", "hash": 1118937835, "en": "No missions found on this ARK.", "zh": "在此方舟上找不到任务。"}
+{"key": "938633522", "hash": 938633522, "en": "No room for more Fertilizer.", "zh": "栏位已满，无法添加化肥。"}
+{"key": "2003332297", "hash": 2003332297, "en": "No sessions found!", "zh": "没有发现游戏服务器！"}
+{"key": "311969228", "hash": 311969228, "en": "No surface to climb on!", "zh": "无可攀附的墙面！"}
+{"key": "2779621385", "hash": 2779621385, "en": "No tames allowed", "zh": "不允许使用驯服的生物"}
+{"key": "926086413", "hash": 4278651960, "en": "Non-Hardcore Mode\n", "zh": "非硬汉模式\n"}
+{"key": "1897401797", "hash": 1897401797, "en": "None", "zh": "普通模式"}
+{"key": "4043171037", "hash": 4043171037, "en": "Not Foundation", "zh": "无地基"}
+{"key": "1086532186", "hash": 1086532186, "en": "Not Ready To Poop", "zh": "尚未准备好排泄"}
+{"key": "1476620307", "hash": 1476620307, "en": "Not allowed to download that character onto this server.", "zh": "本服务器禁止下载该角色。"}
+{"key": "235947862", "hash": 235947862, "en": "Not enough stamina to climb!", "zh": "耐力不足，无法攀爬！"}
+{"key": "273553627", "hash": 273553627, "en": "Not only do metal picks and hatchets get rarer resources, they get resources faster, too!", "zh": "金属镐子和斧头不但更容易获取到稀有资源，它们的效率也更高！"}
+{"key": "1584646747", "hash": 1584646747, "en": "Not ready to defecate yet...", "zh": "还没准备好排泄…"}
+{"key": "1286311112", "hash": 1286311112, "en": "Numeric values only(10:90)", "zh": "仅自然数（10:90）"}
+{"key": "2018390446", "hash": 2018390446, "en": "OCEAN BIOME MISSIONS", "zh": "海洋生态圈任务"}
+{"key": "2731409349", "hash": 2731409349, "en": "OFFICIAL DEDICATED ARKS", "zh": "官方专用主机方舟"}
+{"key": "2852269850", "hash": 2852269850, "en": "OFFICIAL LEGACY SERVERS", "zh": "官方始祖服务器"}
+{"key": "3386607528", "hash": 3386607528, "en": "OFFICIAL SERVERS", "zh": "官方服务器"}
+{"key": "2010672823", "hash": 2010672823, "en": "OFFLINE", "zh": "下线"}
+{"key": "4265803950", "hash": 4265803950, "en": "ONLINE", "zh": "在线"}
+{"key": "2294472289", "hash": 2294472289, "en": "Oceans have access to two rare resources: Oil and Silica Pearls.", "zh": "海洋中存在两种稀有资源：油和含硅珍珠。"}
+{"key": "3504368697", "hash": 3504368697, "en": null, "zh": "冒犯性语言"}
+{"key": "4233141012", "hash": 4233141012, "en": null, "zh": "标志中有冒犯性语言！再试一次！"}
+{"key": "2532585267", "hash": 2532585267, "en": null, "zh": "联盟名称中的冒犯性语言！再试一次！"}
+{"key": "3680600866", "hash": 3680600866, "en": null, "zh": "床文本中有冒犯性语言！再试一次！"}
+{"key": "3500621211", "hash": 3500621211, "en": null, "zh": "生物名称中有冒犯性语言！再试一次！"}
+{"key": "4037178520", "hash": 4037178520, "en": null, "zh": "文件夹名称中有冒犯性语言！再试一次！"}
+{"key": "2861722852", "hash": 2861722852, "en": null, "zh": "道具描述中的冒犯性语言！再试一次！"}
+{"key": "497325230", "hash": 497325230, "en": null, "zh": "道具名中有冒犯性语言！再试一次！"}
+{"key": "1403270762", "hash": 1403270762, "en": null, "zh": "道具文本中的冒犯性语言！再试一次！"}
+{"key": "518182552", "hash": 518182552, "en": null, "zh": "名字中有冒犯性语言！再试一次！"}
+{"key": "2460343359", "hash": 2460343359, "en": null, "zh": "无线电文本中有冒犯性语言！再试一次！"}
+{"key": "741561178", "hash": 741561178, "en": null, "zh": "建筑文本中有冒犯性语言！再试一次！"}
+{"key": "591948056", "hash": 591948056, "en": null, "zh": "部落名称中有冒犯性语言！再试一次！"}
+{"key": "1693672875", "hash": 1693672875, "en": null, "zh": "部落等级名称中有冒犯性语言！再试一次！"}
+{"key": "741995268", "hash": 741995268, "en": "Official Ark", "zh": "官方方舟"}
+{"key": "1109180631", "hash": 1109180631, "en": "Official Servers do not allow account sharing.", "zh": "官方服务器不允许共享账号。"}
+{"key": "3502086391", "hash": 3502086391, "en": "Offline Damage Prevented!", "zh": "下线保护中!"}
+{"key": "937518341", "hash": 937518341, "en": "Offline Damage Will be Prevented In: %s", "zh": "下线保护将于倒计时后生效: %s"}
+{"key": "2382908678", "hash": 2382908678, "en": "Only Survivors", "zh": "仅生存者"}
+{"key": "909124945", "hash": 909124945, "en": "Only Survivors & Mounted Creatures", "zh": "仅生存者和有骑手的生物"}
+{"key": "247220655", "hash": 247220655, "en": "Only Survivors or Tamed Creatures", "zh": "仅生存者或已驯养的生物"}
+{"key": "1358124219", "hash": 1358124219, "en": "Only Tamed Creatures", "zh": "仅已驯养的生物"}
+{"key": "2802045478", "hash": 2802045478, "en": "Only Wild Creatures", "zh": "仅野生生物"}
+{"key": "1872535166", "hash": 1872535166, "en": "Only numbers and characters are allowed!", "zh": "只能输入数字和字母！"}
+{"key": "1872545629", "hash": 1872545629, "en": "Only the Tribe leader can invite new members to the Tribe, or Banish them. You can access the Tribe Manager from your Inventory Menu.", "zh": "只有部落领导才能邀请新成员加入或是踢出现有成员。你可以从部落管理器中访问这些功能。"}
+{"key": "731346318", "hash": 731346318, "en": "Open", "zh": "打开"}
+{"key": "2861987143", "hash": 2306778542, "en": "Order:\nDisable Following", "zh": "命令:\n关闭跟随"}
+{"key": "4059873416", "hash": 1745230720, "en": "Order:\nEnable Following", "zh": "命令:\n打开跟随"}
+{"key": "2769259043", "hash": 2769259043, "en": "Outdoors", "zh": "户外"}
+{"key": "770023461", "hash": 770023461, "en": "Owned By: ", "zh": "归属于: "}
+{"key": "2071622556", "hash": 2071622556, "en": "Owner: ", "zh": "所有者: "}
+{"key": "740960344", "hash": 740960344, "en": "Owner: %s", "zh": "所有者: %s"}
+{"key": "399558188", "hash": 399558188, "en": "PATCH %i.%i", "zh": "当前版本%i.%i"}
+{"key": "4189867561", "hash": 4189867561, "en": "PGARK", "zh": "随机方舟"}
+{"key": "3019685387", "hash": 3019685387, "en": "PING", "zh": "延迟"}
+{"key": "4087948050", "hash": 4087948050, "en": "PLACE", "zh": "放置"}
+{"key": "845459687", "hash": 845459687, "en": "PLAYER DEDICATED ARKS", "zh": "玩家专用主机方舟"}
+{"key": "1212248272", "hash": 1212248272, "en": "PLAYERS", "zh": "玩家数"}
+{"key": "2016267821", "hash": 2016267821, "en": "PVE", "zh": "PVE"}
+{"key": "535456128", "hash": 535456128, "en": "PVP", "zh": "PVP"}
+{"key": "138592250", "hash": 138592250, "en": "Parasaurolophus can cover long distances and carry a lot.", "zh": "副栉龙可以长途载重运输物品。"}
+{"key": "1595771614", "hash": 2090347678, "en": "Parents:\n%s\n%s", "zh": "双亲:\n%s\n%s"}
+{"key": "2031771676", "hash": 2031771676, "en": "Passenger Ride", "zh": "乘客骑行"}
+{"key": "3934672951", "hash": 3934672951, "en": "Passive", "zh": "被动"}
+{"key": "3333050974", "hash": 3333050974, "en": "Passive Flee", "zh": "被动逃跑"}
+{"key": "185131073", "hash": 185131073, "en": "Password Max Length: %d", "zh": "密码最长不超过: %d"}
+{"key": "1713820383", "hash": 1713820383, "en": "Performing this action will also delete this Procedurally Generated ARK.", "zh": "执行此操作也将删除该随机方舟。"}
+{"key": "2772959018", "hash": 2772959018, "en": "Personal Owner: %s", "zh": "个人拥有者：%s"}
+{"key": "4035780868", "hash": 4035780868, "en": "Pick Up", "zh": "捡起"}
+{"key": "779512762", "hash": 779512762, "en": "Pick Up. ", "zh": "捡起。"}
+{"key": "3493287122", "hash": 3493287122, "en": "Pick Up.     Pickup All Nearby.", "zh": "捡起 捡起附近全部物品"}
+{"key": "1673619608", "hash": 1673619608, "en": "Pick Up. [%s] Pickup All Nearby.", "zh": "捡起 [%s] 捡起附近全部物品"}
+{"key": "323781641", "hash": 323781641, "en": "Picks get more Thatch, Flint, and Meat than hatchets.", "zh": "镐子比起斧头可以采集到更多的茅草，燧石和生肉。"}
+{"key": "785280904", "hash": 785280904, "en": "Pickup ", "zh": "捡起 "}
+{"key": "2501889996", "hash": 2501889996, "en": "Pickup All Nearby", "zh": "捡起附近所有物品"}
+{"key": "1644081699", "hash": 1644081699, "en": "Pickup allowed for %s", "zh": "回收倒计时 %s"}
+{"key": "2783137535", "hash": 2783137535, "en": "Place", "zh": "放置"}
+{"key": "2258687934", "hash": 2258687934, "en": "PlayerID: %llu, SteamID: %llu", "zh": "玩家ID: %llu, SteamID: %llu"}
+{"key": "3752970369", "hash": 3752970369, "en": "Please ensure the Server you are attempting to join is running the latest version of all Mod content.", "zh": "请确保你尝试加入的服务器运行了所有最新的Mod"}
+{"key": "483418819", "hash": 483418819, "en": "Poop", "zh": "大便"}
+{"key": "1334194494", "hash": 1334194494, "en": "Poop may be gross, but it works as fertilizer.", "zh": "大便虽然恶心，但是作为肥料却很好使。"}
+{"key": "1156551333", "hash": 1156551333, "en": "Powered", "zh": "已供电"}
+{"key": "1425737128", "hash": 1425737128, "en": "Powered (Has Battery)", "zh": "已供能（有电池）"}
+{"key": "3708764808", "hash": 3708764808, "en": "Powered (Using Battery)", "zh": "已供能（正在使用电池）"}
+{"key": "4007774453", "hash": 4007774453, "en": "Powered (Using Solar)", "zh": "已供能（正在使用太阳能）"}
+{"key": "3981526495", "hash": 3981526495, "en": "Procedural Ark", "zh": "随机方舟"}
+{"key": "199227413", "hash": 199227413, "en": "Projectiles: %i", "zh": "载弹量: %i"}
+{"key": "1926417366", "hash": 1926417366, "en": "Promote to Admin of '%s'", "zh": "提升为'%s'的管理员"}
+{"key": "1391772543", "hash": 1391772543, "en": "Put %s in Last Item Slot To Feed!", "zh": "将%s放入最右侧的物品栏来喂养！"}
+{"key": "2362558656", "hash": 2362558656, "en": "Put Out Fire", "zh": "灭火"}
+{"key": "1570142138", "hash": 1570142138, "en": "Put Taming Food in Last Item Slot To Feed!", "zh": "将驯养食物放入最右侧的物品栏来喂养！"}
+{"key": "3258990214", "hash": 1272563204, "en": "PvE, Friendly Fire\n", "zh": "PvE,允许友军误伤\n"}
+{"key": "1346047475", "hash": 3253811140, "en": "PvE, No Friendly Fire\n", "zh": "PvE,禁止友军误伤\n"}
+{"key": "2975781962", "hash": 3939592578, "en": "PvP Structure Decay Disabled\n", "zh": "PvP模式下建筑物自动损毁 已禁用\n"}
+{"key": "978586634", "hash": 3168043726, "en": "PvP Structure Decay Enabled\n", "zh": "PvP模式下建筑物自动损毁 已启用\n"}
+{"key": "3379937100", "hash": 3162065368, "en": "PvPvE\n", "zh": "PvPvE\n"}
+{"key": "1137589129", "hash": 1137589129, "en": "Quantity: ", "zh": "数量: "}
+{"key": "4060331422", "hash": 4060331422, "en": "RAGNAROK", "zh": "仙境"}
+{"key": "3812474312", "hash": 3812474312, "en": "RAISED BY:", "zh": "驯养者："}
+{"key": "3895430749", "hash": 3895430749, "en": "REFRESH", "zh": "刷新"}
+{"key": "136681006", "hash": 136681006, "en": "REGION %i", "zh": "区域 %i"}
+{"key": "1824320560", "hash": 1824320560, "en": "REMOVE ACCESSORY", "zh": "移除附件"}
+{"key": "2958480726", "hash": 2958480726, "en": "REMOVE AMMO", "zh": "移除弹药"}
+{"key": "1460213209", "hash": 1460213209, "en": "REMOVE FROM FAVORITES", "zh": "从收藏中删除"}
+{"key": "3706870056", "hash": 3706870056, "en": "REMOVE FROM GROUP", "zh": "从小组中移除"}
+{"key": "35259092", "hash": 35259092, "en": "REMOVE SKIN", "zh": "移除皮肤"}
+{"key": "2628704391", "hash": 2628704391, "en": "REMOVED: ", "zh": "已移除: "}
+{"key": "3775443056", "hash": 3775443056, "en": "REPAIR ITEM", "zh": "修复物品"}
+{"key": "1031587185", "hash": 1031587185, "en": "REPAIR REQUIREMENTS", "zh": "修复所需"}
+{"key": "4179351475", "hash": 4179351475, "en": "RESPAWN %s", "zh": "重生 %s"}
+{"key": "439997810", "hash": 439997810, "en": "RESPAWN (RANDOM LOCATION)", "zh": "重生 (随机地点)"}
+{"key": "1257037934", "hash": 1257037934, "en": "RESPAWN AT: ", "zh": "重生于: "}
+{"key": "2111858607", "hash": 2111858607, "en": "RESTORE DEFAULT SETTINGS", "zh": "还原默认设置"}
+{"key": "12186006", "hash": 12186006, "en": "Radio", "zh": "无线电[Radio]"}
+{"key": "2000628652", "hash": 2000628652, "en": "Rain can be a blessing and a curse; water is easy to find, but in the cold, hypothermia can set in. Stay warm!", "zh": "雨水有利有弊；水是好找了，但是寒冷容易使人体温过低。保持体温！"}
+{"key": "3705797457", "hash": 3705797457, "en": "Random Mutations: %i / %i", "zh": "随机突变：%i / %i"}
+{"key": "2621755207", "hash": 2621755207, "en": "Range: %s", "zh": "\n距离: %s"}
+{"key": "636635839", "hash": 636635839, "en": "Raptors are fast and deadly mounts.", "zh": "迅猛龙是迅捷致命的坐骑。"}
+{"key": "2412984136", "hash": 2412984136, "en": "Ready To Fire in %i seconds", "zh": " %i 秒后可以开火"}
+{"key": "3124345573", "hash": 3124345573, "en": "Ready To Mate In: ", "zh": "倒计时后可交配: "}
+{"key": "3599129294", "hash": 3599129294, "en": "Ready To Mate.", "zh": "现在可交配。"}
+{"key": "1617161409", "hash": 1617161409, "en": "Recently Damaged, Repairable In: ", "zh": "近期受损，倒计时后可修复: "}
+{"key": "2572523768", "hash": 2572523768, "en": "Recipe: ", "zh": "食谱: "}
+{"key": "1730866243", "hash": 1730866243, "en": "Recruit to '%s'", "zh": "招募到 '%s'"}
+{"key": "1633257554", "hash": 1633257554, "en": "Refreshing ARK Inventory", "zh": "刷新方舟物品栏"}
+{"key": "3461185401", "hash": 3461185401, "en": "Relaunch game using %s?", "zh": "使用 %s 重启游戏?"}
+{"key": "278009749", "hash": 278009749, "en": "Relaunch game with proper mod?", "zh": "使用正确的mod重启游戏?"}
+{"key": "3640509803", "hash": 3640509803, "en": "Release Body", "zh": "松开"}
+{"key": "4019709948", "hash": 4019709948, "en": "Remember, when you join a Tribe, all of your structures and dinos become owned by the Tribe. It's all for one and one for all!", "zh": "记住，当你加入一个部落的时候，所有你的建筑物和恐龙都归该部落所有。人人为我，我为人人！"}
+{"key": "3592302514", "hash": 3592302514, "en": "Remember, you don't have to run faster than the dinos, only faster than your friends.", "zh": "记住，你不用跑得比恐龙快，只要跑过你的朋友就行了。"}
+{"key": "734593060", "hash": 734593060, "en": "Remove", "zh": "移除"}
+{"key": "885106501", "hash": 885106501, "en": "Remove %s", "zh": "移除 %s"}
+{"key": "1656394040", "hash": 1656394040, "en": "Remove Class from Group '%s'", "zh": "将该类恐龙从小组'%s'中移除"}
+{"key": "2953535187", "hash": 2953535187, "en": "Remove Encumbrance To Mate.", "zh": "解除负重以交配"}
+{"key": "1023471975", "hash": 1023471975, "en": "Remove Following to Mate.", "zh": "解除跟随以交配"}
+{"key": "2644774394", "hash": 2644774394, "en": "Remove Rider To Mate.", "zh": "解除骑乘以允许交配"}
+{"key": "2276212491", "hash": 2276212491, "en": "Remove Tame from Group '%s'", "zh": "将该恐龙从小组'%s'中移除"}
+{"key": "79006542", "hash": 79006542, "en": "Remove Tame from all Groups", "zh": "将该恐龙从所有小组中移除"}
+{"key": "3926077343", "hash": 3926077343, "en": "Rename ", "zh": "重命名 "}
+{"key": "1170269020", "hash": 1170269020, "en": "Repair", "zh": "修复"}
+{"key": "3036547011", "hash": 3036547011, "en": "Repairing Requirements", "zh": "修复需要"}
+{"key": "3811928113", "hash": 3811928113, "en": "Repairing...", "zh": "修复中..."}
+{"key": "2247768802", "hash": 2247768802, "en": "Requires Expansion Pack to Equip: ", "zh": "需要购买扩展包才能装备："}
+{"key": "3769526757", "hash": 3769526757, "en": "Requires Survivor Level %i to Open", "zh": "需要生存者 %i 级开启"}
+{"key": "417675274", "hash": 417675274, "en": "Requires a Tool to Harvest", "zh": "需要采集工具"}
+{"key": "3684766915", "hash": 3684766915, "en": "Reset Gestation", "zh": "强制流产"}
+{"key": "2739077827", "hash": 2739077827, "en": "Respawn Allowed In: ", "zh": "倒计时后可重生: "}
+{"key": "1781330309", "hash": 1781330309, "en": "Respawn Cooldown: %s", "zh": "重生冷却时间: %s"}
+{"key": "2571464597", "hash": 2571464597, "en": "Retract Ladder", "zh": "缩短梯子"}
+{"key": "1378496396", "hash": 1378496396, "en": "Rewire", "zh": "重新连线"}
+{"key": "1323325883", "hash": 1323325883, "en": "Ride", "zh": "骑乘"}
+{"key": "3740445272", "hash": 1759225308, "en": "Rider Imprinted %i%%,\nDamage +%i%%,\nResistance +%i%%", "zh": "留痕的骑手 %i%%,\n伤害 +%i%%,\n抗性 +%i%%"}
+{"key": "4007582992", "hash": 4007582992, "en": "Riding Rank: %i, Order Rank: %i", "zh": "骑乘等级: %i, 命令等级: %i"}
+{"key": "2993715099", "hash": 2993715099, "en": "Room Is Full", "zh": "房间已满员"}
+{"key": "620602203", "hash": 620602203, "en": "SAMPLE #:", "zh": "样本编号："}
+{"key": "3133549064", "hash": 3133549064, "en": "SCORCHED EARTH", "zh": "焦土"}
+{"key": "2596798205", "hash": 2596798205, "en": "SCROLL", "zh": "滚动"}
+{"key": "1074067894", "hash": 1074067894, "en": "SEARCH ENGRAMS", "zh": "搜索印痕技能"}
+{"key": "1606975752", "hash": 1606975752, "en": "SEARCHING...", "zh": "正在搜索……"}
+{"key": "2130390688", "hash": 2130390688, "en": "SELECT", "zh": "选择"}
+{"key": "773102129", "hash": 773102129, "en": "SET ACTIVE GROUP", "zh": "设为激活的小组"}
+{"key": "3360611883", "hash": 3360611883, "en": "SET TO ACTIVE GROUP", "zh": "设为激活的小组"}
+{"key": "480327485", "hash": 480327485, "en": "SHIFT + ", "zh": "SHIFT + "}
+{"key": "1649861302", "hash": 1649861302, "en": "SORT BY NAME", "zh": "按名称排序"}
+{"key": "2206411095", "hash": 2206411095, "en": "SORT BY SPOILTIME", "zh": "按腐坏时间排序"}
+{"key": "1007822584", "hash": 1007822584, "en": "SORT BY WEIGHT", "zh": "按重量排序"}
+{"key": "2811687843", "hash": 2811687843, "en": "SORT IN ASCENDING ORDER", "zh": "升序排列"}
+{"key": "4090303932", "hash": 4090303932, "en": "SORT IN DESCENDING ORDER", "zh": "降序排列"}
+{"key": "681205775", "hash": 681205775, "en": "SORT ITEMS BY", "zh": "按如下规则排序"}
+{"key": "1569767156", "hash": 1569767156, "en": "SPAWN SURVIVOR", "zh": "重生生存者"}
+{"key": "597289382", "hash": 597289382, "en": "SPAYED", "zh": "绝育"}
+{"key": "442148041", "hash": 442148041, "en": "SPLIT HALF", "zh": "分出一半"}
+{"key": "4193896574", "hash": 4193896574, "en": "SPLIT ONE", "zh": "分出一个"}
+{"key": "2231356133", "hash": 2231356133, "en": "SPOIL TIME (ASC)", "zh": "腐坏时间（升序）"}
+{"key": "723120533", "hash": 723120533, "en": "SPOIL TIME (DESC)", "zh": "腐坏时间（降序）"}
+{"key": "2421349898", "hash": 2421349898, "en": "SPOILED: ", "zh": "已腐坏: "}
+{"key": "4007771464", "hash": 807989553, "en": "START Listing Tribe Members For: %s, ID: %i\n", "zh": "开始列出该部落的成员: %s, ID: %i"}
+{"key": "2472928258", "hash": 2472928258, "en": "STARTS: ", "zh": "开始："}
+{"key": "2561796911", "hash": 2561796911, "en": "STRUCTURE", "zh": "建筑物"}
+{"key": "918101328", "hash": 918101328, "en": "SUBTITLES", "zh": "字幕"}
+{"key": "26335482", "hash": 26335482, "en": "Scorched Earth", "zh": "焦土"}
+{"key": "756907798", "hash": 756907798, "en": "Scorched Earth Epilogue", "zh": "焦土后记"}
+{"key": "54699541", "hash": 54699541, "en": "Scorched Earth Prologue", "zh": "焦土序幕"}
+{"key": "2112511231", "hash": 2112511231, "en": "Scorpions have a tranquilizing poison, don't get knocked out!", "zh": "蝎子含有可使人麻醉的毒药，不要被它打到了！"}
+{"key": "1804660999", "hash": 1804660999, "en": "Searching for sessions...", "zh": "搜索游戏…"}
+{"key": "3469538997", "hash": 3469538997, "en": "Searching...", "zh": "正在搜索..."}
+{"key": "4249089216", "hash": 4249089216, "en": "Seedling", "zh": "萌芽期"}
+{"key": "2217458385", "hash": 2217458385, "en": "Select Mission", "zh": "选择任务"}
+{"key": "3806703198", "hash": 3806703198, "en": "Server Ping: %d", "zh": "服务器延迟: %d"}
+{"key": "2130207478", "hash": 2130207478, "en": "Session Name Max Length: %d", "zh": "游戏名称最长： %d"}
+{"key": "2061611454", "hash": 2061611454, "en": "Session name must contain at least one letter!", "zh": "游戏名称必须包含至少一个字母！"}
+{"key": "3228067375", "hash": 3228067375, "en": "Set PIN Code", "zh": "设置密码"}
+{"key": "134298613", "hash": 134298613, "en": "Set Pin Code", "zh": "设置密码"}
+{"key": "809303052", "hash": 809303052, "en": "Set Sign Text", "zh": "设置标志文本"}
+{"key": "1701987158", "hash": 1701987158, "en": "Set Tame Ordering Group: ", "zh": "设置恐龙命令小组："}
+{"key": "3250319137", "hash": 3250319137, "en": "Set to Rank: %i", "zh": "设置等级为：%i"}
+{"key": "2012272528", "hash": 2012272528, "en": "Shared accounts can not play on Official Servers", "zh": "共享账户无法在官方服务器使用"}
+{"key": "2799319369", "hash": 2799319369, "en": "Shared accounts can not play on this server", "zh": "共享账号不能在这台服务器上玩"}
+{"key": "2564241521", "hash": 2564241521, "en": "Show Craftables", "zh": "显示制作栏"}
+{"key": "580082535", "hash": 580082535, "en": "Show Hat", "zh": "显示头盔"}
+{"key": "4140148523", "hash": 4140148523, "en": "Show Inventory", "zh": "显示物品栏"}
+{"key": "2406795794", "hash": 2406795794, "en": "Show Tribe Manager", "zh": "显示部落管理器"}
+{"key": "1307742078", "hash": 1307742078, "en": "Sit On", "zh": "坐"}
+{"key": "1085785189", "hash": 1085785189, "en": "Skin", "zh": "皮肤"}
+{"key": "527337322", "hash": 527337322, "en": "Slot %s", "zh": "物品栏 %s"}
+{"key": "710572340", "hash": 710572340, "en": "Spawn Point: ", "zh": "出生点: "}
+{"key": "588708100", "hash": 588708100, "en": "Spay", "zh": "绝育"}
+{"key": "2659602172", "hash": 2659602172, "en": "Split All", "zh": "拆分所有"}
+{"key": "2254064619", "hash": 2254064619, "en": "Split Amount", "zh": "拆分数量"}
+{"key": "2953310376", "hash": 2953310376, "en": "Split Half", "zh": "分出一半"}
+{"key": "1218106645", "hash": 1218106645, "en": "Split One", "zh": "分出一个"}
+{"key": "3973911600", "hash": 3973911600, "en": "Split Stack", "zh": "拆分堆叠"}
+{"key": "1298698060", "hash": 1298698060, "en": "Spoil Time", "zh": "腐坏时间"}
+{"key": "2123419825", "hash": 2123419825, "en": "Spoil Timer", "zh": "腐坏时间"}
+{"key": "2383823085", "hash": 2383823085, "en": "Stamina: ", "zh": "耐力: "}
+{"key": "729592469", "hash": 729592469, "en": "Start Mission: %s", "zh": "开始任务: %s "}
+{"key": "3003482620", "hash": 3003482620, "en": "Start Talking", "zh": "开始说话"}
+{"key": "370491084", "hash": 370491084, "en": "Start Whispering", "zh": "开始耳语"}
+{"key": "758580823", "hash": 758580823, "en": "Start Yelling", "zh": "开始大喊"}
+{"key": "469203470", "hash": 469203470, "en": "SteamID: %llu, PlayerID: %llu", "zh": "SteamID: %llu, 玩家ID: %llu"}
+{"key": "1217568707", "hash": 1217568707, "en": "Stop", "zh": "停止"}
+{"key": "1528283800", "hash": 1528283800, "en": "Stop Talking", "zh": "停止说话"}
+{"key": "237068685", "hash": 237068685, "en": "Stop Tracking Mission Dispatcher", "zh": "停止跟踪任务调度"}
+{"key": "3495847027", "hash": 3495847027, "en": "Stop Whispering", "zh": "停止耳语"}
+{"key": "3307554099", "hash": 3307554099, "en": "Stop Yelling", "zh": "停止大喊"}
+{"key": "472417519", "hash": 472417519, "en": "Survivors List Failed", "zh": "生存者列表出错"}
+{"key": "532683824", "hash": 532683824, "en": "Switch to: %s", "zh": "切换至：%s"}
+{"key": "2186482150", "hash": 2186482150, "en": "TAKE ALL ITEMS", "zh": "拿取所有物品"}
+{"key": "3487017329", "hash": 3487017329, "en": "TAMED", "zh": "已驯服"}
+{"key": "3061622561", "hash": 3061622561, "en": "TEKGRAM", "zh": "泰克印痕技能"}
+{"key": "2037449892", "hash": 2037449892, "en": "THE CENTER", "zh": "中心岛"}
+{"key": "765553023", "hash": 765553023, "en": "THE ISLAND", "zh": "孤岛"}
+{"key": "3468640977", "hash": 3468640977, "en": "THEM", "zh": "对方"}
+{"key": "1612318236", "hash": 1612318236, "en": "TOGGLE ASC/DSC ORDER", "zh": "切换升序降序"}
+{"key": "1519572360", "hash": 1519572360, "en": "TOGGLE ITEM NAMES", "zh": "切换物品名称"}
+{"key": "1188640297", "hash": 1188640297, "en": "TOGGLE SHOW UNLEARNED", "zh": "切换显示未学会的技能"}
+{"key": "3771693049", "hash": 3771693049, "en": "TRACKED TAMES: %i/%i", "zh": "追踪驯服：%i/%i"}
+{"key": "2245578892", "hash": 2245578892, "en": "TRANSMITTER", "zh": "传送器"}
+{"key": "4196896696", "hash": 4196896696, "en": "TRAVEL TO: ", "zh": "传送到: "}
+{"key": "3455040222", "hash": 3455040222, "en": "TRIBUTE", "zh": "贡品"}
+{"key": "1435096437", "hash": 1435096437, "en": "TYPE (ASC)", "zh": "类型（升序）"}
+{"key": "160614478", "hash": 160614478, "en": "TYPE (DESC)", "zh": "类型（降序）"}
+{"key": "2771349877", "hash": 2771349877, "en": "Tame Ordering Group: %s", "zh": "恐龙命令小组：%s"}
+{"key": "1031205205", "hash": 1031205205, "en": "Tame Ordering Group: [None]", "zh": "恐龙命令小组：[无]"}
+{"key": "4224762568", "hash": 4224762568, "en": "Tame carnivores with meat. Tame herbivores with berries and veggies.", "zh": "用肉驯养食肉动物。用浆果和蔬菜驯养食草动物。"}
+{"key": "1080556850", "hash": 1080556850, "en": "Tameable By: ", "zh": "可驯养者: "}
+{"key": "1750273971", "hash": 1750273971, "en": "Tamed By: ", "zh": "驯养者: "}
+{"key": "3912155591", "hash": 3912155591, "en": "Tamed dinos can make life easier.", "zh": "驯养点恐龙可以让你的生活轻松惬意。"}
+{"key": "423887376", "hash": 423887376, "en": "Tamed on ARK: %s", "zh": "驯养于：%s"}
+{"key": "697251031", "hash": 1605565083, "en": "Taming Effectiveness: %.1f %%\n(+%i Lvl)", "zh": "驯养有效性: %.1f %%\n(+%i 等级)"}
+{"key": "2082389433", "hash": 2082389433, "en": "Taming Effectiveness: %.1f%% (+%i Lvl)", "zh": "驯养有效性: %.1f%% (+%i 等级)"}
+{"key": "1289056489", "hash": 1289056489, "en": "Taming Successful!", "zh": "驯服成功！"}
+{"key": "1904999603", "hash": 1904999603, "en": "Taming: %.1f%%", "zh": "驯养进度：%.1f%%"}
+{"key": "308824922", "hash": 308824922, "en": "Targeting: %s", "zh": "\n目标：%s"}
+{"key": "1984303255", "hash": 1984303255, "en": "Team: %i", "zh": "队伍: %i"}
+{"key": "1652813890", "hash": 1652813890, "en": "Tekgram: ", "zh": "泰克印痕技能： "}
+{"key": "2396539580", "hash": 2396539580, "en": "Terrain Generator Version Mismatch", "zh": "地形生成器版本不匹配"}
+{"key": "3541476596", "hash": 3541476596, "en": "Thatch structures are easier to build, but can be easily broken into.", "zh": "茅草建筑很容易搭建，但是也很容易被破坏。"}
+{"key": "2904113411", "hash": 2904113411, "en": "The Cooking Pot can make many food and dyes, so experiment!", "zh": "烹饪锅可以制作许多食物和染料，请多多尝试！"}
+{"key": "78461219", "hash": 78461219, "en": "The Cooking Pot must contain a Note upon which to write your Recipe!", "zh": "烹饪锅中一定要有一个便签才能制作食谱。"}
+{"key": "2910695435", "hash": 2910695435, "en": "The Island Epilogue", "zh": "孤岛后记\n"}
+{"key": "2200070408", "hash": 2200070408, "en": "The Island Prologue", "zh": "孤岛序幕\n"}
+{"key": "2686248683", "hash": 1941192468, "en": "The game is currently installing and updating mods. \nStarting the game now could result in loss of items, structures, creatures, and progress. \nAre you sure you want to continue?", "zh": "游戏目前正在安装和更新模组\n现在开始游戏可能会导致物品、建筑、生物和游戏进度的损失\n您确定要继续吗？"}
+{"key": "3379706081", "hash": 3379706081, "en": "The maximum number of items to upload has been reached.", "zh": "待上传物品数量已达上限。"}
+{"key": "1012764410", "hash": 1012764410, "en": "The maximum number of survivors to upload has been reached.", "zh": "待上传生存者数量已达上限。"}
+{"key": "2932901608", "hash": 2932901608, "en": "The most dangerous parts of the island yield the greatest rewards. Bring friends, it wont be easy.", "zh": "岛上最危险的地方通常也是资源最多的地方，喊上同伴一起来探险吧！"}
+{"key": "2890174052", "hash": 2890174052, "en": "The ocean is a treacherous place. Be very wary of what dwells out in the deep.", "zh": "海洋是一个变化莫测的地方。永远对海中的生物保持十万分的警惕。"}
+{"key": "1189302417", "hash": 1189302417, "en": "The server you are attempting to join doesn't allow transferring items. Drop your items and try again.", "zh": "您尝试加入的服务器禁止传输物品。请丢弃所有物品后重试。"}
+{"key": "2963429799", "hash": 2963429799, "en": "The server you are currently on doesn't allow transferring items. Drop your items and try again.", "zh": "您目前所处的服务器禁止传输物品。请丢弃所有物品后重试。"}
+{"key": "3204316476", "hash": 3204316476, "en": "The server you are travelling to doesn't allow transferring characters.", "zh": "您要前往的服务器禁止传输角色。"}
+{"key": "271117055", "hash": 271117055, "en": "The weather on the ARK can be unpredictable, make sure you're well dressed for the elements!", "zh": "方舟中的气候常常无法预料，你得确保自己做好了准备！"}
+{"key": "3452500321", "hash": 3452500321, "en": "There are too many engrams for a normal person to learn. Make sure you have a tribe so you can use everything.", "zh": "一个普通人是不可能学完所有印痕技能的。加入部落来取长补短。"}
+{"key": "3239356402", "hash": 3239356402, "en": "There's nothing better than four strong walls and a roof over your head to stave off extreme heat or cold!", "zh": "没有什么比你身处室内更能抵御极端温度的办法了！"}
+{"key": "2215167109", "hash": 2092932048, "en": "Third Person Allowed\n", "zh": "第三人称 已允许\n"}
+{"key": "485487942", "hash": 3058688661, "en": "Third Person Disabled\n", "zh": "第三人称 已禁用\n"}
+{"key": "3426987570", "hash": 3539360590, "en": "This is a revamped ARK game mode, with an all-new \nset of Engrams and mechanics focused on primitive-style survival. \nTest your wits and skills to see if you can overcome the challenge of \nconquering the ARK without the benefits of modern technology!", "zh": "这是定制过的方舟游戏模式，加入大量\n全新的图纸和机制，专注于营造原始的\n生活方式。在失去现代科技的情况下，\n挑战你自己，征服方舟世界吧！"}
+{"key": "1579556278", "hash": 777747526, "en": "This is regular ARK : Survival Evolved, \nutilizing the full set of original ARK Engrams.", "zh": "这是常规的方舟：生存进化，\n可以使用全部图纸。"}
+{"key": "2775574799", "hash": 2775574799, "en": "This item can not be uploaded.", "zh": "该物品无法被上传。"}
+{"key": "2317011144", "hash": 2317011144, "en": "This item is not ready for upload yet.", "zh": "该物品目前无法上传。"}
+{"key": "1582060751", "hash": 1582060751, "en": "Timed Out Authenticating", "zh": "验证超时"}
+{"key": "1225045668", "hash": 1225045668, "en": "Toggle Chat Scroll", "zh": "切换聊天滚动"}
+{"key": "1226098273", "hash": 1226098273, "en": "Toggle HUD", "zh": "切换HUD"}
+{"key": "2485822443", "hash": 2485822443, "en": "Toggle Orbit Camera", "zh": "切换球形镜头"}
+{"key": "268984404", "hash": 268984404, "en": "Toggle Tame Names", "zh": "切换驯服生物名称"}
+{"key": "2108744016", "hash": 2108744016, "en": "Toggle Third Person", "zh": "切换第三人称视角"}
+{"key": "1948978312", "hash": 1948978312, "en": "Too Cold!", "zh": "太冷了！"}
+{"key": "1141307233", "hash": 1141307233, "en": "Too Hot!", "zh": "太热了！"}
+{"key": "3468443622", "hash": 3468443622, "en": "Too Many '%s' In Area: %i / %i", "zh": "区域内“%s”过多：%i / %i"}
+{"key": "3128987498", "hash": 3128987498, "en": "Too Many Alliance Members: Can't Invite To '%s'", "zh": "联盟成员过多：无法邀请至'%s'"}
+{"key": "3023470026", "hash": 3023470026, "en": "Too Many Alliances: Can't Accept Invitation To '%s'", "zh": "联盟过多：无法接受加入'%s'的邀请"}
+{"key": "2909451133", "hash": 2909451133, "en": "Too Many Structures In Area: %i / %i", "zh": "区域内建筑物过多：%i / %i"}
+{"key": "2461075592", "hash": 2461075592, "en": "Torpiditity: %i / %i", "zh": "眩晕: %i / %i"}
+{"key": "208242553", "hash": 208242553, "en": "Total Conversion Mismatch", "zh": "游戏模式不匹配"}
+{"key": "2215158432", "hash": 2215158432, "en": "Track Mission Dispatcher", "zh": "追踪任务调度"}
+{"key": "1147635609", "hash": 1147635609, "en": "Transfer", "zh": "转移"}
+{"key": "4119106702", "hash": 4119106702, "en": "Transfer All Items", "zh": "转移所有物品"}

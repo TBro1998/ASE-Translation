@@ -1,0 +1,500 @@
+{"key": "1349256835", "hash": 1349256835, "en": "Southern Mountains, 85% W", "zh": "南部山脉, 85% 风速"}
+{"key": "2539342535", "hash": 2539342535, "en": "Southern West Dunes, 100% W", "zh": "西南沙丘, 100% 风速"}
+{"key": "4162303589", "hash": 4162303589, "en": "Southern West High Desert, 20% W", "zh": "西南高地沙漠, 20% 风速"}
+{"key": "1119944783", "hash": 1119944783, "en": "Southern West Mountains, 85% W", "zh": "西南山脉, 85% 风速"}
+{"key": "694533443", "hash": 694533443, "en": "Southern West Oasis, 40% W", "zh": "西南绿洲, 40% 风速"}
+{"key": "1007469308", "hash": 1007469308, "en": "Southern Windbreak", "zh": "南部防风带"}
+{"key": "3892540003", "hash": 3892540003, "en": "Southwest Siphon", "zh": "西南虹吸"}
+{"key": "434044672", "hash": 434044672, "en": "Space Bridge", "zh": "太空桥"}
+{"key": "3069502445", "hash": 3069502445, "en": "Space Crates Base Loot", "zh": "Space Crates Base Loot"}
+{"key": "1224153365", "hash": 1224153365, "en": "Space Jam", "zh": "空中大灌篮"}
+{"key": "3329318656", "hash": 3329318656, "en": "Space Whale", "zh": "虚空鲸"}
+{"key": "3112559191", "hash": 3112559191, "en": "SpaceWhale (1)", "zh": "SpaceWhale (1)"}
+{"key": "620287470", "hash": 620287470, "en": "Spacebar: Toggle Deplay/Recall Flocks", "zh": "空格键：切换部署/召回兽群"}
+{"key": "3485033290", "hash": 3485033290, "en": "Spacescape Viewing Bridge", "zh": "太空观景桥"}
+{"key": "1045962824", "hash": 1045962824, "en": "Sparkpowder", "zh": "引火粉[Sparkpowder]"}
+{"key": "786751578", "hash": 786751578, "en": "Spawn Region", "zh": "出生区域"}
+{"key": "2970452785", "hash": 2970452785, "en": "Spawn Region Name", "zh": "出生区域名称"}
+{"key": "3937641810", "hash": 3937641810, "en": "Speak", "zh": "说"}
+{"key": "3349331271", "hash": 3349331271, "en": "Spear", "zh": "长矛[Spear]"}
+{"key": "4173958600", "hash": 4173958600, "en": "Spear Bolt", "zh": "弩箭[Spear Bolt]"}
+{"key": "2753648602", "hash": 2753648602, "en": "Spear of the Gods", "zh": "上帝之矛"}
+{"key": "1445118870", "hash": 1445118870, "en": "Special Bow Skin", "zh": "Special Bow Skin"}
+{"key": "3604192541", "hash": 3604192541, "en": "Special Explorer Note Found!", "zh": "发现特殊探险者笔记！"}
+{"key": "2080994078", "hash": 2080994078, "en": "Special Reward", "zh": "特别奖励"}
+{"key": "2183682000", "hash": 2183682000, "en": null, "zh": "通称：莱尼虫\n\n物种：仿祖莱尼虫\n\n时代：泥盆纪早期\n\n食性：杂食\n\n性情：攻击型\n\n野生\n\n说真的，在这儿我遇到的每一种新生物都让我更加确信他们的基因都被改造过。我知道我准没错! 就拿这个我称之为 \"仿祖莱尼虫\"的怪物虫子为例吧--它大到足以成为恐怖片的主角，但又可以轻盈地划过水面。\n\n而且你敢信它居然还能分泌出一种能够快速硬化且又有多种奇怪用途的黏脂吗？这种黏脂不仅可以加厚它的外壳以增强防御能力，还可以用来喷出坚硬的子弹胶状体，或者直接喷出软胶体，在击中目标时硬化以黏住来袭的捕食者！\n\n家养\n\n如果你想提高部落的空中防御能力的话，这种巨型的蠼螋正是你所需要的。它可以将生物或货物粘在自己身上并进行搬运，而且它的黏脂炸弹可以像恐狒粪便一样破坏泰克设备！\n\n说了这么多，饲养莱尼虫的活儿并不适合一般人，它们的雄性有一种信息素，可以吸引雌性将它们作为宿主并产卵。\n\n采集这种信息素就可以让你标记任何生物，并让雌性莱尼虫在它身上产卵。然后宿主便会孵化新一代继承了最优遗传特征的莱尼虫幼虫。 \n\n如果一些可怜的生物意外地被标记了，你可能还来得及将其收入低温仓来拯救它。"}
+{"key": "1076502964", "hash": 1076502964, "en": "Specifies the scaling factor for a tamed\nTitanosaur's food consumption. Higher values\ncause the dino to get hungry faster.", "zh": "影响驯服的泰坦龙的食物消耗速度。\n值越高代表它会饿得越快。"}
+{"key": "751634067", "hash": 751634067, "en": "Specifies the scaling factor for dinosaur spawns. Higher values increase the total number of dinosaurs spawned throughout the ARK.", "zh": "影响恐龙刷新的速度。值越高代表整个方舟世界中恐龙的总数越高。"}
+{"key": "1113450432", "hash": 1113450432, "en": "Specifies the scaling factor for dinosaur taming speed. Higher values make taming faster.", "zh": "影响恐龙的驯养速度。值越高代表驯养时间越短。"}
+{"key": "2352597033", "hash": 2352597033, "en": "Specifies the scaling factor for dinosaur's food consumption. Higher values cause dinosaurs to get hungry faster.", "zh": "影响恐龙的食物消耗速度。值越高代表恐龙饿得越快。"}
+{"key": "1564248192", "hash": 1564248192, "en": "Specifies the scaling factor for dinosaur's health recovery. Higher values cause dinosaurs to heal faster.", "zh": "影响恐龙生命恢复速度。值越高代表恐龙自愈得越快。"}
+{"key": "3263706797", "hash": 3263706797, "en": "Specifies the scaling factor for dinosaur's stamina consumption. Higher values cause dinosaurs to get tired faster.", "zh": "影响恐龙的耐力消耗速度。值越高代表恐龙的耐力越容易耗尽。"}
+{"key": "3465914900", "hash": 3465914900, "en": "Specifies the scaling factor for player character's food consumption. Higher values cause player characters to get hungry faster.", "zh": "影响玩家角色的食物消耗速度。值越高代表玩家角色越容易饿。"}
+{"key": "3904393827", "hash": 3904393827, "en": "Specifies the scaling factor for player character's health recovery. Higher values cause player characters to heal faster.", "zh": "影响玩家角色的生命恢复速度。值越高代表玩家角色自愈得越快。"}
+{"key": "3279438863", "hash": 3279438863, "en": "Specifies the scaling factor for player character's stamina consumption. Higher values cause player characters to get tired faster.", "zh": "影响玩家角色的耐力消耗速度。值越高代表玩家角色的耐力越容易耗尽。"}
+{"key": "369312913", "hash": 369312913, "en": "Specifies the scaling factor for player character's water consumption. Higher values cause player characters to get thirsty faster.", "zh": "影响玩家角色的水消耗速度。值越高代表玩家角色越容易口渴。"}
+{"key": "3988872884", "hash": 3988872884, "en": "Specifies the scaling factor for the \"health\" of\nitems that can be harvested (trees, rocks,\ncarcasses, etc.). Higher values increase the\namount of damage (i.e. \"number of strikes\")\nsuch objects can withstand before being\ndestroyed, which results in higher overall\nharvest yields.", "zh": "影响资源的“生命值”（树木、岩石、尸体等等）。\n值越高代表该物体被摧毁前可以承受的伤害量\n越多，并可以采集到更多资源。"}
+{"key": "2147160729", "hash": 2147160729, "en": "Specifies the scaling factor for the damage dinosaurs deal with their attacks.", "zh": "影响恐龙在攻击时造成伤害量的系数"}
+{"key": "2347944973", "hash": 2347944973, "en": "Specifies the scaling factor for the damage players deal with their attacks.", "zh": "影响玩家在攻击时造成伤害量的系数"}
+{"key": "3522122850", "hash": 3522122850, "en": "Specifies the scaling factor for the damage structures deal with their attacks (e.g. spiked walls).", "zh": "影响建筑物（例如：拒马）的攻击力。"}
+{"key": "404288602", "hash": 404288602, "en": "Specifies the scaling factor for the experience received by players, tribes and dinosaurs.", "zh": "影响玩家、部落和恐龙获取到的经验值数量。"}
+{"key": "277335452", "hash": 277335452, "en": "Specifies the scaling factor for the passage\nof time in the ARK, controlling how often day\nchanges to night and night changes to day.\n(Values less than 1 slow down the cycle)", "zh": "影响方舟世界中时间的流逝速度。\n（若值小于1则会放慢日夜循环）"}
+{"key": "1931307173", "hash": 1931307173, "en": "Specifies the scaling factor for the resistance to damage dinosaurs receive when attacked. Higher values decrease resistance, increasing damage per attack.", "zh": "影响恐龙对伤害的抵抗力。值越高代表抵抗力越低，每次受到的伤害越高。"}
+{"key": "269150145", "hash": 269150145, "en": "Specifies the scaling factor for the resistance to damage players receive when attacked. Higher values decrease resistance, increasing damage per attack.", "zh": "影响玩家角色对伤害的抵抗力。值越高代表抵抗力越低，每次受到的伤害越高。"}
+{"key": "3622746552", "hash": 3622746552, "en": "Specifies the scaling factor for the resistance to damage structures receive when attacked. Higher values decrease resistance, increasing damage per attack.", "zh": "影响建筑物对伤害的抵抗力。值越高代表抵抗力越低，每次受到的伤害越高。"}
+{"key": "4153365089", "hash": 4153365089, "en": "Specifies the scaling factor for the respawn\nrate for resource nodes (e.g. trees, rocks).\nLower values cause nodes to respawn more\nfrequently.", "zh": "影响资源点刷新（例如：树木、石头）\n的速度。值越低代表刷新得越快。"}
+{"key": "3731197787", "hash": 3731197787, "en": "Specifies the scaling factor for yields from all harvesting activities (e.g. chopping down trees, picking berries).", "zh": "影响所有资源采集（例如砍树、采摘浆果）的数量。"}
+{"key": "1859387839", "hash": 1859387839, "en": "Specimen Implant", "zh": "样本植入体"}
+{"key": "916110334", "hash": 916110334, "en": "Speed", "zh": "速度"}
+{"key": "669799306", "hash": 669799306, "en": "Speed\n%.1f", "zh": "速度\n%.1f"}
+{"key": "610381465", "hash": 610381465, "en": "Speed Boost", "zh": "速度增加"}
+{"key": "2207367908", "hash": 2207367908, "en": null, "zh": "速度增加"}
+{"key": "4227444574", "hash": 4227444574, "en": "Spider", "zh": "蜘蛛"}
+{"key": "837310681", "hash": 837310681, "en": "Spider (1)", "zh": "Spider (1)"}
+{"key": "331911836", "hash": 331911836, "en": "Spider (1-2)", "zh": "Spider (1-2)"}
+{"key": "420322181", "hash": 420322181, "en": "Spider (1-5)", "zh": "Spider (1-5)"}
+{"key": "556487830", "hash": 556487830, "en": "Spider Cavern", "zh": "蜘蛛洞穴"}
+{"key": "944773621", "hash": 944773621, "en": "Spider Flag", "zh": "育母蜘蛛旗帜"}
+{"key": "3526576332", "hash": 3526576332, "en": "Spiders (1-2)", "zh": "Spiders (1-2)"}
+{"key": "513362002", "hash": 513362002, "en": "Spiders (1-3)", "zh": "Spiders (1-3)"}
+{"key": "3389175496", "hash": 3389175496, "en": "Spike Wall", "zh": "拒马尖刺墙"}
+{"key": "893947283", "hash": 893947283, "en": null, "zh": "尖刺织带"}
+{"key": "835802954", "hash": 835802954, "en": "Spikes", "zh": "拒马尖刺墙"}
+{"key": "1023273383", "hash": 1023273383, "en": "Spikes Base", "zh": "尖刺墙基"}
+{"key": "1264669896", "hash": 1264669896, "en": "Spillway", "zh": "溢洪道"}
+{"key": "1027444119", "hash": 1027444119, "en": "Spin", "zh": "旋转"}
+{"key": "129953919", "hash": 129953919, "en": "Spindles (1)", "zh": "Spindles (1)"}
+{"key": "889116861", "hash": 889116861, "en": "Spindles is exhausted.", "zh": "主轴耗尽。"}
+{"key": "3594947916", "hash": 3594947916, "en": "Spine", "zh": "脊柱"}
+{"key": "2781312738", "hash": 2781312738, "en": "Spine Pattern", "zh": "Spine Pattern"}
+{"key": "845576295", "hash": 845576295, "en": "Spine3", "zh": "Spine3"}
+{"key": "2244280854", "hash": 2244280854, "en": "Spine_01", "zh": "Spine_01"}
+{"key": "3899642683", "hash": 3899642683, "en": "Spine_01_exp", "zh": "Spine_01_exp"}
+{"key": "2540744184", "hash": 2540744184, "en": "Spine_02", "zh": "Spine_02"}
+{"key": "416642435", "hash": 416642435, "en": "Spine_02_Jnt", "zh": "Spine_02_Jnt"}
+{"key": "1204199153", "hash": 1204199153, "en": "Spine_02_exp", "zh": "Spine_02_exp"}
+{"key": "581019063", "hash": 581019063, "en": "Spine_03_exp", "zh": "Spine_03_exp"}
+{"key": "2633427030", "hash": 2633427030, "en": "Spine_04_Jnt", "zh": "Spine_04_Jnt"}
+{"key": "3040063145", "hash": 3040063145, "en": "Spine_Top_Jnt", "zh": "Spine_Top_Jnt"}
+{"key": "2842828890", "hash": 2842828890, "en": "Spines", "zh": "Spines"}
+{"key": "3840053634", "hash": 3840053634, "en": "Spiney Lizard (1)", "zh": "Spiney Lizard (1)"}
+{"key": "2688725878", "hash": 2688725878, "en": "SpineyLizard (2)", "zh": "SpineyLizard (2)"}
+{"key": "3120262440", "hash": 3120262440, "en": "Spino", "zh": "棘背龙"}
+{"key": "2908379198", "hash": 2908379198, "en": "Spino (1)", "zh": "Spino (1)"}
+{"key": "776593567", "hash": 776593567, "en": "Spino Dossier", "zh": "棘背龙图鉴"}
+{"key": "4079345815", "hash": 4079345815, "en": "Spino Egg", "zh": "棘背龙蛋[Spino Egg]"}
+{"key": "2164119656", "hash": 2164119656, "en": "Spino Saddle", "zh": "棘背龙鞍[Spino Saddle]"}
+{"key": "646774011", "hash": 646774011, "en": "Spinosaurus", "zh": "棘背龙"}
+{"key": "530002493", "hash": 530002493, "en": "Spinosaurus (1)", "zh": "Spinosaurus (1)"}
+{"key": "1447663432", "hash": 1447663432, "en": "Spinosaurus Sail", "zh": "棘背龙背鳍[Spinosaurus Sail]"}
+{"key": "3351910677", "hash": 3351910677, "en": "Spiny (1-2)", "zh": "Spiny (1-2)"}
+{"key": "1763641378", "hash": 1763641378, "en": "Spiny Dragon (2-4)", "zh": "Spiny Dragon (2-4)"}
+{"key": "3974769636", "hash": 3974769636, "en": "Spire Lookout", "zh": "尖顶瞭望台"}
+{"key": "1974580381", "hash": 1974580381, "en": "Spire River", "zh": "尖顶河"}
+{"key": "181950192", "hash": 181950192, "en": "Spire Rock", "zh": "尖塔岩"}
+{"key": "3291149530", "hash": 3291149530, "en": "Spire Rock Trail", "zh": "尖石小径"}
+{"key": "4236524422", "hash": 4236524422, "en": "Spire Taiga", "zh": "尖针叶林"}
+{"key": "848316675", "hash": 848316675, "en": "Spireblade Ridge", "zh": "旋刃岭"}
+{"key": "4203933096", "hash": 4203933096, "en": "Spirit Canyon", "zh": "幽灵峡谷"}
+{"key": "487891391", "hash": 487891391, "en": "Spirit Falls", "zh": "幽灵瀑布"}
+{"key": "3392606311", "hash": 3392606311, "en": "Spirit Sea", "zh": "幽灵海"}
+{"key": "1438932772", "hash": 1438932772, "en": "Spirits Island", "zh": "幽灵岛"}
+{"key": "2109103834", "hash": 2109103834, "en": "Spitter Plant Venom", "zh": "喷吐植物毒液"}
+{"key": "873781973", "hash": 873781973, "en": "Split Item Stack", "zh": "拆分堆叠物品"}
+{"key": "2307076277", "hash": 2307076277, "en": "Splits in several explosive fragments.", "zh": "掷出后可分裂成数个爆炸性碎片。"}
+{"key": "2979661391", "hash": 2979661391, "en": "Spoiled Item Name", "zh": "变质的物品名称"}
+{"key": "3897421056", "hash": 3897421056, "en": "Spoiled Meat", "zh": "腐肉[Spoiled Meat]"}
+{"key": "964228548", "hash": 964228548, "en": "Spoils In:", "zh": "腐坏时间："}
+{"key": "2512828669", "hash": 2512828669, "en": "Spoof the First Firewall", "zh": "欺骗第一道防火墙"}
+{"key": "3083314892", "hash": 3083314892, "en": "Spoof the Second Firewall", "zh": "欺骗第二道防火墙"}
+{"key": "2926632879", "hash": 2926632879, "en": "Spoopy Swoopy", "zh": "旋转腾挪"}
+{"key": "2708606220", "hash": 2708606220, "en": "Spots", "zh": "斑点"}
+{"key": "1391820336", "hash": 1391820336, "en": null, "zh": "斑点和条纹"}
+{"key": "1487640980", "hash": 1487640980, "en": "Spout Island", "zh": "喷口岛"}
+{"key": "141547015", "hash": 141547015, "en": "Spray Painter", "zh": "喷枪[Spray Painter]"}
+{"key": "1075788380", "hash": 1075788380, "en": "Spread these seeds of concentrated nutrients around and what was once harvested may yet regrow, even nearby a structure!", "zh": "稀土肥料可以有效改善自然环境，使植物快速再生，在建筑物附近使用同样有效。"}
+{"key": "4058824786", "hash": 4058824786, "en": "Spy Vs Spino", "zh": "王牌对王牌"}
+{"key": "3028168355", "hash": 3028168355, "en": "Spyglass", "zh": "望远镜[Spyglass]"}
+{"key": "1676123095", "hash": 1676123095, "en": "Squat Haven", "zh": "敦实港"}
+{"key": "2978198470", "hash": 2978198470, "en": "Squid Hug", "zh": "巨鱿之拥"}
+{"key": "1092709740", "hash": 1092709740, "en": "Squid Ink", "zh": "巨鱿墨汁"}
+{"key": "957282604", "hash": 957282604, "en": "Squid Oil", "zh": "巨鱿油"}
+{"key": "2037451562", "hash": 2037451562, "en": "StackDecay", "zh": "StackDecay"}
+{"key": "4207232513", "hash": 4207232513, "en": "Stag (1-2)", "zh": "Stag (1-2)"}
+{"key": "3038927824", "hash": 3038927824, "en": "Stage 1", "zh": "一阶段"}
+{"key": "1190546206", "hash": 1190546206, "en": "Stage 1 (Flow Test)", "zh": "一阶段（流程测试）"}
+{"key": "2811753534", "hash": 2811753534, "en": "Stage 2", "zh": "二阶段"}
+{"key": "4238561033", "hash": 4238561033, "en": "Stage 2 (Flow Test)", "zh": "二阶段（流程测试）"}
+{"key": "522949467", "hash": 522949467, "en": "Stage 3", "zh": "三阶段"}
+{"key": "2507125508", "hash": 2507125508, "en": "Stage 3 (Flow Test)", "zh": "三阶段（流程测试）"}
+{"key": "4189218288", "hash": 4189218288, "en": "Stage2Intro", "zh": "第2阶段简介"}
+{"key": "2023162071", "hash": 2023162071, "en": "Stage3Intro", "zh": "第3阶段简介"}
+{"key": "2523563505", "hash": 2523563505, "en": "Stairs", "zh": "楼梯"}
+{"key": "2793523067", "hash": 2793523067, "en": "Stalk", "zh": "Stalk"}
+{"key": "341321389", "hash": 341321389, "en": "Stalk a pack of Nameless and expunge them from the biome -- but beware their Reaper allies.", "zh": "跟踪一群无名怪并将它们从这个生态圈中清除，但要小心它们的盟友死神。"}
+{"key": "3011605248", "hash": 3011605248, "en": "Stamina", "zh": "耐力"}
+{"key": "365519811", "hash": 365519811, "en": "Stamina\n%.1f\n--\n%.1f", "zh": "耐力\n%.1f\n--\n%.1f"}
+{"key": "1561326255", "hash": 1561326255, "en": "Stamina\n%i\n--\n%i", "zh": "耐力\n%i\n--\n%i"}
+{"key": "3843974384", "hash": 3843974384, "en": "Stamina Drain Decrease", "zh": "减少耐力消耗"}
+{"key": "1158034899", "hash": 1158034899, "en": "Stamina Drain Reduction", "zh": "减少耐力消耗"}
+{"key": "2684660246", "hash": 2684660246, "en": "Stamina Drained!", "zh": "耐力耗尽了！"}
+{"key": "791879474", "hash": 791879474, "en": "Stamina and Torpidity is Recovering and movement speed increased", "zh": "耐力和迟钝感正在恢复，移动速度提高"}
+{"key": "415747017", "hash": 415747017, "en": "Stamina doesn't regenerate, Health decreases over time, Torpditiy increases over time, Torpidity increases faster.", "zh": "耐力不再生，血量随着时间的推移下降，眩晕值随时间增加而增加得更快。"}
+{"key": "2475105590", "hash": 2475105590, "en": "Stamina recovery & reduced oxygen consumption", "zh": "耐力恢复，减少耗氧量"}
+{"key": "1202010551", "hash": 1202010551, "en": "Stamina recovery, bonus melee damage", "zh": "耐力恢复和近战伤害加成"}
+{"key": "2500101207", "hash": 2500101207, "en": "Standard", "zh": "标准"}
+{"key": "803411370", "hash": 803411370, "en": "Standing Torch", "zh": "立式火把[Standing Torch]"}
+{"key": "2434900555", "hash": 2434900555, "en": "Standing on Desert Titan", "zh": "正站立在沙漠泰坦上"}
+{"key": "2893426173", "hash": 2893426173, "en": "Star Dolphin", "zh": "星际海豚"}
+{"key": "1960352400", "hash": 1960352400, "en": "Start Day", "zh": "开始日期"}
+{"key": "3464645798", "hash": 3464645798, "en": "Start Mission", "zh": "开始任务"}
+{"key": "3732371811", "hash": 3732371811, "en": "Start Time (24:00)", "zh": "开始时间 (24:00)"}
+{"key": "3704411598", "hash": 3704411598, "en": "StartDelayedBossCompanionSequence", "zh": "开始延迟的首领同伴序列"}
+{"key": "3085153157", "hash": 3085153157, "en": "Started Repairing Carried Structure!", "zh": "Started Repairing Carried Structure!"}
+{"key": "563267290", "hash": 563267290, "en": "Starting to Ice Up", "zh": "开始结冰"}
+{"key": "2226935452", "hash": 2226935452, "en": null, "zh": "惊吓"}
+{"key": "1838425458", "hash": 1838425458, "en": "Starvation", "zh": "饥饿"}
+{"key": "1354556383", "hash": 1354556383, "en": "Starwing Strike", "zh": "星翼打击"}
+{"key": "583208430", "hash": 583208430, "en": "Stat 1", "zh": "数据 1"}
+{"key": "3667937164", "hash": 3667937164, "en": "Stat 10", "zh": "数据 10"}
+{"key": "813081088", "hash": 813081088, "en": "Stat 2", "zh": "数据 2"}
+{"key": "2294990181", "hash": 2294990181, "en": "Stat 3", "zh": "数据 3"}
+{"key": "354287068", "hash": 354287068, "en": "Stat 4", "zh": "数据 4"}
+{"key": "2913049273", "hash": 2913049273, "en": "Stat 5", "zh": "数据 5"}
+{"key": "3205772631", "hash": 3205772631, "en": "Stat 6", "zh": "数据 6"}
+{"key": "128471602", "hash": 128471602, "en": "Stat 7", "zh": "数据 7"}
+{"key": "1607156324", "hash": 1607156324, "en": "Stat 8", "zh": "数据 8"}
+{"key": "3883345153", "hash": 3883345153, "en": "Stat 9", "zh": "数据 9"}
+{"key": "2620946811", "hash": 2620946811, "en": "Stat name", "zh": "数据名称"}
+{"key": "471094152", "hash": 471094152, "en": "Station", "zh": "站台"}
+{"key": "2624754325", "hash": 2624754325, "en": "Stats", "zh": "状态"}
+{"key": "4205258388", "hash": 4205258388, "en": null, "zh": "你要变强，生存者，前方有重重恐怖考验你。"}
+{"key": "1402363155", "hash": 1402363155, "en": "Stego (1-2)", "zh": "Stego (1-2)"}
+{"key": "2671533453", "hash": 2671533453, "en": "Stego (1-3)", "zh": "Stego (1-3)"}
+{"key": "2516145300", "hash": 2516145300, "en": "Stego (1-4)", "zh": "Stego (1-4)"}
+{"key": "1728460935", "hash": 1728460935, "en": "Stego Bone Costume", "zh": "剑龙骨架时装"}
+{"key": "3674193848", "hash": 3674193848, "en": "Stego Egg", "zh": "剑龙蛋[Stego Egg]"}
+{"key": "2195091388", "hash": 2195091388, "en": "Stego One to Three", "zh": "剑龙1-3"}
+{"key": "1736416891", "hash": 1736416891, "en": "Stego Saddle", "zh": "剑龙鞍[Stego Saddle]"}
+{"key": "1672744456", "hash": 1672744456, "en": "Stegos (1-3)", "zh": "Stegos (1-3)"}
+{"key": "2889049955", "hash": 2889049955, "en": "Stegosaurus", "zh": "剑龙"}
+{"key": "2686938303", "hash": 2686938303, "en": "Stegosaurus Bionic Costume", "zh": "剑龙仿生时装"}
+{"key": "3091382992", "hash": 3091382992, "en": "Stegosaurus Dossier", "zh": "剑龙图鉴"}
+{"key": "3302573601", "hash": 3302573601, "en": "Steinbjorn", "zh": "斯坦比约恩"}
+{"key": "900726444", "hash": 900726444, "en": "Steinbjörn", "zh": "斯坦比约恩"}
+{"key": "1755945460", "hash": 1755945460, "en": "Steinbjörn Relic", "zh": "斯坦比约恩遗物"}
+{"key": "3115791204", "hash": 3115791204, "en": "Step Rock", "zh": "阶梯岩"}
+{"key": "2630034982", "hash": 2630034982, "en": "Step by step, I am learning how to shoot. During my first few lessons, the weapons almost jumped out of my hand when I fired them, but my arms have grown stronger and my aim truer.\n\nCaptain Dahkeya's presence has been helpful. The same calm that I found unnerving from afar has been steadying from up close. He does not waste his breath on exaggerated praise or criticism. He simply keeps me focused on what I need to do, and everything else just falls away.\n\nConsidering where I started, he has been very patient with me. Perhaps I should be more patient with him.", "zh": "我一点点地学习着如何射击。在我最早的几次课程中，我扣下扳机的时候那杆枪几乎从我的手中跳了出去，但是我的双臂越发强壮，而我的准头越来越好。\n\n队长达奇亚的存在对我而言非常有帮助。从远处观看他教学时让我感到不安的那种冷静，在如此近的距离下反而能够让我平静下来。\n\n他没有浪费口舌来夸奖或者批评我，只是单纯地让我把注意力集中在我要做的事情上，其他的事情都要靠边站。\n\n考虑到我基本上没有什么基础，他对我可以说是非常耐心了。也许我也应该对他更加耐心一点。"}
+{"key": "1454063837", "hash": 1454063837, "en": "Step on floor panels", "zh": "踩地板"}
+{"key": "565283155", "hash": 565283155, "en": "Step on the matching floor panels of the colored Summoner's to weaken their shields!", "zh": "踩在与召唤师的颜色相匹配的地板上，来削弱它们的护盾！"}
+{"key": "3027561101", "hash": 3027561101, "en": "Stews have no effect. Reduced water, insulation, and stamina, decreased damage and resistance.", "zh": "无作用效果。减少水，抗性，耐力，削弱伤害和抵抗力。"}
+{"key": "2041422633", "hash": 2041422633, "en": "Stick", "zh": "Stick"}
+{"key": "2604307576", "hash": 2604307576, "en": "Sticks to targets with a powerful Tek Explosion after 5 seconds. Equipping requires learning this Tekgram.", "zh": "粘附在目标身上，5秒后爆炸。\n需要先学会该泰克印痕技能才可使用。"}
+{"key": "4148131051", "hash": 4148131051, "en": "Sticks torn from trees.  Useful for primitive bindings.", "zh": "从树上撕下的树枝。可用于简单的捆扎。"}
+{"key": "2155009881", "hash": 2155009881, "en": "Still can't believe I managed to talk Uma into taking the day off to try hoversailing with me.\n\nShe claimed she'd never been on one, but she picked it up without my help.\n\nDidn't need me to show her how to keep her balance, or how to lean back against the wind...\n\nMaybe she can just download any skill she needs, on demand.\n\nWhat would that be like?\n\nOver dinner, I was telling her how I'd ridden the windward wall of El Chorro Gorge, when she just sort of blipped out on me.\n\nIt was like someone else was looking at me through Uma's eyes.\n\nShe asked why I'd been diverting R&D resources for a mek prototype, and I wriggled like a germ under a microscope.\n\nI must've managed a convincing defense of my stryder idea, because Uma was back again just as fast as she'd gone away.\n\nShe nodded and went back to spearing cauliflower with her fork like nothing had happened.", "zh": "我依然无法相信，我居然成功地说服了尤玛来放一天假，和我一起去试试悬浮帆船。\n\n她声称自己从来没有驾驶过悬浮飞船，但是她不需要我的帮助就学会驾驶了。\n\n不需要我向她展示如何保持平衡，或是后仰逆着风向...\n\n也许她就是可以随心所欲地下载任何她所需的技能。\n\n那会是什么样子的？\n\n在晚餐的时候，我在告诉她我是如何在乔罗峡谷穿越迎风的峭壁的，她好像突然中断了我们之间的连接。\n\n就好像是别的人在通过尤玛的眼睛看着我。\n\n她问我为什么最近我把研发部门的资源转移到了MEK原型机上去，而我就像显微镜下的细菌一样不安分的扭着。\n\n我一定是为我的跨步者构思给出了一个足以让人信服的辩护，因为尤玛又迅速地恢复了原本的样子。\n\n她点了点头，然后若无其事地继续用她的餐叉戳起了花菜。"}
+{"key": "3588102482", "hash": 3588102482, "en": "Still can't get over that clone factory we found up on that ARK.\nSorry if that's a spoiler. I get it---it's a lot to process.\n\nNot your original body, not your original memories.\nWe're all knockoffs here.\nWho knows how many Santiagos are out there?\n\nMaybe you're another me, reading about myself here at the end of the world... \nWhat a depressing thought.\n\nPersonal Note: I could use some of Halsted Moonshine right now.", "zh": "我还是无法忘记我们在方舟上看到的那个克隆工厂。\n\n如果我剧透了，那抱歉了。我能理解——要消化理解的东西太多了。\n\n这不是你原本的身体，也不是你原本的记忆。\n\n这里的所有人都是冒牌货。\n\n谁知道在外面有多少个圣地亚哥？\n\n也许你就是另一个我，正在阅读我自己在这个末世的经历... \n\n这个想法太让人沮丧了。\n\n个人记录：我现在真的想要来一点霍尔斯特德月光酒。"}
+{"key": "992967183", "hash": 992967183, "en": "Still no answers as to why the megalodons are so territorial, but I was privy to something even more extraordinary – megalodon mating behavior! No one's ever witnessed great whites rooting around back home, so that alone is monumental, but I got something even better.\n\nI know, what could possibly top watching megalodons having a naughty, right? Tracking the female! I was able to observe her for almost the full gestation period, and get this – it only lasts one week. One week! No wonder the population is so high. These things are spitting out pups at forty-four times the rate of Aussie great whites.\n\nI should compare how they behave in captivity.", "zh": "现在还不清楚为什么巨齿鲨有这么强的领地意识，但是我看到了某些更加神奇的事情——巨齿鲨的交配行为！没有人看到过大白鲨洄游到出生地，光是那个就已经很了不起了，但是我还有更赞的东西。\n\n我知道你想说，还能有什么事情能比得过看巨齿鲨交配呢？有，追踪雌鲨鱼！整个孕期我都在观察她，仅仅持续了一周。一周啊！难怪它们的数量会这么多了。这些家伙生宝宝的速度是澳洲大白鲨的四十四倍。\n\n我应该抓一只来做比对。"}
+{"key": "3023380498", "hash": 3023380498, "en": "Stillwater Expanse", "zh": "辽阔静水"}
+{"key": "696276603", "hash": 696276603, "en": "Stillwater Fen", "zh": "静水沼泽"}
+{"key": "3825651089", "hash": 3825651089, "en": "Stillwater Peaks", "zh": "静水峰"}
+{"key": "3706437308", "hash": 3706437308, "en": "Stimberry", "zh": "白色浆果[Stimberry]"}
+{"key": "3232064829", "hash": 3232064829, "en": "Stimberry Seed", "zh": "白色浆果种子[Stimberry Seed]"}
+{"key": "2733276769", "hash": 2733276769, "en": "Stimulant", "zh": "兴奋剂[Stimulant]"}
+{"key": "754770965", "hash": 754770965, "en": "Stinger and Underbody", "zh": "刺和下体"}
+{"key": "3981075499", "hash": 3981075499, "en": "Stone", "zh": "石头[Stone]"}
+{"key": "3049022560", "hash": 3049022560, "en": "Stone Arrow", "zh": "石箭[Stone Arrow]"}
+{"key": "1802717116", "hash": 1802717116, "en": "Stone Battleship", "zh": "石头战舰"}
+{"key": "1338127936", "hash": 1338127936, "en": "Stone Ceiling", "zh": "石制天花板[Stone Ceiling]"}
+{"key": "752988852", "hash": 752988852, "en": "Stone Cliff Platform", "zh": "石制悬崖平台[Stone Cliff Platform]"}
+{"key": "3376090238", "hash": 3376090238, "en": "Stone Dinosaur Gateframe", "zh": "石制恐龙门框[Stone Dinosaur Gateframe]"}
+{"key": "2014994714", "hash": 2014994714, "en": "Stone Dinosaur Gateway", "zh": "石制恐龙门框[Stone Dinosaur Gateway]"}
+{"key": "1296727024", "hash": 1296727024, "en": "Stone Door Frame", "zh": "石制门框[Stone Door Frame]"}
+{"key": "196637362", "hash": 196637362, "en": "Stone Doorframe", "zh": "石制门框[Stone Doorframe]"}
+{"key": "3218593197", "hash": 3218593197, "en": "Stone Double Doorframe", "zh": "石制双开门框[Stone Double Doorframe]"}
+{"key": "1345464851", "hash": 1345464851, "en": "Stone Fence Foundation", "zh": "石制栅栏地基[Stone Fence Foundation]"}
+{"key": "2293153044", "hash": 2293153044, "en": "Stone Fence Support", "zh": "石制栅栏支架[Stone Fence Support]"}
+{"key": "1531731466", "hash": 1531731466, "en": "Stone Fireplace", "zh": "石制壁炉[Stone Fireplace]"}
+{"key": "1791413967", "hash": 1791413967, "en": "Stone Foundation", "zh": "石制地基[Stone Foundation]"}
+{"key": "1974150442", "hash": 1974150442, "en": "Stone Hatchet", "zh": "石制斧头[Stone Hatchet]"}
+{"key": "2639075277", "hash": 2639075277, "en": "Stone Hatchframe", "zh": "石制天窗框[Stone Hatchframe]"}
+{"key": "1420274732", "hash": 1420274732, "en": "Stone Irrigation Pipe - Flexible", "zh": "石制水管-弹性[Stone Irrigation Pipe - Flexible]"}
+{"key": "2963428148", "hash": 2963428148, "en": "Stone Irrigation Pipe - Inclined", "zh": "石制水管-倾斜[Stone Irrigation Pipe - Inclined]"}
+{"key": "116962954", "hash": 116962954, "en": "Stone Irrigation Pipe - Intake", "zh": "石制水管-引水[Stone Irrigation Pipe - Intake]"}
+{"key": "504143143", "hash": 504143143, "en": "Stone Irrigation Pipe - Intersection", "zh": "石制水管-十字[Stone Irrigation Pipe - Intersection]"}
+{"key": "2098963446", "hash": 2098963446, "en": "Stone Irrigation Pipe - Straight", "zh": "石制水管-水平[Stone Irrigation Pipe - Straight]"}
+{"key": "3068890557", "hash": 3068890557, "en": "Stone Irrigation Pipe - Tap", "zh": "石制水管-龙头[Stone Irrigation Pipe - Tap]"}
+{"key": "2768876709", "hash": 2768876709, "en": "Stone Irrigation Pipe - Vertical", "zh": "石制水管-垂直[Stone Irrigation Pipe - Vertical]"}
+{"key": "58545303", "hash": 58545303, "en": "Stone Pick", "zh": "石镐[Stone Pick]"}
+{"key": "1088720237", "hash": 1088720237, "en": "Stone Pillar", "zh": "石制柱子[Stone Pillar]"}
+{"key": "1009681618", "hash": 1009681618, "en": "Stone Railing", "zh": "石制栏杆[Stone Railing]"}
+{"key": "4267248487", "hash": 4267248487, "en": "Stone Scabbard", "zh": "石鞘"}
+{"key": "4079329762", "hash": 4079329762, "en": "Stone Staircase", "zh": "石制螺旋楼梯[Stone Staircase]"}
+{"key": "2500652329", "hash": 2500652329, "en": "Stone Stairs", "zh": "石制楼梯[Stone Stairs]"}
+{"key": "110680478", "hash": 110680478, "en": "Stone Triangle Ceiling", "zh": "石制三角天花板[Stone Triangle Ceiling]"}
+{"key": "3078741121", "hash": 3078741121, "en": "Stone Triangle Foundation", "zh": "石制三角地基[Stone Triangle Foundation]"}
+{"key": "622251512", "hash": 622251512, "en": "Stone Triangle Roof", "zh": "石制三角屋顶[Stone Triangle Roof]"}
+{"key": "3162501129", "hash": 3162501129, "en": "Stone Wall", "zh": "石制墙[Stone Wall]"}
+{"key": "1967726149", "hash": 1967726149, "en": "Stone Water Intake Pipe", "zh": "石制引水管"}
+{"key": "4082340283", "hash": 4082340283, "en": "Stone Water Pipe Intersection", "zh": "石制十字管"}
+{"key": "590307491", "hash": 590307491, "en": "Stone Water Tap", "zh": "石制水龙头"}
+{"key": "1787243404", "hash": 1787243404, "en": "Stone Window Wall", "zh": "石制窗户墙门"}
+{"key": "127467312", "hash": 127467312, "en": "Stone Windowframe", "zh": "石制窗框[Stone Windowframe]"}
+{"key": "1049727283", "hash": 1049727283, "en": "Stone stairs for travelling up or down levels. Can be switched to a ramp variant.", "zh": "石头加工而成的楼梯，可以切换成斜坡。"}
+{"key": "1206872570", "hash": 1206872570, "en": "Stonefist Mountain", "zh": "石拳山"}
+{"key": "1146567826", "hash": 1146567826, "en": "Stonefist Spring", "zh": "石拳泉"}
+{"key": "2592068694", "hash": 2592068694, "en": "Stonefist Valley", "zh": "石拳谷"}
+{"key": "1807744937", "hash": 1807744937, "en": "Stop Selected Dino(s)", "zh": "停止正在执行的命令"}
+{"key": "1605915326", "hash": 1605915326, "en": "Stop fragmentation", "zh": "停止碎裂"}
+{"key": "1419090753", "hash": 1419090753, "en": "Storage", "zh": "储存"}
+{"key": "2093641030", "hash": 2093641030, "en": "Storage Box", "zh": "储物箱[Storage Box]"}
+{"key": "1316703026", "hash": 1316703026, "en": "Storage Box - Large", "zh": "储物箱 - 大型"}
+{"key": "636414685", "hash": 636414685, "en": "Store blueprints, notes, and other small trinkets in this.", "zh": "把蓝图，便签和其他小东西放在这里面。"}
+{"key": "1294453519", "hash": 1294453519, "en": "Store presents in this!", "zh": "把礼物放在这里！"}
+{"key": "1714248122", "hash": 1714248122, "en": "Store your Cryopods here to recharge them and keep them alive forever.", "zh": "储存并给你的低温舱充能。"}
+{"key": "2332689703", "hash": 2332689703, "en": "Store your hotbar loadouts in this inventory for quick and easy access through the Loadout Mannequin!", "zh": "可以把玩家身上各个快捷栏里的物品存储在这里，然后展示在装备配置台顶部对应的格子里，以便通过训练假人快速方便地访问，取回，交换快捷栏物品！"}
+{"key": "2254271523", "hash": 2254271523, "en": "Store your items in this!", "zh": "把你物品放在这里！"}
+{"key": "3728630901", "hash": 3728630901, "en": "Store your items in this.", "zh": "把你物品放在这里。"}
+{"key": "292613227", "hash": 292613227, "en": "Store your perishable items in this.", "zh": "把你易腐烂的物品放在这里"}
+{"key": "993159531", "hash": 993159531, "en": "Store your perishables with sparkpowder to preserve. Use sparkpowder, oil, & cooked meat to make jerky over hours!", "zh": "把你易腐烂的物品和引火粉放一起储存。用引火粉，油和熟肉一起烹制肉干！"}
+{"key": "2139289555", "hash": 2139289555, "en": "Store your preserving salts to make them last longer!", "zh": "储存并延长防腐盐的保质期！"}
+{"key": "1665677978", "hash": 1665677978, "en": "Stores Charge from Power Nodes, and can be placed in various Electrical Devices to power them.", "zh": "一种蓄电设备，可以为各种电器供能。"}
+{"key": "1445250020", "hash": 1445250020, "en": "Stores preserving salts and makes them last longer.", "zh": "储存并延长防腐盐的保质期！"}
+{"key": "3652366190", "hash": 3652366190, "en": "Storm Rockwell's defenses to retake the ship's replication system, but expect heavy resistance and superviral retaliation!", "zh": "袭击罗克韦尔的防御系统来重新夺回飞船的复制系统，但预计会有强烈的抵抗和超级病毒的报复！"}
+{"key": "3090708896", "hash": 3090708896, "en": "Stormgrove Aqueduct", "zh": "暴风树林水渠"}
+{"key": "1288026366", "hash": 1288026366, "en": "Stormgrove Mountain", "zh": "暴风树林山"}
+{"key": "865558453", "hash": 865558453, "en": "Stormgrove Slopes", "zh": "暴风树林坡"}
+{"key": "1023107200", "hash": 1023107200, "en": "Story Glitch Discovery #1", "zh": "主线剧情的故障调查#1"}
+{"key": "2898665047", "hash": 2898665047, "en": "Story Glitch Discovery #10", "zh": "主线剧情的故障调查#10"}
+{"key": "343570738", "hash": 343570738, "en": "Story Glitch Discovery #11", "zh": "主线剧情的故障调查#11"}
+{"key": "114284252", "hash": 114284252, "en": "Story Glitch Discovery #12", "zh": "主线剧情的故障调查#12"}
+{"key": "3195253177", "hash": 3195253177, "en": "Story Glitch Discovery #13", "zh": "主线剧情的故障调查#13"}
+{"key": "597985536", "hash": 597985536, "en": "Story Glitch Discovery #14", "zh": "主线剧情的故障调查#14"}
+{"key": "2602102373", "hash": 2602102373, "en": "Story Glitch Discovery #15", "zh": "主线剧情的故障调查#15"}
+{"key": "2309833099", "hash": 2309833099, "en": "Story Glitch Discovery #16", "zh": "主线剧情的故障调查#16"}
+{"key": "823207662", "hash": 823207662, "en": "Story Glitch Discovery #17", "zh": "主线剧情的故障调查#17"}
+{"key": "1769092792", "hash": 1769092792, "en": "Story Glitch Discovery #18", "zh": "主线剧情的故障调查#18"}
+{"key": "3519959517", "hash": 3519959517, "en": "Story Glitch Discovery #19", "zh": "主线剧情的故障调查#19"}
+{"key": "776916846", "hash": 776916846, "en": "Story Glitch Discovery #2", "zh": "主线剧情的故障调查#2"}
+{"key": "575216052", "hash": 575216052, "en": "Story Glitch Discovery #20", "zh": "主线剧情的故障调查#20"}
+{"key": "2599780049", "hash": 2599780049, "en": "Story Glitch Discovery #21", "zh": "主线剧情的故障调查#21"}
+{"key": "2285949247", "hash": 2285949247, "en": "Story Glitch Discovery #22", "zh": "主线剧情的故障调查#22"}
+{"key": "821868122", "hash": 821868122, "en": "Story Glitch Discovery #23", "zh": "主线剧情的故障调查#23"}
+{"key": "2905312995", "hash": 2905312995, "en": "Story Glitch Discovery #24", "zh": "主线剧情的故障调查#24"}
+{"key": "362277254", "hash": 362277254, "en": "Story Glitch Discovery #25", "zh": "主线剧情的故障调查#25"}
+{"key": "119686760", "hash": 119686760, "en": "Story Glitch Discovery #26", "zh": "主线剧情的故障调查#26"}
+{"key": "3214811405", "hash": 3214811405, "en": "Story Glitch Discovery #27", "zh": "主线剧情的故障调查#27"}
+{"key": "3892130139", "hash": 3892130139, "en": "Story Glitch Discovery #28", "zh": "主线剧情的故障调查#28"}
+{"key": "1598117438", "hash": 1598117438, "en": "Story Glitch Discovery #29", "zh": "主线剧情的故障调查#29"}
+{"key": "2532485131", "hash": 2532485131, "en": "Story Glitch Discovery #3", "zh": "主线剧情的故障调查#3"}
+{"key": "4007860522", "hash": 4007860522, "en": "Story Glitch Discovery #30", "zh": "主线剧情的故障调查#30"}
+{"key": "1449098831", "hash": 1449098831, "en": "Story Glitch Discovery #31", "zh": "主线剧情的故障调查#31"}
+{"key": "1156239777", "hash": 1156239777, "en": "Story Glitch Discovery #32", "zh": "主线剧情的故障调查#32"}
+{"key": "4233541316", "hash": 4233541316, "en": "Story Glitch Discovery #33", "zh": "主线剧情的故障调查#33"}
+{"key": "1635880573", "hash": 1635880573, "en": "Story Glitch Discovery #34", "zh": "主线剧情的故障调查#34"}
+{"key": "3644713240", "hash": 3644713240, "en": "Story Glitch Discovery #35", "zh": "主线剧情的故障调查#35"}
+{"key": "3414705910", "hash": 3414705910, "en": "Story Glitch Discovery #36", "zh": "主线剧情的故障调查#36"}
+{"key": "1932796307", "hash": 1932796307, "en": "Story Glitch Discovery #37", "zh": "主线剧情的故障调查#37"}
+{"key": "727134661", "hash": 727134661, "en": "Story Glitch Discovery #38", "zh": "主线剧情的故障调查#38"}
+{"key": "2481673888", "hash": 2481673888, "en": "Story Glitch Discovery #39", "zh": "主线剧情的故障调查#39"}
+{"key": "187011250", "hash": 187011250, "en": "Story Glitch Discovery #4", "zh": "主线剧情的故障调查#4"}
+{"key": "3827699763", "hash": 3827699763, "en": "Story Glitch Discovery #40", "zh": "主线剧情的故障调查#40"}
+{"key": "3013212119", "hash": 3013212119, "en": "Story Glitch Discovery #5", "zh": "主线剧情的故障调查#5"}
+{"key": "2704037945", "hash": 2704037945, "en": "Story Glitch Discovery #6", "zh": "主线剧情的故障调查#6"}
+{"key": "428883804", "hash": 428883804, "en": "Story Glitch Discovery #7", "zh": "主线剧情的故障调查#7"}
+{"key": "1106456330", "hash": 1106456330, "en": "Story Glitch Discovery #8", "zh": "主线剧情的故障调查#8"}
+{"key": "4182722671", "hash": 4182722671, "en": "Story Glitch Discovery #9", "zh": "主线剧情的故障调查#9"}
+{"key": "371260321", "hash": 371260321, "en": "Story Glitches", "zh": "主线剧情的故障"}
+{"key": "402941848", "hash": 402941848, "en": "Straight Electrical Cable", "zh": "水平电缆[Straight Electrical Cable]"}
+{"key": "2595864609", "hash": 2595864609, "en": "Straight Metal Water Pipe", "zh": "金属水平水管"}
+{"key": "505409887", "hash": 505409887, "en": "Straight Stone Water Pipe", "zh": "石制水平水管"}
+{"key": "4258293255", "hash": 4258293255, "en": "Strands of Organic Polymer cause this to disperse heat and keep you cool.  Camouflage keeps you more hidden from enemy creatures.  Provides moderate physical protection, but less than Chitin.", "zh": "有机聚合物的材质可以更好的散热，让你变得凉爽。伪装能使你更好地躲避敌对生物。它能提供适度的物理保护，但保护效果不如甲壳"}
+{"key": "4032550055", "hash": 4032550055, "en": "Strawman Costume", "zh": "稻草人时装"}
+{"key": "1509598654", "hash": 1509598654, "en": "Strider (1)", "zh": "Strider (1)"}
+{"key": "1582602487", "hash": 1582602487, "en": "Strider Transmitter", "zh": "泰克跨步者传送器"}
+{"key": "1342067696", "hash": 1342067696, "en": "Striker's Landing", "zh": "前锋平台"}
+{"key": "3596438759", "hash": 3596438759, "en": "Striker's Point", "zh": "前锋尖端"}
+{"key": "2967338077", "hash": 2967338077, "en": "Striking fear into the hearts of one's enemies may be a crucial component of survival.\n<RichColor Color=\"1,0,0,1\">Only one of these may be carried at a time by an organism.</>", "zh": "成为敌人心中的梦魇往往是你求生的关键。\n<RichColor Color=\"1,0,0,1\">同一时间同一个生物最多可携带一个。</>"}
+{"key": "2897172287", "hash": 2897172287, "en": "Strip of the Bold", "zh": "勇者水域"}
+{"key": "668279233", "hash": 668279233, "en": "Stripe Highlights", "zh": "Stripe Highlights"}
+{"key": "504663367", "hash": 504663367, "en": "Stripes", "zh": "条纹"}
+{"key": "2846196287", "hash": 2846196287, "en": "Stripes and Belly", "zh": "条纹和腹部"}
+{"key": "2864513686", "hash": 2864513686, "en": "Stronger than any lone creature, one may die but the pack will survive.\n<RichColor Color=\"1,0,0,1\">Only one of these may be carried at a time by an organism.</>", "zh": "单丝不成线，独木不成林。\n<RichColor Color=\"1,0,0,1\">同一时间同一个生物最多可携带一个。</>"}
+{"key": "1658480104", "hash": 1658480104, "en": "Structurally, this building's basically a bunker. The walls look durable enough to withstand a few dozen megatons of force, and they're built to last. That alone told me it was important, but it was nothing compared to the sprawling, circular control center we found inside.\n\nRows of consoles cascade out from middle of the room, and the walls are lined with massive screens. While everything here's wearing a fine coat of dust, I see lights flashing and status reports flowing. This entire facility is still operational, and it's the heart of everything we've been through - the space stations we were on are all being monitored right here!\n\nGuess I know what we're here for now. Better roll up my sleeves, this is going to be a ton of data to sort through...", "zh": "从结构上来讲，这个建筑就是一个地堡。墙壁看起来很结实，能够承受几百万吨的力量，而且耐久性很好。光这一点就让我知道这里很重要，但是这还比不上我们在内部发现的那个平铺着的圆形控制中心。\n\n成排的控制器从房间的中央倾泻出来，而墙上排列着巨大的屏幕。即使这里的所有东西都盖着厚厚的一层灰，我还是能够看见有光在闪动，有状态报告在滚动。\n\n整个设施都还在运作，而且这就是我们所经历过的一切的核心——我们曾经居住的空间站都在这里被监控着！\n\n我猜我知道我们现在在哪里了。最好开始干活了，有一大堆数据需要整理……"}
+{"key": "651974337", "hash": 651974337, "en": "Structure", "zh": "建筑物"}
+{"key": "3102173351", "hash": 3102173351, "en": "Structure Name", "zh": "Structure Name"}
+{"key": "26084577", "hash": 26084577, "en": "Structures", "zh": "建筑物"}
+{"key": "154534439", "hash": 154534439, "en": "Structures (not Buildables)", "zh": "建筑物（非可构建）"}
+{"key": "2570734144", "hash": 2570734144, "en": "Structures - Pipes", "zh": "Structures - Pipes"}
+{"key": "2707679483", "hash": 2707679483, "en": "Structures - Usable", "zh": "Structures - Usable"}
+{"key": "3005334475", "hash": 3005334475, "en": "Structures Common", "zh": "Structures Common"}
+{"key": "4088409828", "hash": 4088409828, "en": "Structures Rare", "zh": "Structures Rare"}
+{"key": "2794297282", "hash": 2794297282, "en": "Struggle to break free!", "zh": "请奋力挣脱!"}
+{"key": "1068314637", "hash": 1068314637, "en": "Stryder Dossier", "zh": "泰克跨步者图鉴"}
+{"key": "1953892055", "hash": 1953892055, "en": "Stryder Riding Platform", "zh": "泰克跨步者骑行平台"}
+{"key": "3721399776", "hash": 3721399776, "en": "Stryder Shield", "zh": "泰克跨步者护盾"}
+{"key": "3114016894", "hash": 3114016894, "en": "Stryders equipped with this platform can be piloted and used to transport passengers.", "zh": "拥有此平台的泰克跨步者可以驾驶并运送乘客。"}
+{"key": "1253676887", "hash": 1253676887, "en": "Stryders equipped with this rig can detect creatures within radar range.", "zh": "拥有此配件的泰克跨步者可以探测雷达范围内的生物和人类。"}
+{"key": "2498895905", "hash": 2498895905, "en": "Stryders equipped with this rig can fire high-rate plasma bursts.", "zh": "拥有此配件的泰克跨步者可以高速连续发射等离子弹药。"}
+{"key": "2003914793", "hash": 2003914793, "en": "Stryders equipped with this rig can fire highly-damaging plasma blasts.", "zh": "拥有此配件的泰克跨步者可以发射极具破坏性的等离子炮弹。"}
+{"key": "1747744544", "hash": 1747744544, "en": "Stryders equipped with this rig can gather mined resources from mining drills with an attractor beam when activated. Also greatly reduces inventory weight.", "zh": "拥有此配件的泰克跨步者可以在激活时从采矿钻机中通过吸引光束收集所开采到的资源。并大大降低了资源的库存重量。"}
+{"key": "966846865", "hash": 966846865, "en": "Stryders equipped with this rig can mine high-value resources like stone and metal. Can be linked to a Tek Dedicated Box.", "zh": "拥有此配件的泰克跨步者可以开采石头和金属等高价值资源。可以链接到泰克专用储物箱。"}
+{"key": "1246838948", "hash": 1246838948, "en": "Stryders equipped with this rig can project a directional force field.", "zh": "拥有此配件的泰克跨步者可以张开一个定向力场护盾。"}
+{"key": "3670470337", "hash": 3670470337, "en": "Stryders equipped with this rig can project a force field bubble.", "zh": "拥有此配件的泰克跨步者可以张开一个气泡型力场护罩。"}
+{"key": "637093573", "hash": 637093573, "en": "Stryders equipped with this rig can suppress enemies with a sonic attack. ", "zh": "拥有此配件的泰克跨步者可以用声波攻击压制敌人使许多敌方生物无法使用技能。"}
+{"key": "3014049875", "hash": 3014049875, "en": "Studio Wildcard Tribe", "zh": "Wildcard 工作室部落"}
+{"key": "2699442340", "hash": 2699442340, "en": "Stun Charge Building", "zh": "Stun Charge Building"}
+{"key": "554474449", "hash": 554474449, "en": "Stun Resistance", "zh": "耐击晕"}
+{"key": "709788261", "hash": 709788261, "en": "Stunned", "zh": "击晕"}
+{"key": "2651101357", "hash": 2651101357, "en": "Stunned by Charge!", "zh": "电晕！"}
+{"key": "1656911045", "hash": 1656911045, "en": "Stunned!", "zh": "击晕！"}
+{"key": "2973253180", "hash": 2973253180, "en": "Stygimoloch Costume", "zh": "冥河龙时装"}
+{"key": "3021444953", "hash": 3021444953, "en": "Styracosaurus Costume", "zh": "戟龙时装"}
+{"key": "1499751336", "hash": 1499751336, "en": "SubDayCycle", "zh": "次日周期"}
+{"key": "3875957693", "hash": 3875957693, "en": "Substrate", "zh": "基质"}
+{"key": "2866817512", "hash": 2866817512, "en": "Subterranean Reaper King", "zh": "地下死神国王"}
+{"key": "2295636158", "hash": 2295636158, "en": "Subtitles", "zh": "字幕"}
+{"key": "1276785183", "hash": 1276785183, "en": "Subtype", "zh": "图标类型"}
+{"key": "1577076366", "hash": 1577076366, "en": "Subtype:", "zh": "图标类型："}
+{"key": "3917280434", "hash": 3917280434, "en": "Success! Great job!", "zh": "成功了! 干得好!"}
+{"key": "511157625", "hash": 511157625, "en": "Successful team members gain a modern TEK canoe skin.", "zh": "完成任务的所有玩家获得未来风格的泰克独木舟皮肤。"}
+{"key": "1237541176", "hash": 1237541176, "en": "Successful team members gain a retro 20th century canoe skin.", "zh": "完成任务的所有玩家获得20世纪风格的现代独木舟皮肤。"}
+{"key": "484780610", "hash": 484780610, "en": "Successful team members gain a retro 9th century canoe skin.", "zh": "完成任务的所有玩家获得9世纪风格的维京独木舟皮肤。"}
+{"key": "1185303499", "hash": 1185303499, "en": "Successfully completing particular missions can grant special effects to everyone on this ARK. Currently, none of these effects are active.", "zh": "成功完成特定的任务可以为这里的每个人赋予特殊效果。 当前，这些效果均未激活。"}
+{"key": "4173912175", "hash": 4173912175, "en": "Such power may be crucial when survival becomes a question of raw physical capability.\n<RichColor Color=\"1,0,0,1\">Only one of these may be carried at a time by an organism.</>", "zh": "当蛮力至上成为生存法则时，这种力量可能是众人皆求的。\n<RichColor Color=\"1,0,0,1\">同一时间同一个生物最多可携带一个。</>"}
+{"key": "2808547566", "hash": 2808547566, "en": "Such power! Such beauty! I can feel it within me, growing stronger by the second. Never have I felt so alive!\nIt was a risk, of course. My process is not yet perfected, but by cutting off the circulation in my left arm, I was able to contain my metamorphosis within it. Now I can study the results before I undergo my final ascension to godhood.\nI must hurry! Hurry! I cannot hide my arm from these lesser creatures for long, nor can I resist its allure. It is taking all my discipline to not simply ascend right now. Yes, why don't I? I should do it! I deserve it, I... \nNo, patience! Patience! You’ve waited so very long, just wait a little longer.", "zh": "如此强大！如此美丽！我能感受到它，它在我体内一点点变强。我从没有感到过如此精力充沛！\n\n当然，这有些冒险。我的操作流程还不完美，但是我切断了我左臂的血液循环，这样我就能够把我的蜕变控制在左臂上。现在我就能够研我的究试验结果了，然后再完成我成神的最终升华。\n\n我必须加快脚步！快一点！我不能一直在那些低等生物面前藏着我的手臂，而且我自己也禁不住这份诱惑。即使是现在，我都要全力克制住我自己不立刻进行最终的升华。是的，为什么不呢？我应该这么做！我配得上，我……\n\n不，要耐心！耐心！你已经等了很久了，只需要在等一会儿。"}
+{"key": "3295592859", "hash": 3295592859, "en": "Suffocating", "zh": "窒息中"}
+{"key": "984223203", "hash": 984223203, "en": "Sulfur", "zh": "硫磺[Sulfur]"}
+{"key": "863352986", "hash": 863352986, "en": "Sulfur Fields", "zh": "硫磺池"}
+{"key": "2160775028", "hash": 2160775028, "en": "Sulfur Pools", "zh": "硫磺气田"}
+{"key": "743783792", "hash": 743783792, "en": "Summer Swimsuit", "zh": "夏日泳装"}
+{"key": "575961963", "hash": 575961963, "en": "Summerworth (Easy)", "zh": "夏日之地 (简单)"}
+{"key": "3727975690", "hash": 3727975690, "en": "Summerworth Bay", "zh": "夏日湾"}
+{"key": "3359702363", "hash": 3359702363, "en": "Summerworth Lake", "zh": "夏日湖"}
+{"key": "3301760793", "hash": 3301760793, "en": "Summon\nA\nBoss", "zh": "召唤\n\n首领"}
+{"key": "3742348097", "hash": 3742348097, "en": "Summon\nBeyla", "zh": "召唤\n贝依拉"}
+{"key": "3564598331", "hash": 3564598331, "en": "Summon\nDino Hats", "zh": "召唤\n恐龙帽"}
+{"key": "1337666004", "hash": 1337666004, "en": "Summon\nHati and\nSköll", "zh": "召唤\n哈提和斯库尔"}
+{"key": "4160947751", "hash": 4160947751, "en": "Summon\nPlayer Hats", "zh": "召唤\n玩家帽"}
+{"key": "1636514482", "hash": 1636514482, "en": "Summon\nSteinbjörn", "zh": "召唤\n斯坦比约恩"}
+{"key": "42308212", "hash": 42308212, "en": "Summon Alpha King Titan", "zh": "召唤君王泰坦（困难）"}
+{"key": "747203788", "hash": 747203788, "en": "Summon Beta King Titan", "zh": "召唤君王泰坦（中等）"}
+{"key": "1962216110", "hash": 1962216110, "en": "Summon Beyla!", "zh": "召唤出贝依拉！"}
+{"key": "182752381", "hash": 182752381, "en": "Summon Boss!", "zh": "召唤出Boss！"}
+{"key": "3559833148", "hash": 3559833148, "en": "Summon Broodmother", "zh": "召唤出育母蜘蛛！"}
+{"key": "3937096771", "hash": 3937096771, "en": "Summon Creature", "zh": "召唤生物"}
+{"key": "435641886", "hash": 435641886, "en": "Summon Desert Titan", "zh": "召唤沙漠泰坦"}
+{"key": "3798640094", "hash": 3798640094, "en": "Summon Forest Titan", "zh": "召唤森林泰坦"}
+{"key": "2974307326", "hash": 2974307326, "en": "Summon Gamma King Titan", "zh": "召唤君王泰坦（简单）"}
+{"key": "4268954840", "hash": 4268954840, "en": "Summon Hati and Sköll!", "zh": "召唤出哈提和斯库尔！"}
+{"key": "4014062596", "hash": 4014062596, "en": "Summon Ice Titan", "zh": "召唤冰原泰坦"}
+{"key": "1403004686", "hash": 1403004686, "en": "Summon Itsy and Bitsy!", "zh": "Summon Itsy and Bitsy!"}
+{"key": "3141815723", "hash": 3141815723, "en": "Summon Megapithecus", "zh": "召唤银背金刚"}
+{"key": "3555449539", "hash": 3555449539, "en": "Summon Steinbjörn!", "zh": "召唤出斯坦比约恩！"}
+{"key": "724385655", "hash": 724385655, "en": "Summon the boss with this! :) \n<RichColor Color=\"1,1,0,1\">Min Survivor Level Requirement: 1</>", "zh": "用这个召唤首领! ^_^\n<RichColor Color=\"1,1,0,1\">最低生存者等级要求: 1级</>"}
+{"key": "1159149843", "hash": 1159149843, "en": "Summoned Broodmother Lysrix", "zh": "召唤出育母蜘蛛"}
+{"key": "4286492924", "hash": 4286492924, "en": "Summoned Dragon", "zh": "召唤出喷火龙"}
+{"key": "3176630442", "hash": 3176630442, "en": "Summoned Megapithecus", "zh": "召唤出银背金刚"}
+{"key": "2373089867", "hash": 2373089867, "en": "Summoned Tame", "zh": "Summoned Tame"}
+{"key": "2874151644", "hash": 2874151644, "en": "Summoner", "zh": "召唤师"}
+{"key": "3209490649", "hash": 3209490649, "en": "Summoner Link", "zh": "Summoner Link"}
+{"key": "3973267591", "hash": 3973267591, "en": "Summons a Creature!", "zh": "召唤出一个生物！"}
+{"key": "3624621619", "hash": 3624621619, "en": "Summons a Tamed Broodmother for a limited time!", "zh": "在有限时间内召唤出一只驯服后的育母蜘蛛！"}
+{"key": "1433698038", "hash": 1433698038, "en": "Summons a Tamed Megapithecus for a limited time!", "zh": "在有限时间内召唤出一只驯服后的银背金刚！"}
+{"key": "3132396915", "hash": 3132396915, "en": "Sunburn", "zh": "晒伤"}
+{"key": "3814780529", "hash": 3814780529, "en": "Sunglasses", "zh": "太阳镜"}
+{"key": "1024725552", "hash": 1024725552, "en": "Sunken Forest Central", "zh": "沉陷森林中心"}
+{"key": "51237782", "hash": 51237782, "en": "Sunken Forest East", "zh": "沉陷森林东部"}
+{"key": "2954411128", "hash": 2954411128, "en": "Sunken Forest Lower", "zh": "沉陷森林下层"}
+{"key": "3023522434", "hash": 3023522434, "en": "Sunken Forest Upper", "zh": "沉陷森林上层"}
+{"key": "1636627220", "hash": 1636627220, "en": "Sunken Forest West", "zh": "沉陷森林西部"}
+{"key": "154145432", "hash": 154145432, "en": "Sunken Jungle", "zh": "沉没丛林"}
+{"key": "4277406297", "hash": 4277406297, "en": "Sunless Lake", "zh": "无光湖"}
+{"key": "3867122122", "hash": 3867122122, "en": "Sunlight", "zh": "日光"}
+{"key": "587074972", "hash": 587074972, "en": "Sunrise Beach", "zh": "日出海滩"}
+{"key": "3815112981", "hash": 3815112981, "en": "Sunset Bay", "zh": "落日湾"}
+{"key": "939791851", "hash": 939791851, "en": "Sunset Beach", "zh": "落日海滩"}
+{"key": "1278458483", "hash": 1278458483, "en": "Sunset Beach (Medium)", "zh": "落日海滩 (中等)"}
+{"key": "4183458113", "hash": 4183458113, "en": "Sunset Beach East (Medium)", "zh": "东部落日海滩 (中等)"}
+{"key": "911599977", "hash": 911599977, "en": "Sunset Cave", "zh": "落日洞穴"}
+{"key": "2404106755", "hash": 2404106755, "en": "Sunset Grotto", "zh": "落日石窟"}
+{"key": "2439236657", "hash": 2439236657, "en": "Sunset Ridge", "zh": "落日山脊"}
+{"key": "1698484492", "hash": 1698484492, "en": "Sunset Sea", "zh": "落日海"}
+{"key": "2903176263", "hash": 2903176263, "en": "Super", "zh": "超级"}
+{"key": "2940625920", "hash": 2940625920, "en": "Super Beams!", "zh": "超级光束!"}
+{"key": "1714409451", "hash": 1714409451, "en": "Super Blink Enabled!", "zh": "超级闪现可用!"}
+{"key": "1636982000", "hash": 1636982000, "en": "Super Mining Drill", "zh": "超级矿枪"}
+{"key": "3067848008", "hash": 3067848008, "en": "Super Rockwell Tentacle", "zh": "超级罗克韦尔触手"}
+{"key": "4234979327", "hash": 4234979327, "en": "Super Tentacles Killed", "zh": "击杀的超级触手"}
+{"key": "2207126945", "hash": 2207126945, "en": "Super Test Meat", "zh": "超级实验肉"}
+{"key": "593426241", "hash": 593426241, "en": "Super Veggie Seed", "zh": "超级蔬菜种子"}
+{"key": "1846819818", "hash": 1846819818, "en": "SuperHeat", "zh": "极热"}
+{"key": "1167625534", "hash": 1167625534, "en": "SuperLoot", "zh": "超级战利品"}
+{"key": "2463792783", "hash": 2463792783, "en": "Superior Augmented Kibble ", "zh": "上等强化饲料 [Superior Augmented Kibble ]"}
+{"key": "745656511", "hash": 745656511, "en": "Superior Fertilized Maewing Egg", "zh": "受精的上等鸭嘴飞鼠蛋[Superior Fertilized Maewing Egg]"}
+{"key": "4220929963", "hash": 4220929963, "en": "Superior Kibble ", "zh": "上等饲料 [Superior Kibble ]"}
+{"key": "2447112514", "hash": 2447112514, "en": "Superior Maewing Egg", "zh": "上等鸭嘴飞鼠蛋[Superior Maewing Egg]"}
+{"key": "1705459769", "hash": 1705459769, "en": "Supply Crate", "zh": "补给箱"}
+{"key": "496405232", "hash": 496405232, "en": "SupplyCrate_Cave_QualityTier1_EX", "zh": "SupplyCrate_Cave_QualityTier1_EX"}
+{"key": "878591490", "hash": 878591490, "en": "SupplyCrate_Cave_QualityTier2_EX", "zh": "SupplyCrate_Cave_QualityTier2_EX"}
+{"key": "2587275155", "hash": 2587275155, "en": "SupplyCrate_Cave_QualityTier3_EX", "zh": "SupplyCrate_Cave_QualityTier3_EX"}
+{"key": "4118537492", "hash": 4118537492, "en": "SupplyCrate_IceCaveTier3", "zh": "SupplyCrate_IceCaveTier3"}
+{"key": "1006832261", "hash": 1006832261, "en": "SupplyCrate_IceCaveTier3_Fjordor", "zh": "SupplyCrate_IceCaveTier3_Fjordor"}
+{"key": "2265629665", "hash": 2265629665, "en": "SupplyCrate_OceanDrop_Fjordor", "zh": "SupplyCrate_OceanDrop_Fjordor"}
+{"key": "2563258773", "hash": 2563258773, "en": "SupplyCrate_Ruins_LostIsland", "zh": "SupplyCrate_Ruins_LostIsland"}
+{"key": "3139735131", "hash": 3139735131, "en": "SupplyCrate_Space_05_Obsidian", "zh": "SupplyCrate_Space_05_Obsidian"}
+{"key": "462000973", "hash": 462000973, "en": "Sure, there's a chance it wasn't weapons. The civilian applications for Element were spreading daily, after all. I would know, I took a few corporate espionage gigs under the table, just to see if I could. If they started cutting enough corners on filtration...\n\nNo, I have to face the implications here. Not that I was ever a paragon of virtue, I knew I was engineering prepackaged death, but it should never have gone this far.\n\nThen again, if I'm just a clone of the original Santiago, am I really responsible? I keep saying \"me\" and \"I,\" but it's not my fault that I have his memories. Although if I accept that, what's left of me? Either I'm a horseman of the apocalypse, or I'm nothing at all.\n\nDeal with this later. There's work to do.", "zh": "当然，也有可能不是武器。毕竟民用设施每天都在排放能量元素。我之所以知道是因为我曾把窃听器贴在几家企业的会议桌下。如果他们在过滤的事情上偷工减料的话……\n\n不，我必须面对这个问题。不是说我多有良心，我知道我当时在制作某种大杀器，但是结果也不应该变成这样子。\n\n但话说回来，如果我只是圣地亚哥的克隆体，那我还有责任吗？我一直在说“我”，但我拥有他的记忆并不是我的错。不过如果我接受了这种观点，那我自己还剩什么？要么做末日的救世主，要么当个无名小辈。\n\n先不想这个了。还有活儿要干。"}
+{"key": "1657552079", "hash": 1657552079, "en": "Surface Reaper King", "zh": "地表死神国王"}
+{"key": "2421606861", "hash": 2421606861, "en": "Survival Boon", "zh": "生存福利"}
+{"key": "138561287", "hash": 138561287, "en": "Survive Nida's Secret", "zh": "妮达的秘密生存挑战"}
+{"key": "913761685", "hash": 913761685, "en": "Survive for the Remaining Time", "zh": "在剩余的时间中生存下来"}
+{"key": "1247503551", "hash": 1247503551, "en": "Survive the ARK", "zh": "擂台大乱斗"}
+{"key": "1697688078", "hash": 1697688078, "en": "Survive the Barrens", "zh": "焦土生存挑战"}
+{"key": "2428465209", "hash": 2428465209, "en": "Survive the Beach", "zh": "海滩生存挑战"}
+{"key": "2954116559", "hash": 2954116559, "en": "Survive the Hollow", "zh": "畸变生存挑战"}
+{"key": "2865311694", "hash": 2865311694, "en": "Survive the Mountain", "zh": "山峰生存挑战"}
+{"key": "1750758737", "hash": 1750758737, "en": "Survive the Redwoods", "zh": "红树林生存挑战"}
+{"key": "2354009651", "hash": 2354009651, "en": "Survive the Ruins", "zh": "灭绝生存挑战"}
+{"key": "4106131173", "hash": 4106131173, "en": "Survive the Swamp", "zh": "沼泽生存挑战"}
+{"key": "3502740524", "hash": 3502740524, "en": "Survive the Tundra", "zh": "冻土生存挑战"}
+{"key": "2255178459", "hash": 2255178459, "en": "Survive the Voyage", "zh": "创世纪生存挑战"}
+{"key": "1811368553", "hash": 1811368553, "en": null, "zh": "跨越前方的诸多挑战，你便会发现我在此处等着你。"}
+{"key": "769636443", "hash": 769636443, "en": "Survivor", "zh": "生存者"}
+{"key": "1579793938", "hash": 1579793938, "en": "Survivor Name", "zh": "生存者名字"}
+{"key": "1395346956", "hash": 1395346956, "en": "Survivor's Trophy", "zh": "生存者奖杯"}
+{"key": "1564187030", "hash": 1564187030, "en": "Survivor, this is my last message to you, to be\nrelayed in the event of my... deactivation.", "zh": "生存者，这是我给你的最后一条信息，在我\n...停止运行的时候发送。"}
+{"key": "3572907295", "hash": 3572907295, "en": "Survivor, you are doomed!", "zh": "生存者，你们注定要完了！"}
+{"key": "115075680", "hash": 115075680, "en": "SurvivorLootSet", "zh": "生存者战利品套装"}
+{"key": "1821553446", "hash": 1821553446, "en": "Survivors and Creatures gain experience points throughout gameplay. As you gain experience, you level up and gain stat points, which can be spent to improve your survival skills. Points can be allocated in; Health, Stamina, Oxygen, Food, Water, Weight, Melee Damage, Movement Speed, Fortitude, and Crafting Speed.", "zh": "生存者和生物可以在游戏过程中获得经验值。当您拥有足量经验值后，您的角色会升级并且获得属性点。这些属性点可以分配给：生命值、耐力、氧气、食物、水、重量、近战伤害、移动速度、抗性和制作技能。"}
+{"key": "3710313803", "hash": 3710313803, "en": "Survivors are currently in this mission. It will become available again when they complete it or when time runs out.", "zh": "目前正有生存者在执行这项任务。直到他们完成该任务或任务超时才可再次执行。"}
+{"key": "1766083052", "hash": 1766083052, "en": "Survivors, creatures, and most structures have inventories. At the top of the inventory, you will see two tabs. One tab is for your item storage, and the other tab is for crafting new items. Below the two tabs, there is a search bar for you to filter your tabs, as well as some buttons which will help you manage your inventory. At the bottom of the inventory, you will see your Quick Item Slots. You can place items in here to make them quickly accessible. Your inventory also displays your currently equipped items which you will see visible in the center.", "zh": "生存者、各种生物和绝大多数的建筑物都有物品栏。在物品栏的顶部，您可以看到两个选项卡。一个选项卡是您自己的物品栏，另一个是您的制造栏。在下方还有您还可以看到一个搜索栏，配合旁边的按键，您可以快速管理自己的物品。物品栏的下方是您的物品快捷栏。您可以直接把物品拖动到这里，方便快速使用。另外，中央区域显示了您当前装备的物品。"}
+{"key": "3304825737", "hash": 3304825737, "en": "Swamp", "zh": "沼泽"}
+{"key": "2898326977", "hash": 2898326977, "en": "Swamp Fever", "zh": "沼泽流感"}
+{"key": "515649906", "hash": 515649906, "en": "Swamp Placid", "zh": "平静沼泽"}
+{"key": "1911835912", "hash": 1911835912, "en": "Swamp of the Damned", "zh": "诅咒沼泽"}
+{"key": "3272806220", "hash": 3272806220, "en": "Swarm", "zh": "虫群"}
+{"key": "2510114617", "hash": 2510114617, "en": "Swarms of insects will try to overwhelm you with sheer numbers. Squish 'em good!", "zh": "成群的昆虫将会试图淹没你们。碾碎它们！"}
+{"key": "238072813", "hash": 238072813, "en": "Sweet Spear Carrot", "zh": "香甜胡萝卜长矛"}
+{"key": "2529232768", "hash": 2529232768, "en": "Sweet Vegetable Cake", "zh": "可口蔬菜蛋糕[Sweet Vegetable Cake]"}
+{"key": "3552627083", "hash": 3552627083, "en": "Sweetwater Lake", "zh": "甜水湖"}
+{"key": "4230623077", "hash": 4230623077, "en": "Swift personal transport for quickly traversing terrain via hover and flying modes, at a cost of Element. Can support an additional passenger.", "zh": "快速的个人运输工具，可通过悬停和飞行模式快速穿越地形，但要花一些元素。 可以支持额外的乘客。"}
+{"key": "1527827446", "hash": 1527827446, "en": "Swim", "zh": "游泳"}
+{"key": "1386083909", "hash": 1386083909, "en": "Swim Left", "zh": "向左游"}
+{"key": "2008928436", "hash": 2008928436, "en": "Swim Right", "zh": "向右游"}
+{"key": "3103294622", "hash": 3103294622, "en": "Swim Shirt", "zh": "泳衣"}
+{"key": "1116624416", "hash": 1116624416, "en": "Swipe", "zh": "扫"}
+{"key": "1462408152", "hash": 1462408152, "en": "Sword", "zh": "剑[Sword]"}
+{"key": "3722924677", "hash": 3722924677, "en": "Symbol of the ultimate survivor!", "zh": "终极生存者的象征！"}
+{"key": "513746659", "hash": 513746659, "en": "System Root", "zh": "系统根目录"}
+{"key": "1990579149", "hash": 1990579149, "en": "Systems online and engines purring. My MEK is go for launch, so whatever did this better watch its ass. Payback's coming.\n\nI'm competent enough with TEK armor and a rifle, but if you really want to see me make magic happen, put me inside a cockpit. I might specialize in fighters, but I've aced all the simulations with just about every vehicle in the URE arsenal. It doesn't matter if it's got wheels, wings or legs, with a machine like this at my fingertips, there's no such thing as impossible.\n\nAll right, mystery voice, keep that target locked for me. Reinforcements are en route, and you'd better believe we're bringing the thunder.", "zh": "系统上线了，引擎在轰鸣。我的MEK机甲可以启动了，所以不管是谁弄坏了这台机甲，它们最好小心点。它们的报应来了。\n\n我能够很好地使用泰克装甲和泰克枪，但是如果你真的想要看我展现全部实力的话，那就把我丢进一个驾驶舱里吧。\n\n虽然我的专精是开战斗机，但是在URE军械库里所有载具的模拟系统中我都拿到了最高分。不管它是带轮子的，有翅膀的还是长了腿的，只要我能操控这类机器，就没有什么事情是不可能的。\n\n好啦，神秘的声音，帮我定位好那个目标。支援正在赶来，而且相信我，我们将会如雷霆一般赶到。"}
+{"key": "1697335273", "hash": 1697335273, "en": "T", "zh": "T"}
+{"key": "1114721115", "hash": 1114721115, "en": "T-Rex (1-2)", "zh": "T-Rex (1-2)"}
+{"key": "1385956153", "hash": 1385956153, "en": "T-Rex One", "zh": "T-Rex One"}
+{"key": "1602714797", "hash": 1602714797, "en": "T-Rex Swim Bottom", "zh": "霸王龙泳裤"}
+{"key": "1551203397", "hash": 1551203397, "en": "T-Rex Swim Top", "zh": "霸王龙泳衣"}
+{"key": "2758168849", "hash": 2758168849, "en": "T1 Armor", "zh": "T1 Armor"}
+{"key": "2450881847", "hash": 2450881847, "en": "T1 Saddles", "zh": "T1 Saddles"}
+{"key": "3467410364", "hash": 3467410364, "en": "T1 Weapons", "zh": "T1 Weapons"}
+{"key": "2797098550", "hash": 2797098550, "en": "T2 Armor", "zh": "T2 Armor"}
+{"key": "4143253193", "hash": 4143253193, "en": "T2 Saddles", "zh": "T2 Saddles"}
+{"key": "2857107522", "hash": 2857107522, "en": "T2 Weapons", "zh": "T2 Weapons"}
+{"key": "2802690859", "hash": 2802690859, "en": "T3 Armor", "zh": "T3 Armor"}

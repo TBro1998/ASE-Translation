@@ -1,0 +1,500 @@
+{"key": "2602772082", "hash": 2602772082, "en": "Bamboo grove", "zh": "竹树丛"}
+{"key": "2945430078", "hash": 2945430078, "en": "Barebone (Very Hard)", "zh": "赤骨 (非常困难)"}
+{"key": "228798157", "hash": 228798157, "en": "Barebone Creek", "zh": "赤骨溪"}
+{"key": "4270664308", "hash": 4270664308, "en": "Barebone Falls", "zh": "赤骨瀑布"}
+{"key": "2204268963", "hash": 2204268963, "en": "Barefoot Plains", "zh": "赤足平原"}
+{"key": "2501644174", "hash": 2501644174, "en": "Barnji Plateau", "zh": "巴恩吉高原"}
+{"key": "1231516121", "hash": 1231516121, "en": "Barracks", "zh": "军营"}
+{"key": "2071526791", "hash": 2071526791, "en": "Barren Wetlands", "zh": "荒芜湿地"}
+{"key": "3668221692", "hash": 3668221692, "en": "Bary (1)", "zh": "Bary (1)"}
+{"key": "426406221", "hash": 426406221, "en": "Barynoyx", "zh": "重爪龙"}
+{"key": "749186227", "hash": 749186227, "en": "Baryonyx", "zh": "重爪龙"}
+{"key": "1952488105", "hash": 1952488105, "en": "Baryonyx (1)", "zh": "Baryonyx (1)"}
+{"key": "302282614", "hash": 302282614, "en": "Baryonyx Dossier", "zh": "重爪龙图鉴"}
+{"key": "706683392", "hash": 706683392, "en": "Baryonyx Egg", "zh": "重爪龙蛋[Baryonyx Egg]"}
+{"key": "2613226661", "hash": 2613226661, "en": "Baryonyx Group", "zh": "重爪龙群"}
+{"key": "2785723353", "hash": 2785723353, "en": "Baryonyx Saddle", "zh": "重爪龙鞍[Baryonyx Saddle]"}
+{"key": "3635751401", "hash": 3635751401, "en": "Base", "zh": "基础"}
+{"key": "1612201609", "hash": 1612201609, "en": "Base Ammo", "zh": "基础弹药"}
+{"key": "2256811771", "hash": 2256811771, "en": "Base BP for the Maze Modular Mission type.", "zh": "Base BP for the Maze Modular Mission type."}
+{"key": "1208611230", "hash": 1208611230, "en": "Base BP for the Modular Mission type, upgraded to be easier to increment on", "zh": "Base BP for the Modular Mission type, upgraded to be easier to increment on"}
+{"key": "302421152", "hash": 302421152, "en": "Base Bed", "zh": "基础床铺"}
+{"key": "3186941738", "hash": 3186941738, "en": "Base Boots Clothing", "zh": "基础服装"}
+{"key": "2893129821", "hash": 2893129821, "en": "Base Catwalk Structure", "zh": "基础栈桥建筑"}
+{"key": "939693958", "hash": 939693958, "en": "Base Ceiling Structure", "zh": "基础天花板建筑"}
+{"key": "556377542", "hash": 556377542, "en": "Base Club", "zh": "基础大棒"}
+{"key": "3844876891", "hash": 3844876891, "en": "Base Craftable Resource", "zh": "基础制作资源"}
+{"key": "671972631", "hash": 671972631, "en": "Base Door Structure", "zh": "基础大门建筑"}
+{"key": "2530700920", "hash": 2530700920, "en": "Base Doorframe Structure", "zh": "基础门框建筑"}
+{"key": "1154710383", "hash": 1154710383, "en": "Base Egg Kibble", "zh": "基础蛋饲料"}
+{"key": "278134846", "hash": 278134846, "en": "Base Escort Mission", "zh": "基础护送任务"}
+{"key": "428480348", "hash": 428480348, "en": "Base Fence Foundation Structure", "zh": "基础栅栏地基建筑"}
+{"key": "4230500825", "hash": 4230500825, "en": "Base Fertilizer", "zh": "基础肥料"}
+{"key": "286681846", "hash": 286681846, "en": "Base Foundation Structure", "zh": "基础地基建筑"}
+{"key": "852581096", "hash": 852581096, "en": "Base Fuel Burner", "zh": "基础燃料炉"}
+{"key": "569864301", "hash": 569864301, "en": "Base Gasoline Burner", "zh": "基础汽油炉"}
+{"key": "1576278689", "hash": 1576278689, "en": "Base Gate Structure", "zh": "基础大门建筑"}
+{"key": "966115547", "hash": 966115547, "en": "Base Gateway Structure", "zh": "Base Gateway Structure"}
+{"key": "2812797371", "hash": 2812797371, "en": "Base Gloves Clothing", "zh": "基础手套衣服"}
+{"key": "1818940590", "hash": 1818940590, "en": "Base Hat Clothing", "zh": "基础帽子衣服"}
+{"key": "3472626259", "hash": 3472626259, "en": "Base Hatchet", "zh": "基础小斧"}
+{"key": "1235950141", "hash": 1235950141, "en": "Base Hatchframe Structure", "zh": "基础天窗框建筑"}
+{"key": "890615720", "hash": 890615720, "en": "Base Implementation for the Modular Mission Type - upgraded to be easier to develop on and arround", "zh": "模块化任务类型的基础设施--升级后更容易在其上和周围进行开发"}
+{"key": "2474820693", "hash": 2474820693, "en": "Base Intake Pipe", "zh": "基础引水管"}
+{"key": "3141870625", "hash": 3141870625, "en": "Base Ladder Structure", "zh": "基础楼梯建筑"}
+{"key": "1795169182", "hash": 1795169182, "en": "Base Large Signpost", "zh": "基础大型标志牌"}
+{"key": "1265647863", "hash": 1265647863, "en": "Base Multi-item", "zh": "基础多个物品"}
+{"key": "1919821820", "hash": 1919821820, "en": "Base Ocean Platform", "zh": "基础海洋平台"}
+{"key": "3994144236", "hash": 3994144236, "en": "Base Pants Clothing", "zh": "基础裤子衣服"}
+{"key": "2981703580", "hash": 2981703580, "en": "Base Pick", "zh": "基础铁镐"}
+{"key": "3558981530", "hash": 3558981530, "en": "Base Pillar Structure", "zh": "基础柱子建筑"}
+{"key": "1167709550", "hash": 1167709550, "en": "Base Pipe Straight", "zh": "基础水平水管"}
+{"key": "2272900011", "hash": 2272900011, "en": "Base Railing", "zh": "基础栏杆"}
+{"key": "524182829", "hash": 524182829, "en": "Base Ramp Structure", "zh": "基础斜坡建筑"}
+{"key": "2095145613", "hash": 2095145613, "en": "Base Roof", "zh": "基础屋顶"}
+{"key": "733884426", "hash": 733884426, "en": "Base Seeds", "zh": "基础种子"}
+{"key": "660699719", "hash": 660699719, "en": "Base Shield", "zh": "基础盾牌"}
+{"key": "4013886845", "hash": 4013886845, "en": "Base Shirt Clothing", "zh": "基础衬衫衣服"}
+{"key": "241433591", "hash": 241433591, "en": "Base Sign Structure", "zh": "基础标志建筑"}
+{"key": "432624760", "hash": 432624760, "en": "Base Signpost", "zh": "基础标志牌"}
+{"key": "3528780043", "hash": 3528780043, "en": "Base Skin", "zh": "基础皮肤"}
+{"key": "1985278225", "hash": 1985278225, "en": "Base Sleeping Bag", "zh": "基础睡袋"}
+{"key": "3497614793", "hash": 3497614793, "en": "Base Storage Box", "zh": "基础储物箱"}
+{"key": "4040491859", "hash": 4040491859, "en": "Base Trapdoor Structure", "zh": "基础天窗建筑"}
+{"key": "1173784231", "hash": 1173784231, "en": "Base Veggie", "zh": "基础蔬菜"}
+{"key": "2764995904", "hash": 2764995904, "en": "Base Wall Structure", "zh": "基础墙体建筑"}
+{"key": "4202471013", "hash": 4202471013, "en": "Base Water Intake Pipe", "zh": "基础引水管"}
+{"key": "2946067836", "hash": 2946067836, "en": "Base Water Pipe Diagonal", "zh": "基础斜水管"}
+{"key": "3589755493", "hash": 3589755493, "en": "Base Water Pipe Flexible", "zh": "基础弹性水管"}
+{"key": "307650670", "hash": 307650670, "en": "Base Water Pipe Intersection", "zh": "基础十字水管"}
+{"key": "4232797631", "hash": 4232797631, "en": "Base Water Pipe Straight", "zh": "基础水平水管"}
+{"key": "2338877582", "hash": 2338877582, "en": "Base Water Tap", "zh": "基础水龙头"}
+{"key": "892693300", "hash": 892693300, "en": "Base Window Structure", "zh": "基础窗户建筑"}
+{"key": "3427218411", "hash": 3427218411, "en": "Base Windowframe Structure", "zh": "基础窗框建筑"}
+{"key": "1565012138", "hash": 1565012138, "en": "Base color", "zh": "基础颜色"}
+{"key": "323584946", "hash": 323584946, "en": "Base frame for gates.", "zh": "Base frame for gates."}
+{"key": "3152570506", "hash": 3152570506, "en": "Base inclined roof. Slightly different angle than the ramp.", "zh": "基础倾斜的屋顶。和斜坡的角度不同。"}
+{"key": "2056776300", "hash": 2056776300, "en": "Base of the Ancients", "zh": "古人基地"}
+{"key": "3818528018", "hash": 3818528018, "en": "Base wall that insulates the inside from the outside, separates rooms, and provides structural integrity. Used in conjunction with the roof.", "zh": "基础墙，隔绝内外和房间，并提供结构上的完整性。与屋顶一起使用。"}
+{"key": "1873675643", "hash": 1873675643, "en": "Base-Class Tek Door", "zh": "基础泰克门"}
+{"key": "761743813", "hash": 761743813, "en": "Basic Augmented Kibble ", "zh": "基础强化饲料 "}
+{"key": "1522370618", "hash": 1522370618, "en": "Basic Fertilized Maewing Egg", "zh": "受精的基础鸭嘴飞鼠蛋[Basic Fertilized Maewing Egg]"}
+{"key": "2094773659", "hash": 2094773659, "en": "Basic Kibble", "zh": "基础饲料[Basic Kibble]"}
+{"key": "3604527610", "hash": 3604527610, "en": "Basic Maewing Egg", "zh": "基础鸭嘴飞鼠蛋[Basic Maewing Egg]"}
+{"key": "3200400395", "hash": 3200400395, "en": "Basil (1)", "zh": "Basil (1)"}
+{"key": "3279477621", "hash": 3279477621, "en": "Basilisk", "zh": "毒蜥"}
+{"key": "3222786122", "hash": 3222786122, "en": "Basilisk (1-2)", "zh": "Basilisk (1-2)"}
+{"key": "3486227948", "hash": 3486227948, "en": "Basilisk Dossier", "zh": "毒蜥图鉴"}
+{"key": "3981787049", "hash": 3981787049, "en": "Basilisk Egg", "zh": "毒蜥蛋"}
+{"key": "980119496", "hash": 980119496, "en": "Basilisk Ghost Costume", "zh": "幽灵毒蜥时装"}
+{"key": "1929985396", "hash": 1929985396, "en": "Basilisk Saddle", "zh": "毒蜥鞍[Basilisk Saddle]"}
+{"key": "3596157197", "hash": 3596157197, "en": "Basilisk Scale", "zh": "毒蜥鳞片[Basilisk Scale]"}
+{"key": "2970694674", "hash": 2970694674, "en": "Basilo", "zh": "龙王鲸"}
+{"key": "2359864766", "hash": 2359864766, "en": "Basilosaurus", "zh": "龙王鲸"}
+{"key": "690836253", "hash": 690836253, "en": "Basilosaurus Blubber", "zh": "龙王鲸脂肪[Basilosaurus Blubber]"}
+{"key": "3379651247", "hash": 3379651247, "en": "Basilosaurus Dossier", "zh": "龙王鲸图鉴"}
+{"key": "1386549484", "hash": 1386549484, "en": "Basilosaurus Saddle", "zh": "龙王鲸鞍[Basilosaurus Saddle]"}
+{"key": "2929334131", "hash": 2929334131, "en": "Basilosaurus followers enraged", "zh": "龙王鲸的跟班们被激怒了"}
+{"key": "2103907936", "hash": 2103907936, "en": "Basket Case", "zh": "篮筐"}
+{"key": "3767333342", "hash": 3767333342, "en": "Bat (1-5)", "zh": "Bat (1-5)"}
+{"key": "1837526315", "hash": 1837526315, "en": "Bats (1-2)", "zh": "Bats (1-2)"}
+{"key": "2704043445", "hash": 2704043445, "en": "Bats (1-3)", "zh": "Bats (1-3)"}
+{"key": "2884199596", "hash": 2884199596, "en": "Bats (1-4)", "zh": "Bats (1-4)"}
+{"key": "453831592", "hash": 453831592, "en": "Battery Storage", "zh": "蓄电量"}
+{"key": "3338427372", "hash": 3338427372, "en": "Battle Tartare", "zh": "战斗鞑靼牛排[Battle Tartare]"}
+{"key": "3486026431", "hash": 3486026431, "en": "Battle Tartare Enabled", "zh": "战斗鞑靼牛排 已启用"}
+{"key": "919130570", "hash": 919130570, "en": "Bay of Hope", "zh": "希望湾"}
+{"key": "3491531958", "hash": 3491531958, "en": "Be thankful and make a wish!", "zh": "感恩并许个愿吧！"}
+{"key": "2700756309", "hash": 2700756309, "en": "Beach", "zh": "海滩"}
+{"key": "1551608962", "hash": 1551608962, "en": "Beach Bob", "zh": "Beach Bob"}
+{"key": "2648024403", "hash": 2648024403, "en": "Beach Zone 1", "zh": "海滩区 1"}
+{"key": "2405436093", "hash": 2405436093, "en": "Beach Zone 2", "zh": "海滩区 2"}
+{"key": "937192920", "hash": 937192920, "en": "Beach Zone 3", "zh": "海滩区 3"}
+{"key": "99767283", "hash": 99767283, "en": "Beak", "zh": "鸟喙"}
+{"key": "3390482976", "hash": 3390482976, "en": "Beak Stripes", "zh": "Beak Stripes"}
+{"key": "3323398190", "hash": 3323398190, "en": "Beak and Feet", "zh": "喙和脚"}
+{"key": "546901039", "hash": 546901039, "en": "Beam", "zh": "横条"}
+{"key": "3365803238", "hash": 3365803238, "en": "Beam Grab Percent", "zh": "束缚光线百分比"}
+{"key": "838769756", "hash": 838769756, "en": "Beams for windows that provide a beautiful view... and minor cover.", "zh": "用在窗户上的横条，可提供美丽的景致和少量防护"}
+{"key": "685984742", "hash": 685984742, "en": "Bear", "zh": "熊"}
+{"key": "3379832805", "hash": 3379832805, "en": "Bear (1)", "zh": "Bear (1)"}
+{"key": "437142026", "hash": 437142026, "en": "Bear Caverns", "zh": "熊穴"}
+{"key": "4210197632", "hash": 4210197632, "en": "Bear Trap", "zh": "捕兽夹[Bear Trap]"}
+{"key": "971301422", "hash": 971301422, "en": "BearHug Swim Bottom", "zh": "熊抱泳裤"}
+{"key": "1841974834", "hash": 1841974834, "en": "BearHug Swim Top", "zh": "熊抱泳衣"}
+{"key": "3983416949", "hash": 3983416949, "en": "BeardDragon (1)", "zh": "BeardDragon (1)"}
+{"key": "2549326974", "hash": 2549326974, "en": "Bears", "zh": "Bears"}
+{"key": "1494247713", "hash": 1494247713, "en": "Beat down the insect horde", "zh": "击败虫群"}
+{"key": "2178749103", "hash": 2178749103, "en": "Beaver (2-3)", "zh": "Beaver (2-3)"}
+{"key": "2969707941", "hash": 2969707941, "en": "Beaver Dam", "zh": "河狸坝"}
+{"key": "3809866586", "hash": 3809866586, "en": "Beaver Dam Test Item", "zh": "Beaver Dam Test Item"}
+{"key": "670926001", "hash": 670926001, "en": "Beaver Den", "zh": "海狸窝"}
+{"key": "1386463809", "hash": 1386463809, "en": "Beaver Lake", "zh": "河狸湖"}
+{"key": "2901259273", "hash": 2901259273, "en": "Beaver Moore", "zh": "美丽河狸"}
+{"key": "2151045374", "hash": 2151045374, "en": "Beavers (2)", "zh": "Beavers (2)"}
+{"key": "2210153211", "hash": 2210153211, "en": "Beckette's Bridge", "zh": "西贝克特桥"}
+{"key": "3619068033", "hash": 3619068033, "en": "Beckette's Falls", "zh": "贝克特瀑布"}
+{"key": "3331825306", "hash": 3331825306, "en": "Beckette's Other Bridge", "zh": "东贝克特桥"}
+{"key": "2344755595", "hash": 2344755595, "en": "Bed", "zh": "床"}
+{"key": "3636404967", "hash": 3636404967, "en": "Beds", "zh": "床"}
+{"key": "863913710", "hash": 863913710, "en": "Bee", "zh": "巨型蜜蜂"}
+{"key": "3806515496", "hash": 3806515496, "en": "Bee Dossier", "zh": "巨型蜜蜂图鉴"}
+{"key": "2894856483", "hash": 2894856483, "en": "Bee Hive", "zh": "巨型蜂巢[Bee Hive]"}
+{"key": "351778504", "hash": 351778504, "en": "Bee Protection", "zh": "蜜蜂防护"}
+{"key": "4004010694", "hash": 4004010694, "en": "Bee hives house a queen bee and produces honey.", "zh": "女王蜂居住在巨型蜂巢中，可产出蜂蜜。"}
+{"key": "3463572911", "hash": 3463572911, "en": "Beelzebufo", "zh": "魔鬼蛙"}
+{"key": "3354158689", "hash": 3354158689, "en": "Beelzebufo Dossier", "zh": "魔鬼蛙图鉴"}
+{"key": "3576303038", "hash": 3576303038, "en": "Beelzebufo Health", "zh": "魔鬼蛙生命值"}
+{"key": "1339971047", "hash": 1339971047, "en": "Beelzebufo Saddle", "zh": "魔鬼蛙鞍[Beelzebufo Saddle]"}
+{"key": "968444413", "hash": 968444413, "en": "Beelzebufo is taking damage, protect them!", "zh": "魔鬼蛙正受到伤害，保护它！"}
+{"key": "1658324286", "hash": 1658324286, "en": "Beer Barrel", "zh": "酒桶[Beer Barrel]"}
+{"key": "758198344", "hash": 758198344, "en": "Beer Jar", "zh": "扎啤[Beer Jar]"}
+{"key": "1383652799", "hash": 1383652799, "en": "Beer Liquid", "zh": "酒水[Beer Liquid]"}
+{"key": "3074458695", "hash": 3074458695, "en": "Beetle", "zh": "蜣螂"}
+{"key": "4248931519", "hash": 4248931519, "en": "Beetle (1)", "zh": "Beetle (1)"}
+{"key": "2224839060", "hash": 2224839060, "en": "Beetle (1-3)", "zh": "Beetle (1-3)"}
+{"key": "2707737434", "hash": 2707737434, "en": "Beetles (1-2)", "zh": "Beetles (1-2)"}
+{"key": "532946780", "hash": 532946780, "en": "Beezlebufo", "zh": "魔鬼蛙"}
+{"key": "4096247498", "hash": 4096247498, "en": "Before Mei-Yin even showed me what she'd found, I knew I was in for something bizarre, but I didn't think it would be quite like this.\n\nWhen I reached out to touch the artifact she found, it felt like my hand was caught in its gravitational pull. I couldn't stop myself from touching it. Some of the details are fuzzy after that, but the next thing I knew, the artifact was gone. Instead, I was staring at an enchanting, diamond shaped object - a prism of raw, cosmic energy.\n\nI didn't get the chance to examine it any further before Mei-Yin confiscated it for safety. I guess I can't blame her caution, but I'm fine! Really! Sure, my head feels like a cracked eggshell and there's still tingles running across my body, but I'm physically uninjured. Somehow I have to convince her to let me study it.\n\nIt's just...when I touched it the artifact, I felt something. Saw something. I need to understand.", "zh": "即使是在美盈向我展示她找到的东西之前，我就已经知道我陷入了某种诡异的处境中，但是我那时并不知道会是这样。\n\n当我伸手要去触碰她找到的那个神器的时候，感觉就好像我的手被它吸了过去。我无法阻止我自己去触碰它。\n\n在那之后发生的一些事情的细节变得模糊了，但是我接下来就意识到，神器不见了。在原本神器所在的位置上，我看到了一个迷人的菱形物件——一个由原始宇宙能量构成的棱柱。\n\n我还没机会深入研究它，美盈就出于安全考虑把它没收了。我想我不能因为她的谨慎而责怪她，但是我没事！真的！\n\n当然，我感觉我的头就像是一个碎掉了的鸡蛋，而且我的全身都还有一种刺痛感，但是我没有受到实际的伤害。我必须想方设法说服她让我研究那个棱柱。\n\n只是……当我触碰那个神器的时候，我感觉到了某种东西。看到了某种东西。我需要弄明白。"}
+{"key": "1938547869", "hash": 1938547869, "en": "Before arriving on this island, I would have dismissed the idea of a device instantly transporting a person from one location to another as complete and utter poppycock. Yet, that appears exactly what the strange platforms beneath the obelisks are capable of doing. Astounding!\n\nYes, yes, there was a dragon on the other side. I'm sure Mister Nerva and his men fought quite the heroic battle, but discovering another slobbering beast is trivial in comparison. Imagine! One could go from one side of the globe to the other in the blink of an eye, and I'll wager that is just the start of the obelisk's capabilities! \n\nI must learn more! I must!", "zh": "在来到这个岛以前，如果有人说有一种装置可以把人从一个地点瞬间传送到另外一个地点，我会不屑地认为这纯属一派胡言。然而，方尖碑下方那些奇怪的平台就恰恰能做到这一点。多么惊人！\n\n是的，没错，另外那边有一条巨龙。我相信涅尔瓦先生带领着他的手下进行了一场英勇的战斗，但是相比之下又发现了一头留着口水的怪兽这种事何足挂齿。\n\n想象一下吧！一个人可以从星球的一侧在眨眼之间就抵达另一侧，而且我敢打赌这只是方尖碑能力的冰山一角！\n\n我一定要了解更多！一定！"}
+{"key": "1507915891", "hash": 1507915891, "en": "Before you are able to craft an item, you will need to harvest the necessary materials. You can harvest the items by interacting with objects on the ARK. When you are first starting off, you will want to pick up stones, punch trees for thatch, and pick berries from bushes. As you progress through the game, new tools, and creatures will become available to you to assist with harvesting, allowing the process to become more efficient and refined.", "zh": "在制作某件物品之前，您需要先收集齐所需的材料。您可以与方舟世界中的事物互动以采集物品。起初，您会想先捡点石头，用拳头击打树木来获得茅草，从灌木里采摘浆果。随着游戏进程的推进，您还能使用多种工具和生物，给您带来高效舒适的采集体验。"}
+{"key": "943411012", "hash": 943411012, "en": "Before you can expel this darkest of shadows, you'll have to hunt him down. For one so large, he hides quite well. It's vexing. I dislike it.\n\nIf you search for him blindly, you may search forever. So instead, call him to you. Use the voice of his lieutenants, and call out his name. Then he may appear before you, with all his wrath and fury. Then you'll have your chance.\n\nBut to speak with the voice of his lieutenants, you must take their hearts. Or if you can, take their minds, and pit their strength against his. However you do it, they are the key. You must begin with them.", "zh": "在你驱逐那个最暗的暗影之前，你需要先找到他。对于一个如此庞大的家伙而言，他藏得很好。这让人苦恼。我不喜欢这样。\n\n如果你盲目地搜寻他，你可能会要搜寻一辈子。所以，相反地，你要召唤他来找你。用他副官们的声音，呼唤他的名字。然后他或许就会在你面前出现，满腔怒火。然后你就有机会了。\n\n但是要想用他副官的声音说话，你必须先取得他们的心脏。或者，如果你能做到的话，夺取他们的心智，用他们的力量来对抗他。不管你怎么做，他们都是关键。你必须从他们下手。"}
+{"key": "4109364555", "hash": 4109364555, "en": "Begin Hacking", "zh": "开始黑客攻击"}
+{"key": "577384435", "hash": 577384435, "en": "Beginning Morph", "zh": "正在开始变形"}
+{"key": "2691211724", "hash": 2691211724, "en": "Beginning of the End", "zh": "结束寓意着新的开始"}
+{"key": "611552561", "hash": 611552561, "en": "Behemoth Adobe Dinosaur Gate", "zh": "黏土巨兽恐龙门[Behemoth Adobe Dinosaur Gate]"}
+{"key": "1157047835", "hash": 1157047835, "en": "Behemoth Adobe Dinosaur Gateframe", "zh": "黏土巨兽恐龙门框[Behemoth Adobe Dinosaur Gateframe]"}
+{"key": "3505065696", "hash": 3505065696, "en": "Behemoth Adobe Dinosaur Gateway", "zh": "黏土巨兽恐龙门框[Behemoth Adobe Dinosaur Gateway]"}
+{"key": "1450394629", "hash": 1450394629, "en": "Behemoth Gate", "zh": "巨兽门[Behemoth Gate]"}
+{"key": "3279288893", "hash": 3279288893, "en": "Behemoth Gateway", "zh": "巨兽门框[Behemoth Gateway]"}
+{"key": "3776119460", "hash": 3776119460, "en": "Behemoth Reinforced Dinosaur Gate", "zh": "加固巨兽恐龙门[Behemoth Reinforced Dinosaur Gate]"}
+{"key": "1587888639", "hash": 1587888639, "en": "Behemoth Stone Dinosaur Gateway", "zh": "石制巨兽恐龙门框"}
+{"key": "4245411331", "hash": 4245411331, "en": "Behemoth Tek Gate", "zh": "泰克巨兽恐龙门[Behemoth Tek Gate]"}
+{"key": "777834005", "hash": 777834005, "en": "Behemoth Tek Gateway", "zh": "泰克巨兽恐龙门框[Behemoth Tek Gateway]"}
+{"key": "1592850400", "hash": 1592850400, "en": "Behold! Your demise approaches! Ha ha ha ha ha...", "zh": "看呐！你们的命运将至！哈哈哈哈哈……"}
+{"key": "2709164555", "hash": 2709164555, "en": "Being affected by kill beams", "zh": "受到杀伤性光束的影响"}
+{"key": "533981783", "hash": 533981783, "en": "Being affected by stun beams", "zh": "受到眩晕光束的影响"}
+{"key": "1226454150", "hash": 1226454150, "en": "Being healed by TekPistol beams", "zh": "被泰克相枪光束治愈"}
+{"key": "837803895", "hash": 837803895, "en": "Beiygjaheimr", "zh": "贝依格哈姆"}
+{"key": "265316077", "hash": 265316077, "en": "Belly", "zh": "腹部"}
+{"key": "3021922410", "hash": 3021922410, "en": "Belly 1", "zh": "腹部 1"}
+{"key": "2796244868", "hash": 2796244868, "en": "Belly 2", "zh": "腹部 2"}
+{"key": "3242448234", "hash": 3242448234, "en": "Belly Light", "zh": "腹部光线"}
+{"key": "3512800950", "hash": 3512800950, "en": "Belly Rub", "zh": "揉肚子"}
+{"key": "3663635968", "hash": 3663635968, "en": "Belly Rub Emote", "zh": "“揉肚子”表情"}
+{"key": "1439335965", "hash": 1439335965, "en": "Belly and Highlights", "zh": "灯光聚集于肚子"}
+{"key": "3809935398", "hash": 3809935398, "en": "Beloved by large desert insects, and also can be used in very specialized Recipes...", "zh": "沙漠大型昆虫的至爱，也可用来制作特殊食物..."}
+{"key": "400041497", "hash": 400041497, "en": "Benevolent Mushroom", "zh": "Benevolent Mushroom"}
+{"key": "1648849908", "hash": 1648849908, "en": "Bergfestung", "zh": "要塞"}
+{"key": "1296836008", "hash": 1296836008, "en": "BerkBrook Height", "zh": "伯克河高地"}
+{"key": "3623713246", "hash": 3623713246, "en": "Berries", "zh": "浆果"}
+{"key": "3587452600", "hash": 3587452600, "en": "Berries and Mushrooms", "zh": "浆果和蘑菇"}
+{"key": "880527080", "hash": 880527080, "en": "Berry Seed", "zh": "浆果种子"}
+{"key": "1738206533", "hash": 1738206533, "en": "Berrybush Seeds", "zh": "浆果植物种子"}
+{"key": "1578405080", "hash": 1578405080, "en": "Beta", "zh": "中等"}
+{"key": "726479190", "hash": 726479190, "en": "Beta Broodmother Trophy", "zh": "育母蜘蛛战利品（中等）"}
+{"key": "3419035817", "hash": 3419035817, "en": "Beta Crystal Wyvern Queen Trophy", "zh": "水晶飞龙女皇战利品（中等）"}
+{"key": "1606686180", "hash": 1606686180, "en": "Beta Dinopithecus King Trophy", "zh": "恐狒国王战利品（中等）"}
+{"key": "1419997288", "hash": 1419997288, "en": "Beta Dragon Trophy", "zh": "喷火龙战利品（中等）"}
+{"key": "230271166", "hash": 230271166, "en": "Beta Fenrisúlfr Trophy", "zh": "芬里尔巨狼战利品（中等）"}
+{"key": "68012890", "hash": 68012890, "en": "Beta King Titan", "zh": "君王泰坦（中等）"}
+{"key": "2370108166", "hash": 2370108166, "en": "Beta Manticore Trophy", "zh": "狮身蝎尾兽（中等）"}
+{"key": "231039378", "hash": 231039378, "en": "Beta Megapithecus Trophy", "zh": "银背金刚战利品（中等）"}
+{"key": "3648360722", "hash": 3648360722, "en": "Beta Moeder Trophy", "zh": "莫德尔战利品（中等）"}
+{"key": "2447134466", "hash": 2447134466, "en": "Beta Rockwell Final Form Trophy", "zh": "罗克韦尔最终形态战利品（中等）"}
+{"key": "1825982275", "hash": 1825982275, "en": "Better grab these items before they're gone!", "zh": "最好在它们消失前捡起来!"}
+{"key": "247890801", "hash": 247890801, "en": "Beyla", "zh": "贝依拉"}
+{"key": "3040410160", "hash": 3040410160, "en": "Beyla Relic", "zh": "贝依拉遗物"}
+{"key": "1238751444", "hash": 1238751444, "en": "Beyla Spawn", "zh": "贝依拉重生"}
+{"key": "3248414151", "hash": 3248414151, "en": "Bicep Smooch", "zh": "二头之吻"}
+{"key": "2899650562", "hash": 2899650562, "en": "Big Brother", "zh": "老大哥"}
+{"key": "4200640652", "hash": 4200640652, "en": "Big Spots", "zh": "Big Spots"}
+{"key": "3658942610", "hash": 3658942610, "en": "Bigfoot (1)", "zh": "Bigfoot (1)"}
+{"key": "4281006226", "hash": 4281006226, "en": "Bigfoot (1-2)", "zh": "Bigfoot (1-2)"}
+{"key": "3646951723", "hash": 3646951723, "en": "Bigly", "zh": "大大地"}
+{"key": "3839495390", "hash": 3839495390, "en": "Bin Da Beach", "zh": "宾达海滩"}
+{"key": "3035432582", "hash": 3035432582, "en": "Bin Da Glades", "zh": "宾达林间空地"}
+{"key": "2373083916", "hash": 2373083916, "en": "Bin Da Groves", "zh": "宾达沼泽树林"}
+{"key": "1271526741", "hash": 1271526741, "en": "Bin Da Island", "zh": "宾达岛"}
+{"key": "3847084284", "hash": 3847084284, "en": "Bin Da Lake", "zh": "宾达湖"}
+{"key": "1699872841", "hash": 1699872841, "en": "Bin Da Ocean", "zh": "宾达洋"}
+{"key": "3181895763", "hash": 3181895763, "en": "Bin Da Point", "zh": "宾达岬角"}
+{"key": "1304286468", "hash": 1304286468, "en": "Bin Da Ridge", "zh": "宾达岭"}
+{"key": "578145852", "hash": 578145852, "en": "Bin Da River", "zh": "宾达河"}
+{"key": "1466940032", "hash": 1466940032, "en": "Bin Da Sea", "zh": "宾达海"}
+{"key": "1298463432", "hash": 1298463432, "en": "Bingleberry", "zh": "宾果"}
+{"key": "3732076075", "hash": 3732076075, "en": "Bingleberry Soup", "zh": "宾果汤"}
+{"key": "3869606138", "hash": 3869606138, "en": "Bio Grapple Cooldown", "zh": "抓取冷却"}
+{"key": "1124796568", "hash": 1124796568, "en": "Bio Toxin", "zh": "生物毒素[Bio Toxin]"}
+{"key": "571267954", "hash": 571267954, "en": "BioToxin", "zh": "生物毒素"}
+{"key": "3663593428", "hash": 3663593428, "en": "Biobank error in your favor...", "zh": "生物银行发生对你有利的错误..."}
+{"key": "552061292", "hash": 552061292, "en": "Bioluminescent Fruit that provides a flash of Charge lighting", "zh": "一种会爆炸的发光果实。"}
+{"key": "2253310667", "hash": 2253310667, "en": "Biome Glitch Discovery Bog #1", "zh": "沼泽生态圈的故障探查#1"}
+{"key": "2499503397", "hash": 2499503397, "en": "Biome Glitch Discovery Bog #2", "zh": "沼泽生态圈的故障探查#2"}
+{"key": "742851136", "hash": 742851136, "en": "Biome Glitch Discovery Bog #3", "zh": "沼泽生态圈的故障探查#3"}
+{"key": "2979019513", "hash": 2979019513, "en": "Biome Glitch Discovery Bog #4", "zh": "沼泽生态圈的故障探查#4"}
+{"key": "153902492", "hash": 153902492, "en": "Biome Glitch Discovery Bog #5", "zh": "沼泽生态圈的故障探查#5"}
+{"key": "463073906", "hash": 463073906, "en": "Biome Glitch Discovery Bog #6", "zh": "沼泽生态圈的故障探查#6"}
+{"key": "3976681257", "hash": 3976681257, "en": "Biome Glitch Discovery Moon #1", "zh": "月球生态圈的故障探查#1"}
+{"key": "4289919175", "hash": 4289919175, "en": "Biome Glitch Discovery Moon #2", "zh": "月球生态圈的故障探查#2"}
+{"key": "1192140706", "hash": 1192140706, "en": "Biome Glitch Discovery Moon #3", "zh": "月球生态圈的故障探查#3"}
+{"key": "3671697179", "hash": 3671697179, "en": "Biome Glitch Discovery Moon #4", "zh": "月球生态圈的故障探查#4"}
+{"key": "1650835582", "hash": 1650835582, "en": "Biome Glitch Discovery Moon #5", "zh": "月球生态圈的故障探查#5"}
+{"key": "1892708240", "hash": 1892708240, "en": "Biome Glitch Discovery Moon #6", "zh": "月球生态圈的故障探查#6"}
+{"key": "3362523381", "hash": 3362523381, "en": "Biome Glitch Discovery Moon #7", "zh": "月球生态圈的故障探查#7"}
+{"key": "2416908451", "hash": 2416908451, "en": "Biome Glitch Discovery Moon #8", "zh": "月球生态圈的故障探查#8"}
+{"key": "1325983157", "hash": 1325983157, "en": "Biome Glitch Discovery Ocean #1", "zh": "海洋生态圈的故障探查#1"}
+{"key": "1572686427", "hash": 1572686427, "en": "Biome Glitch Discovery Ocean #2", "zh": "海洋生态圈的故障探查#2"}
+{"key": "3842059582", "hash": 3842059582, "en": "Biome Glitch Discovery Ocean #3", "zh": "海洋生态圈的故障探查#3"}
+{"key": "2027296135", "hash": 2027296135, "en": "Biome Glitch Discovery Ocean #4", "zh": "海洋生态圈的故障探查#4"}
+{"key": "3228201698", "hash": 3228201698, "en": "Biome Glitch Discovery Ocean #5", "zh": "海洋生态圈的故障探查#5"}
+{"key": "3537886476", "hash": 3537886476, "en": "Biome Glitch Discovery Ocean #6", "zh": "海洋生态圈的故障探查#6"}
+{"key": "1144141112", "hash": 1144141112, "en": "Biome Glitch Discovery Snow #1", "zh": "雪地生态圈的故障探查#1"}
+{"key": "1451727574", "hash": 1451727574, "en": "Biome Glitch Discovery Snow #2", "zh": "雪地生态圈的故障探查#2"}
+{"key": "3996908979", "hash": 3996908979, "en": "Biome Glitch Discovery Snow #3", "zh": "雪地生态圈的故障探查#3"}
+{"key": "1944896778", "hash": 1944896778, "en": "Biome Glitch Discovery Snow #4", "zh": "雪地生态圈的故障探查#4"}
+{"key": "3411059311", "hash": 3411059311, "en": "Biome Glitch Discovery Snow #5", "zh": "雪地生态圈的故障探查#5"}
+{"key": "3655667073", "hash": 3655667073, "en": "Biome Glitch Discovery Snow #6", "zh": "雪地生态圈的故障探查#6"}
+{"key": "1633250020", "hash": 1633250020, "en": "Biome Glitch Discovery Snow #7", "zh": "雪地生态圈的故障探查#7"}
+{"key": "960133810", "hash": 960133810, "en": "Biome Glitch Discovery Snow #8", "zh": "雪地生态圈的故障探查#8"}
+{"key": "2173050327", "hash": 2173050327, "en": "Biome Glitch Discovery Snow #9", "zh": "雪地生态圈的故障探查#9"}
+{"key": "2364076868", "hash": 2364076868, "en": "Biome Glitch Discovery Volcanic #1", "zh": "火山生态圈的故障探查#1"}
+{"key": "2656918698", "hash": 2656918698, "en": "Biome Glitch Discovery Volcanic #2", "zh": "火山生态圈的故障探查#2"}
+{"key": "652295119", "hash": 652295119, "en": "Biome Glitch Discovery Volcanic #3", "zh": "火山生态圈的故障探查#3"}
+{"key": "3140879222", "hash": 3140879222, "en": "Biome Glitch Discovery Volcanic #4", "zh": "火山生态圈的故障探查#4"}
+{"key": "59401235", "hash": 59401235, "en": "Biome Glitch Discovery Volcanic #5", "zh": "火山生态圈的故障探查#5"}
+{"key": "289393661", "hash": 289393661, "en": "Biome Glitch Discovery Volcanic #6", "zh": "火山生态圈的故障探查#6"}
+{"key": "2843978904", "hash": 2843978904, "en": "Biome Glitch Discovery Volcanic #7", "zh": "火山生态圈的故障探查#7"}
+{"key": "1396524723", "hash": 1396524723, "en": "Biome Name", "zh": "生态圈名称"}
+{"key": "648547030", "hash": 648547030, "en": "Biome Region Name", "zh": "生物群落区区域名称"}
+{"key": "1540039507", "hash": 1540039507, "en": "Bionic Colossal Titan", "zh": "仿生巨型泰坦"}
+{"key": "3533289085", "hash": 3533289085, "en": "BionicGigant_Character_BP", "zh": "BionicGigant_Character_BP"}
+{"key": "613870849", "hash": 613870849, "en": "BionicTrike_Character_BP", "zh": "BionicTrike_Character_BP"}
+{"key": "2783991929", "hash": 2783991929, "en": "Biopod", "zh": "生物培养罐"}
+{"key": "309983480", "hash": 309983480, "en": "Biopod Hangar", "zh": "生物培养库"}
+{"key": "3103317561", "hash": 3103317561, "en": "Biopods Remaining", "zh": "剩余生物培养罐"}
+{"key": "2785965276", "hash": 2785965276, "en": "Bird Lake", "zh": "鸟之湖"}
+{"key": "2525087778", "hash": 2525087778, "en": "Birthday Suit Pants", "zh": "生日礼服裤子"}
+{"key": "3413332871", "hash": 3413332871, "en": "Birthday Suit Shirt", "zh": "生日礼服上衣"}
+{"key": "125636000", "hash": 125636000, "en": "Bitsy", "zh": "Bitsy"}
+{"key": "2455925804", "hash": 2455925804, "en": "Bitsy Relic", "zh": "Bitsy Relic"}
+{"key": "3186340334", "hash": 3186340334, "en": "Bjargfoss", "zh": "比亚格福斯"}
+{"key": "3962541623", "hash": 3962541623, "en": "Black Coloring", "zh": "黑色染料[Black Coloring]"}
+{"key": "2306360480", "hash": 2306360480, "en": "Black Pearl", "zh": "黑珍珠[Black Pearl]"}
+{"key": "297018381", "hash": 297018381, "en": "Black Pearls", "zh": "黑珍珠"}
+{"key": "827654968", "hash": 827654968, "en": "BlackPearls", "zh": "BlackPearls"}
+{"key": "2660519996", "hash": 2660519996, "en": "Blah.", "zh": "胡说八道。"}
+{"key": "1616832317", "hash": 1616832317, "en": "Blast Rockwell with your Exo-Mek Beam!", "zh": "用Exo-机甲的破坏光束轰击罗克韦尔!"}
+{"key": "1123097653", "hash": 1123097653, "en": "Blast your way through hazards and obstructions in a challenging race for control the ship's navigation system!", "zh": "在一场充满挑战的比赛中，冲破危险和障碍物来控制飞船的导航系统！"}
+{"key": "2889275971", "hash": 2889275971, "en": "Bleak Hills", "zh": "荒山野岭"}
+{"key": "2856304442", "hash": 2856304442, "en": "Bleaksight Mire", "zh": "荒芜沼泽"}
+{"key": "2668856456", "hash": 2668856456, "en": "Bleeding!", "zh": "流血了!"}
+{"key": "4094043911", "hash": 4094043911, "en": "Blerdsterker", "zh": "Blerdsterker"}
+{"key": "2019360222", "hash": 2019360222, "en": "Blinded by the ink", "zh": "墨汁糊眼"}
+{"key": "249559644", "hash": 249559644, "en": "Blinding Hit", "zh": "致盲打击"}
+{"key": "4064118602", "hash": 4064118602, "en": "Blink", "zh": "闪现"}
+{"key": "330372041", "hash": 330372041, "en": "Blink Disabled!", "zh": "禁用闪现!"}
+{"key": "3709665716", "hash": 3709665716, "en": "Blinking is disabled!", "zh": "闪现已被禁用!"}
+{"key": "3589563099", "hash": 3589563099, "en": "Blizzard", "zh": "暴风雪"}
+{"key": "2248488827", "hash": 2248488827, "en": "Block", "zh": "块状"}
+{"key": "3925431498", "hash": 3925431498, "en": "BlockProjectileOverlapDinoPlayer", "zh": "BlockProjectileOverlapDinoPlayer"}
+{"key": "173089825", "hash": 173089825, "en": "Blocking", "zh": "阻挡"}
+{"key": "3615481911", "hash": 3615481911, "en": "Blondie didn't approve of my decision. I've never been very good at persuasion, so I let my pistol make my case. The others saw it my way after that.\n\nConvincing Raia was a lot less trouble. She knew the settlement's guards weren't exactly the cream of the crop, and that if I'd wanted trouble, I'd have already made it. When Raia talks, people listen. I can tell that much from watching her, but in a lawless place like this, words aren't enough. It didn't take long for us to come to terms.\n\nWell, I suppose I'd better inspect the troops. Maybe a few of them can shoot.", "zh": "金发女没有同意我的决定。我一直都不擅长口头说服别人，所以我一般靠枪杆子说话。自打那以后，其他人便认同我这种方式了。\n\n说服莱雅没花那么大功夫。她知道村落里的卫兵不是最优秀的，如果我想要惹麻烦，我早就做了。但是大家都听莱雅的。要我说在这样一个法外之地，光靠嘴巴是不够的。过了没多久我们就达成了协议。\n\n好吧，我想我最好检阅一下军队。或许他们之中有些人能用枪。"}
+{"key": "590154211", "hash": 590154211, "en": "Blood Crystal Wyvern", "zh": "吸血水晶飞龙"}
+{"key": "283907119", "hash": 283907119, "en": "Blood Crystal Wyvern Heir", "zh": "吸血水晶飞龙后嗣"}
+{"key": "1801293551", "hash": 1801293551, "en": "Blood Curse Recovery!", "zh": "吸血恢复生命!"}
+{"key": "2196091525", "hash": 2196091525, "en": "Blood Cursed!", "zh": "吸血诅咒"}
+{"key": "1686859496", "hash": 1686859496, "en": "Blood Drain!", "zh": "血液流失!"}
+{"key": "2588854451", "hash": 2588854451, "en": "Blood Extraction Syringe", "zh": "抽血器[Blood Extraction Syringe]"}
+{"key": "289239712", "hash": 289239712, "en": "Blood Hollows", "zh": "鲜血山谷"}
+{"key": "3137413", "hash": 3137413, "en": "Blood Kit", "zh": "血包"}
+{"key": "1033664840", "hash": 1033664840, "en": "Blood Lake", "zh": "血之湖"}
+{"key": "1336146072", "hash": 1336146072, "en": "Blood Pack", "zh": "血袋[Blood Pack]"}
+{"key": "1367838612", "hash": 1367838612, "en": "Blood Sucked", "zh": "被吸血"}
+{"key": "3966249463", "hash": 3966249463, "en": "Bloodfall's Hallow, 40% W", "zh": "血瀑圣堂, 40% 风速"}
+{"key": "925203901", "hash": 925203901, "en": "Bloodhorn Mountains", "zh": "血角山"}
+{"key": "3192073552", "hash": 3192073552, "en": "Bloodhorne Vale", "zh": "血角河谷"}
+{"key": "1542140753", "hash": 1542140753, "en": "Bloodletty Spaghetti", "zh": "血浴意面"}
+{"key": "1090462675", "hash": 1090462675, "en": "Bloodrage", "zh": "血怒"}
+{"key": "3204773931", "hash": 3204773931, "en": "Bloodstalker", "zh": "血蛛"}
+{"key": "2095231638", "hash": 2095231638, "en": "Bloodstalker Egg", "zh": "血蛛卵[Bloodstalker Egg]"}
+{"key": "3014760599", "hash": 3014760599, "en": "Bloody hell, this place is weird. Don't get me wrong, it's fascinating too. Such an abundance of underground flora is completely unheard of, and because so many of the plants here are bioluminescent, the whole forest has an eery beauty to it.\nThat's just it though - eery is the operative word. I've been holding my rifle so tightly since we got here that I swear I've left dents in the grip.\nWe should have gone back to the Island. People know us there, they might have offered help and supplies. Rockwell didn't want to hear it though, and I wasn't about to let him come here alone.", "zh": "该死的，这个地方太诡异了。 不要误解我的意思，这里确实也很吸引人。 从来没有听说过地下植物群系可以如此丰富，而且由于这里很多植物都会发光，所以整个森林显得异常美丽。\n\n诡异是个很贴切的形容词。自从我们来到这里，我一直紧紧握着我的步枪，估计枪身上都是我捏出来的凹坑了。\n\n我们本应该回到孤岛去。那里的人们认识我们，他们可能会给我们提供帮助和补给。但是罗克韦尔不想听，而且我本来也不打算让他一个人来这里。"}
+{"key": "1783636925", "hash": 1783636925, "en": "Blossom Paradise", "zh": "盛花天堂"}
+{"key": "154954705", "hash": 154954705, "en": "Blossom Pools", "zh": "百花池"}
+{"key": "519066258", "hash": 519066258, "en": "Blow up your enemies with style using these colorful exploding fireworks!", "zh": "你可以使用这个皮肤来改变火箭发射器的外观。让敌人在绚丽的烟火中灰飞烟灭！"}
+{"key": "2155159936", "hash": 2155159936, "en": "Blue", "zh": "Blue"}
+{"key": "581920838", "hash": 581920838, "en": "Blue Coloring", "zh": "蓝色染料[Blue Coloring]"}
+{"key": "3133587865", "hash": 3133587865, "en": "Blue Crystalized Sap", "zh": "蓝色晶化树脂[Blue Crystalized Sap]"}
+{"key": "2147202155", "hash": 2147202155, "en": "Blue Floor Plates Remaining", "zh": "剩余蓝色地板"}
+{"key": "1297948651", "hash": 1297948651, "en": "Blue Gem", "zh": "蓝宝石[Blue Gem]"}
+{"key": "3999065340", "hash": 3999065340, "en": "Blue Obelisk Terminal", "zh": "蓝色方尖碑终端"}
+{"key": "1987607786", "hash": 1987607786, "en": "Blue Portal - Choose the correct path to proceed", "zh": "蓝色大门入口 - 选择正确的路径来继续"}
+{"key": "1315914032", "hash": 1315914032, "en": "Blue Team Score", "zh": "蓝队得分"}
+{"key": "2047144107", "hash": 2047144107, "en": "Blue Team Won", "zh": "蓝队胜利"}
+{"key": "1051923006", "hash": 1051923006, "en": "Blue Tower", "zh": "蓝色塔"}
+{"key": "1188660509", "hash": 1188660509, "en": "Blue-Ball Winter Beanie", "zh": "冬日蓝球棉帽"}
+{"key": "3708775869", "hash": 3708775869, "en": "Blueprint'/Game/Extinction/CoreBlueprints/Buffs/Buff_Frozen_IceKaiju.Buff_Frozen_IceKaiju'", "zh": "Blueprint'/Game/Extinction/CoreBlueprints/Buffs/Buff_Frozen_IceKaiju.Buff_Frozen_IceKaiju'"}
+{"key": "2033077962", "hash": 2033077962, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Arthropluera/Arthro_Character_BP_Corrupt.Arthro_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Arthropluera/Arthro_Character_BP_Corrupt.Arthro_Character_BP_Corrupt'"}
+{"key": "974556423", "hash": 974556423, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Carno/Carno_Character_BP_Corrupt.Carno_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Carno/Carno_Character_BP_Corrupt.Carno_Character_BP_Corrupt'"}
+{"key": "3531786765", "hash": 3531786765, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Chalicotherium/Chalico_Character_BP_Corrupt.Chalico_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Chalicotherium/Chalico_Character_BP_Corrupt.Chalico_Character_BP_Corrupt'"}
+{"key": "2059924483", "hash": 2059924483, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dilo/Dilo_Character_BP_Corrupt.Dilo_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dilo/Dilo_Character_BP_Corrupt.Dilo_Character_BP_Corrupt'"}
+{"key": "1341746280", "hash": 1341746280, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dimorphodon/Dimorph_Character_BP_Corrupt.Dimorph_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dimorphodon/Dimorph_Character_BP_Corrupt.Dimorph_Character_BP_Corrupt'"}
+{"key": "3228591609", "hash": 3228591609, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Giganotosaurus/Gigant_Character_BP_Corrupt.Gigant_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Giganotosaurus/Gigant_Character_BP_Corrupt.Gigant_Character_BP_Corrupt'"}
+{"key": "1693969522", "hash": 1693969522, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Nameless/Xenomorph_Character_BP_Male_Tamed_Corrupt.Xenomorph_Character_BP_Male_Tamed_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Nameless/Xenomorph_Character_BP_Male_Tamed_Corrupt.Xenomorph_Character_BP_Male_Tamed_Corrupt'"}
+{"key": "3398649376", "hash": 3398649376, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Paraceratherium/Paracer_Character_BP_Corrupt.Paracer_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Paraceratherium/Paracer_Character_BP_Corrupt.Paracer_Character_BP_Corrupt'"}
+{"key": "46093031", "hash": 46093031, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Ptero/Ptero_Character_BP_Corrupt.Ptero_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Ptero/Ptero_Character_BP_Corrupt.Ptero_Character_BP_Corrupt'"}
+{"key": "1878218197", "hash": 1878218197, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Raptor/Raptor_Character_BP_Corrupt.Raptor_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Raptor/Raptor_Character_BP_Corrupt.Raptor_Character_BP_Corrupt'"}
+{"key": "1988910541", "hash": 1988910541, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Rex/Rex_Character_BP_Corrupt.Rex_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Rex/Rex_Character_BP_Corrupt.Rex_Character_BP_Corrupt'"}
+{"key": "3845616294", "hash": 3845616294, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/RockDrake/RockDrake_Character_BP_Corrupt.RockDrake_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/RockDrake/RockDrake_Character_BP_Corrupt.RockDrake_Character_BP_Corrupt'"}
+{"key": "3997757546", "hash": 3997757546, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/MegaTrike_Character_BP_Corrupt.MegaTrike_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/MegaTrike_Character_BP_Corrupt.MegaTrike_Character_BP_Corrupt'"}
+{"key": "2919871109", "hash": 2919871109, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/Trike_Character_BP_Corrupt.Trike_Character_BP_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/Trike_Character_BP_Corrupt.Trike_Character_BP_Corrupt'"}
+{"key": "3472574592", "hash": 3472574592, "en": "Blueprint'/Game/Extinction/Dinos/Corrupt/Wyvern/Wyvern_Character_BP_Fire_Corrupt.Wyvern_Character_BP_Fire_Corrupt'", "zh": "Blueprint'/Game/Extinction/Dinos/Corrupt/Wyvern/Wyvern_Character_BP_Fire_Corrupt.Wyvern_Character_BP_Fire_Corrupt'"}
+{"key": "4147528929", "hash": 4147528929, "en": "Blueprint'/Game/Fjordur/Dinos/Fenrir/Fenrir_Character_BP.Fenrir_Character_BP'", "zh": "Blueprint'/Game/Fjordur/Dinos/Fenrir/Fenrir_Character_BP.Fenrir_Character_BP'"}
+{"key": "3169395291", "hash": 3169395291, "en": "Blueprint'/Game/Genesis/Missions/GauntletWaves/Buff_GauntletWaves_InvisibleWallShield.Buff_GauntletWaves_InvisibleWallShield'", "zh": "Blueprint'/Game/Genesis/Missions/GauntletWaves/Buff_GauntletWaves_InvisibleWallShield.Buff_GauntletWaves_InvisibleWallShield'"}
+{"key": "2886545297", "hash": 2886545297, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Directional_Shield_Chest/Buff_TekStrider_OnesidedShield.Buff_TekStrider_OnesidedShield'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Directional_Shield_Chest/Buff_TekStrider_OnesidedShield.Buff_TekStrider_OnesidedShield'"}
+{"key": "872555379", "hash": 872555379, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Directional_Shield_Chest/Buff_TekStrider_OnesidedShield_Mission.Buff_TekStrider_OnesidedShield_Mission'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Directional_Shield_Chest/Buff_TekStrider_OnesidedShield_Mission.Buff_TekStrider_OnesidedShield_Mission'"}
+{"key": "157874284", "hash": 157874284, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HarvesterMiningDrill_Head/Buff_TekStrider_Harvester.Buff_TekStrider_Harvester'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HarvesterMiningDrill_Head/Buff_TekStrider_Harvester.Buff_TekStrider_Harvester'"}
+{"key": "769236340", "hash": 769236340, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HeavyCannon_Chest/Buff_TekStrider_LargeCannon.Buff_TekStrider_LargeCannon'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HeavyCannon_Chest/Buff_TekStrider_LargeCannon.Buff_TekStrider_LargeCannon'"}
+{"key": "1902182871", "hash": 1902182871, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HeavyCannon_Chest/Buff_TekStrider_LargeCannon_LifeSupport.Buff_TekStrider_LargeCannon_LifeSupport'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/HeavyCannon_Chest/Buff_TekStrider_LargeCannon_LifeSupport.Buff_TekStrider_LargeCannon_LifeSupport'"}
+{"key": "1740522798", "hash": 1740522798, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun.Buff_TekStrider_Machinegun'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun.Buff_TekStrider_Machinegun'"}
+{"key": "2511711052", "hash": 2511711052, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun_LifeSupport.Buff_TekStrider_Machinegun_LifeSupport'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun_LifeSupport.Buff_TekStrider_Machinegun_LifeSupport'"}
+{"key": "3573568128", "hash": 3573568128, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun_STA.Buff_TekStrider_Machinegun_STA'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/InstantMachineguns_Head/Buff_TekStrider_Machinegun_STA.Buff_TekStrider_Machinegun_STA'"}
+{"key": "2060109489", "hash": 2060109489, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Radar_Head/Buff_TekStrider__Radar.Buff_TekStrider_Radar'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/Radar_Head/Buff_TekStrider__Radar.Buff_TekStrider_Radar'"}
+{"key": "674391652", "hash": 674391652, "en": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/SilenceCannon_Head/Buff_TekStrider_SilenceCannon.Buff_TekStrider_SilenceCannon'", "zh": "Blueprint'/Game/Genesis2/Dinos/TekStrider/AttachmentBuffs/SilenceCannon_Head/Buff_TekStrider_SilenceCannon.Buff_TekStrider_SilenceCannon'"}
+{"key": "3905147745", "hash": 3905147745, "en": "Blueprint'/Game/Genesis2/Missions/ModularMission/Gauntlet2/STA/Dinos/Buff_TekStrider_LargeCannon_STA.Buff_TekStrider_LargeCannon_STA'", "zh": "Blueprint'/Game/Genesis2/Missions/ModularMission/Gauntlet2/STA/Dinos/Buff_TekStrider_LargeCannon_STA.Buff_TekStrider_LargeCannon_STA'"}
+{"key": "2202651914", "hash": 2202651914, "en": "Blueprint'/Game/LostIsland/Dinos/Amargasaurus/Buff_Frozen_Amarga.Buff_Frozen_Amarga'", "zh": "Blueprint'/Game/LostIsland/Dinos/Amargasaurus/Buff_Frozen_Amarga.Buff_Frozen_Amarga'"}
+{"key": "1778306806", "hash": 1778306806, "en": "Blueprint'/Game/LostIsland/Dinos/Amargasaurus/Buff_OnFire_Amarga.Buff_OnFire_Amarga'", "zh": "Blueprint'/Game/LostIsland/Dinos/Amargasaurus/Buff_OnFire_Amarga.Buff_OnFire_Amarga'"}
+{"key": "4041739138", "hash": 4041739138, "en": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Buffs/Buff_TekArmor_Shirt_Rework.Buff_TekArmor_Shirt_Rework'", "zh": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Buffs/Buff_TekArmor_Shirt_Rework.Buff_TekArmor_Shirt_Rework'"}
+{"key": "1998721941", "hash": 1998721941, "en": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_SweetVeggieCake.PrimalItemConsumable_SweetVeggieCake'", "zh": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_SweetVeggieCake.PrimalItemConsumable_SweetVeggieCake'"}
+{"key": "920964032", "hash": 920964032, "en": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Structures/BuildingBases/PrimalItemStructure_UnderwaterBase_Moonpool.PrimalItemStructure_UnderwaterBase_Moonpool", "zh": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Structures/BuildingBases/PrimalItemStructure_UnderwaterBase_Moonpool.PrimalItemStructure_UnderwaterBase_Moonpool"}
+{"key": "1556481597", "hash": 1556481597, "en": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP.Coel_Character_BP'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP.Coel_Character_BP'"}
+{"key": "716157278", "hash": 716157278, "en": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP_IceFishMission.Coel_Character_BP_IceFishMission'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP_IceFishMission.Coel_Character_BP_IceFishMission'"}
+{"key": "2820702319", "hash": 2820702319, "en": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP.Piranha_Character_BP'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP.Piranha_Character_BP'"}
+{"key": "3264847184", "hash": 3264847184, "en": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP_BreakNet.Piranha_Character_BP_BreakNet'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP_BreakNet.Piranha_Character_BP_BreakNet'"}
+{"key": "3927302981", "hash": 3927302981, "en": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_BP.Salmon_Character_BP'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_BP.Salmon_Character_BP'"}
+{"key": "3360179533", "hash": 3360179533, "en": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_BP_IceFishMission.Salmon_Character_BP_IceFishMission'", "zh": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_BP_IceFishMission.Salmon_Character_BP_IceFishMission'"}
+{"key": "636453056", "hash": 636453056, "en": "Blueprint'/Game/PrimalEarth/Structures/StorageBox_TekShield.StorageBox_TekShield'", "zh": "Blueprint'/Game/PrimalEarth/Structures/StorageBox_TekShield.StorageBox_TekShield'"}
+{"key": "610113177", "hash": 610113177, "en": "Blueprints: Adv Wood Housing", "zh": "蓝图: 高级木头建筑"}
+{"key": "3936109355", "hash": 3936109355, "en": "Blueprints: Campsite", "zh": "蓝图: 营地"}
+{"key": "2349430199", "hash": 2349430199, "en": "Blueprints: Clothing", "zh": "蓝图: 服装"}
+{"key": "131052954", "hash": 131052954, "en": "Blueprints: Cold-weather gear", "zh": "蓝图: 抗寒装备"}
+{"key": "2459870079", "hash": 2459870079, "en": "Blueprints: Farming", "zh": "蓝图: 种植"}
+{"key": "3461098755", "hash": 3461098755, "en": "Blueprints: Furniture", "zh": "蓝图: 家具"}
+{"key": "764405862", "hash": 764405862, "en": "Blueprints: Saddles", "zh": "蓝图: 鞍具"}
+{"key": "533555251", "hash": 533555251, "en": "Blueprints: Small Shack", "zh": "蓝图: 小屋"}
+{"key": "3742358428", "hash": 3742358428, "en": "Blueprints: Small Shanty Shack", "zh": "蓝图: 小破屋"}
+{"key": "1899425517", "hash": 1899425517, "en": "Blueprints: Weapons", "zh": "蓝图: 武器"}
+{"key": "38235106", "hash": 38235106, "en": "Boa (1)", "zh": "Boa (1)"}
+{"key": "1546584853", "hash": 1546584853, "en": "Boa (1-2)", "zh": "Boa (1-2)"}
+{"key": "854348488", "hash": 854348488, "en": "Board Back Seat", "zh": "登上后排座位"}
+{"key": "3104573088", "hash": 3104573088, "en": "Board Drum Platform", "zh": "登上鼓架台"}
+{"key": "639001080", "hash": 639001080, "en": "Board Front Seat", "zh": "登上前排座位"}
+{"key": "1041523984", "hash": 1041523984, "en": "Board Left Seat 1", "zh": "登上左侧座位1"}
+{"key": "748800766", "hash": 748800766, "en": "Board Left Seat 2", "zh": "登上左侧座位2"}
+{"key": "2484972955", "hash": 2484972955, "en": "Board Left Seat 3", "zh": "登上左侧座位3"}
+{"key": "164271394", "hash": 164271394, "en": "Board Left Seat 4", "zh": "登上左侧座位4"}
+{"key": "2977362503", "hash": 2977362503, "en": "Board Left Seat 5", "zh": "登上左侧座位5"}
+{"key": "1302249491", "hash": 1302249491, "en": "Board Passenger Seat", "zh": "登上乘客座位"}
+{"key": "2185186973", "hash": 2185186973, "en": "Board Pouch", "zh": "登上育儿袋"}
+{"key": "2366633504", "hash": 2366633504, "en": "Board Rear Seat", "zh": "登上后排座位"}
+{"key": "1565676626", "hash": 1565676626, "en": "Board Right Seat 1", "zh": "登上右侧座位1"}
+{"key": "1340603324", "hash": 1340603324, "en": "Board Right Seat 2", "zh": "登上右侧座位2"}
+{"key": "4149976281", "hash": 4149976281, "en": "Board Right Seat 3", "zh": "登上右侧座位3"}
+{"key": "1787602016", "hash": 1787602016, "en": "Board Right Seat 4", "zh": "登上右侧座位4"}
+{"key": "3526411013", "hash": 3526411013, "en": "Board Right Seat 5", "zh": "登上右侧座位5"}
+{"key": "2865043601", "hash": 2865043601, "en": "Board Seat 2", "zh": "登上座位2"}
+{"key": "309952500", "hash": 309952500, "en": "Board Seat 3", "zh": "登上座位3"}
+{"key": "2410563405", "hash": 2410563405, "en": "Board Seat 4", "zh": "登上座位4"}
+{"key": "923934760", "hash": 923934760, "en": "Board Seat 5", "zh": "登上座位5"}
+{"key": "631738310", "hash": 631738310, "en": "Board Seat 6", "zh": "登上座位6"}
+{"key": "1240423056", "hash": 1240423056, "en": "Boas (1-2)", "zh": "Boas (1-2)"}
+{"key": "2407551767", "hash": 2407551767, "en": "Boas (1-4)", "zh": "Boas (1-4)"}
+{"key": "1063871135", "hash": 1063871135, "en": "Bob", "zh": "鲍勃"}
+{"key": "1879519557", "hash": 1879519557, "en": "Bobette", "zh": "博贝特"}
+{"key": "1563765474", "hash": 1563765474, "en": "Body", "zh": "身体"}
+{"key": "4247246331", "hash": 4247246331, "en": "Body Highlights", "zh": "身体高光"}
+{"key": "798367925", "hash": 798367925, "en": "Body Highlights and Feathers", "zh": "身体高光和羽毛"}
+{"key": "2110600147", "hash": 2110600147, "en": "Body Highlights and spots", "zh": "身体高光和斑点"}
+{"key": "3693981789", "hash": 3693981789, "en": "Body Limbs", "zh": "身体四肢"}
+{"key": "3689591384", "hash": 3689591384, "en": "Body Lower", "zh": "Body Lower"}
+{"key": "2410354027", "hash": 2410354027, "en": "Body Main", "zh": "身体主体"}
+{"key": "2079127821", "hash": 2079127821, "en": "Body Secondary", "zh": "身体次级"}
+{"key": "768081194", "hash": 768081194, "en": "Body Spots", "zh": "身体斑点"}
+{"key": "2070020890", "hash": 2070020890, "en": null, "zh": "身体条纹"}
+{"key": "38464920", "hash": 38464920, "en": "Body Stripes and Highlights", "zh": "身体条纹和高光"}
+{"key": "4168618616", "hash": 4168618616, "en": "Body Underbelly", "zh": "Body Underbelly"}
+{"key": "3754247330", "hash": 3754247330, "en": "Body Upper", "zh": "Body Upper"}
+{"key": "3411299566", "hash": 3411299566, "en": "BodyDark", "zh": "BodyDark"}
+{"key": "3162590772", "hash": 3162590772, "en": "BodyHighlights", "zh": "BodyHighlights"}
+{"key": "2137983", "hash": 2137983, "en": "BodyMain", "zh": "BodyMain"}
+{"key": "3248928394", "hash": 3248928394, "en": "Bog Beatdown", "zh": "沼泽大擂台"}
+{"key": "1122665468", "hash": 1122665468, "en": "Bog Fishin'", "zh": "沼泽钓鱼"}
+{"key": "1059873287", "hash": 1059873287, "en": "Bog Plant Venom", "zh": "沼泽植物毒液"}
+{"key": "695872496", "hash": 695872496, "en": "Bog Rally", "zh": "沼泽拉力赛"}
+{"key": "1304456394", "hash": 1304456394, "en": "Bog [Easy]", "zh": "沼泽 [简单]"}
+{"key": "3144067638", "hash": 3144067638, "en": "BogSpider", "zh": "BogSpider"}
+{"key": "1189413449", "hash": 1189413449, "en": "BogSpider (1)", "zh": "BogSpider (1)"}
+{"key": "461196839", "hash": 461196839, "en": "Bola", "zh": "流星锤[Bola]"}
+{"key": "1860169309", "hash": 1860169309, "en": "Bola!", "zh": "流星锤!"}
+{"key": "1291980435", "hash": 1291980435, "en": "Bolbjord", "zh": "博尔约德"}
+{"key": "2025839735", "hash": 2025839735, "en": "Bolbjord Stronghold", "zh": "博尔约德堡垒"}
+{"key": "468139146", "hash": 468139146, "en": "Bomb Targeting Mode", "zh": "炸弹瞄准模式"}
+{"key": "1739241745", "hash": 1739241745, "en": "Bones", "zh": "Bones"}
+{"key": "3514559576", "hash": 3514559576, "en": "Bonnet Hat", "zh": "儿童软帽"}
+{"key": "2676744730", "hash": 2676744730, "en": "Bonus Bone Helmet Skin", "zh": "奖励骨头盔皮肤"}
+{"key": "3895212423", "hash": 3895212423, "en": "Bonus Fireworks Skin", "zh": "奖励烟花发射器皮肤"}
+{"key": "3020458503", "hash": 3020458503, "en": "Bonus Glasses Skin", "zh": "奖励眼镜皮肤"}
+{"key": "2398023851", "hash": 2398023851, "en": "Bookmarks", "zh": "书签"}
+{"key": "3207181552", "hash": 3207181552, "en": "Bookshelf", "zh": "书架[Bookshelf]"}
+{"key": "2163871621", "hash": 2163871621, "en": "Boomerang", "zh": "回旋镖[Boomerang]"}
+{"key": "2760769310", "hash": 2760769310, "en": "Boost from landing a trick", "zh": "命中后的增幅"}
+{"key": "2407622586", "hash": 2407622586, "en": null, "zh": "提高生命值恢复速度和近战伤害。"}
+{"key": "4240377162", "hash": 4240377162, "en": "Bootcrow Beach", "zh": "鸦啼海滩"}
+{"key": "4112523360", "hash": 4112523360, "en": "Bootcrow Bend", "zh": "鸦啼湾"}
+{"key": "3058115545", "hash": 3058115545, "en": "Bootcrow Isle", "zh": "鸦啼岛"}
+{"key": "76800339", "hash": 76800339, "en": "Bootcrow Lip", "zh": "鸦啼海岸边缘"}
+{"key": "3306534507", "hash": 3306534507, "en": "Bootcrow Sea", "zh": "鸦啼海"}
+{"key": "2853995578", "hash": 2853995578, "en": "Bootcrow Valley", "zh": "鸦啼山谷"}
+{"key": "1277084875", "hash": 1277084875, "en": "Boots", "zh": "靴子"}
+{"key": "1495065691", "hash": 1495065691, "en": "Boots made from a unique combination of materials that protect the wearer from environmental contaminants.", "zh": "由多种特殊材料制作的靴子，能保护穿着者免受环境污染。"}
+{"key": "1142988098", "hash": 1142988098, "en": "Boreal Forest", "zh": "北方森林"}
+{"key": "56245651", "hash": 56245651, "en": "Boreal Forest Zone 1", "zh": "北方森林区 1"}
+{"key": "300913277", "hash": 300913277, "en": "Boreal Forest Zone 2", "zh": "北方森林区 2"}
+{"key": "2840851736", "hash": 2840851736, "en": "Boreal Forest Zone 3", "zh": "北方森林区 3"}
+{"key": "3557635893", "hash": 3557635893, "en": "Boris' notes remind me of those who still practice Vodun in my homeland. The \"Master\" he speaks of is like a spirit of this land, and these artifacts are its talismans or fetishes. Perhaps these were the delusional scrawlings of a madman, but I cannot dismiss them. Despite his betrayal, Boris was no fool.\n\nI do feel something when I look at the two artifacts we discovered. It is most likely simple nervousness, for I am unused to carrying such burdens alone. My parents believed that royal hands should be free of calluses, so I always relied on servants for everything, right up until the moment I snuck off to college.\n\nI don't think I can ever return to that life. Not after all I've seen.", "zh": "鲍里斯的笔记让我想起了家乡的伏都教。他口中的“主人”很像这片大地的灵魂。这些上古神器就像是它的护身符。或许这些是疯子的胡言乱语，但是我无法否定它们。虽然他是个叛徒，但鲍里斯绝不是傻子。\n\n当我仔细端详我们找到的两个上古神器的时候，我确实有一种异样的感觉。很可能只是单纯紧张，因为我不习惯独自一人背负如此重担。我的父母觉得皇室的手上不该生茧子，所以凡事都由我的仆人们代劳，直到我偷溜去上大学。\n\n我觉得我在看过这一切后，不可能再重返当初了。"}
+{"key": "26879476", "hash": 26879476, "en": "Boros Sector", "zh": "开放区"}
+{"key": "1841272204", "hash": 1841272204, "en": "Boskar Beach", "zh": "博斯卡海滩"}
+{"key": "2037112244", "hash": 2037112244, "en": "Boskar Beach (Hard)", "zh": "博斯卡海滩 (困难)"}
+{"key": "4163936676", "hash": 4163936676, "en": "Boskar Bog", "zh": "博斯卡湿地"}
+{"key": "2892455631", "hash": 2892455631, "en": "Boskar Cave", "zh": "博斯卡洞穴"}
+{"key": "2585775594", "hash": 2585775594, "en": "Boskar Coast", "zh": "博斯卡海岸"}
+{"key": "4097615414", "hash": 4097615414, "en": "Boskar Coast (Hard)", "zh": "博斯卡海岸 (困难)"}
+{"key": "2628189023", "hash": 2628189023, "en": "Boskar Hook", "zh": "博斯卡勾形岛"}
+{"key": "3308461327", "hash": 3308461327, "en": "Boskar Lake", "zh": "博斯卡湖"}
+{"key": "240936960", "hash": 240936960, "en": "Boskar Mangroves", "zh": "博斯卡树林"}
+{"key": "161520001", "hash": 161520001, "en": "Boskar Meadows", "zh": "博斯卡草甸"}
+{"key": "2869974894", "hash": 2869974894, "en": "Boskar River", "zh": "博斯卡河"}
+{"key": "3676717859", "hash": 3676717859, "en": "Boskar Sea", "zh": "博斯卡海"}
+{"key": "163476304", "hash": 163476304, "en": "Boskar Swamp", "zh": "博斯卡沼泽"}
+{"key": "1157034676", "hash": 1157034676, "en": "Boss", "zh": "首领"}
+{"key": "3594203608", "hash": 3594203608, "en": "Boss Arena", "zh": "Boss竞技场"}
+{"key": "3628071125", "hash": 3628071125, "en": "Boss Holograms", "zh": "Boss全息图"}
+{"key": "3313041701", "hash": 3313041701, "en": "Boss incoming!", "zh": "Boss要来了!"}
+{"key": "545445503", "hash": 545445503, "en": "Boss spawned!", "zh": "Boss出现了!"}
+{"key": "508993569", "hash": 508993569, "en": "Bottle-nosed Blitz", "zh": "水下闪电赛"}
+{"key": "3810632826", "hash": 3810632826, "en": "Bottom", "zh": "底部"}
+{"key": "3711533378", "hash": 3711533378, "en": "Boulder", "zh": "巨石[Boulder]"}
+{"key": "1621944110", "hash": 1621944110, "en": "Boulder Bridge", "zh": "巨石大桥"}
+{"key": "1487848754", "hash": 1487848754, "en": "Bow", "zh": "弓[Bow]"}
+{"key": "1808401697", "hash": 1808401697, "en": "Bow & Eros", "zh": "丘比特弓箭"}
+{"key": "4114278059", "hash": 4114278059, "en": "Brachiosaurus Costume", "zh": "腕龙时装"}
+{"key": "758009357", "hash": 758009357, "en": "Bracken Institution", "zh": "布雷肯研究所"}
+{"key": "1456683666", "hash": 1456683666, "en": "Braids", "zh": "发辫"}
+{"key": "2392769907", "hash": 2392769907, "en": "Brains...", "zh": "脑子……"}
+{"key": "2945845914", "hash": 2945845914, "en": "Branch", "zh": "分支"}
+{"key": "2514655534", "hash": 2514655534, "en": "Brave a Magmasaur's den and steal one of their precious eggs. Only the most prepared survivors will escape the onslaught of fire and teeth that follows.", "zh": "闯入熔喉龙的巢穴并偷走它们一颗珍贵的龙蛋。只有做好万全准备的生存者才能摆脱随后而来的烈焰。"}
+{"key": "2107783187", "hash": 2107783187, "en": "Brave winter's chill to find hidden points among the frozen lakes and ice structures. The cold never bothered you anyway.", "zh": "顶着严寒找到位于湖泊和建筑物中的隐藏地点。冰封千里你也从不害怕。"}
+{"key": "3216820079", "hash": 3216820079, "en": "Breaking Equus", "zh": "驯服庞马"}
+{"key": "2817903494", "hash": 2817903494, "en": "Brick Coloring", "zh": "砖红色染料[Brick Coloring]"}
+{"key": "128720571", "hash": 128720571, "en": "Bright Lion Beach", "zh": "明狮海滩"}
+{"key": "4107181275", "hash": 4107181275, "en": "Bright Lion Beach  (Hard)", "zh": "明狮海滩  (困难)"}

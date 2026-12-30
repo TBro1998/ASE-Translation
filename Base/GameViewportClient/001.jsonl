@@ -1,0 +1,6 @@
+{"key": "ConnectingMessage", "hash": 3696489751, "en": "CONNECTING", "zh": "连接中"}
+{"key": "LoadingMessage", "hash": 510706014, "en": "LOADING", "zh": "LOADING"}
+{"key": "PausedMessage", "hash": 638012053, "en": "PAUSED", "zh": "PAUSED"}
+{"key": "PrecachingMessage", "hash": 906803058, "en": "PRECACHING", "zh": "PRECACHING"}
+{"key": "SavingMessage", "hash": 4263633258, "en": "SAVING", "zh": "SAVING"}
+{"key": "Waitingtoconnect", "hash": 786168306, "en": "Waiting to connect...", "zh": "等待连接…"}

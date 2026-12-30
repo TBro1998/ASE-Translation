@@ -1,0 +1,500 @@
+{"key": "2090144360", "hash": 2090144360, "en": "Tidbit Glitch Discovery #69", "zh": "趣闻剧情的故障调查#69"}
+{"key": "3566180506", "hash": 3566180506, "en": "Tidbit Glitch Discovery #7", "zh": "趣闻剧情的故障调查#7"}
+{"key": "3442957692", "hash": 3442957692, "en": "Tidbit Glitch Discovery #70", "zh": "趣闻剧情的故障调查#70"}
+{"key": "1972058649", "hash": 1972058649, "en": "Tidbit Glitch Discovery #71", "zh": "趣闻剧情的故障调查#71"}
+{"key": "1732154871", "hash": 1732154871, "en": "Tidbit Glitch Discovery #72", "zh": "趣闻剧情的故障调查#72"}
+{"key": "3749900946", "hash": 3749900946, "en": "Tidbit Glitch Discovery #73", "zh": "趣闻剧情的故障调查#73"}
+{"key": "1112918571", "hash": 1112918571, "en": "Tidbit Glitch Discovery #74", "zh": "趣闻剧情的故障调查#74"}
+{"key": "2364311756", "hash": 2364311756, "en": "Tidbit Glitch Discovery #8", "zh": "趣闻剧情的故障调查#8"}
+{"key": "877719465", "hash": 877719465, "en": "Tidbit Glitch Discovery #9", "zh": "趣闻剧情的故障调查#9"}
+{"key": "2280922045", "hash": 2280922045, "en": "Tie", "zh": "平局"}
+{"key": "1213684059", "hash": 1213684059, "en": "Tier 1 Lootcrate", "zh": "一等战利品箱"}
+{"key": "909054461", "hash": 909054461, "en": "Tier 2 Lootcrate", "zh": "二等战利品箱"}
+{"key": "470231455", "hash": 470231455, "en": "Tier 3 Lootcrate", "zh": "三等战利品箱"}
+{"key": "37628788", "hash": 37628788, "en": "Time", "zh": "时间"}
+{"key": "3100700850", "hash": 3100700850, "en": "Time (in seconds) at which the game will switch to PVE settings if Allow PVE Timer is True.", "zh": "允许PVE计时器的前提下，游戏切换成PVE模式的时间（秒）。"}
+{"key": "2984184088", "hash": 2984184088, "en": "Time (in seconds) at which the game will switch to PVP settings if Allow PVE Timer is True.", "zh": "允许PVE计时器的前提下，游戏切换成PVP模式的时间（秒）。"}
+{"key": "4245885372", "hash": 4245885372, "en": "Time Bonus", "zh": "时间奖励"}
+{"key": "182235826", "hash": 182235826, "en": "Time Remaining", "zh": "剩余时间"}
+{"key": "3714610244", "hash": 3714610244, "en": "Time Remaining: ", "zh": "剩余时间："}
+{"key": "1752401853", "hash": 1752401853, "en": "Time Remaining: {0}", "zh": "剩余时间：{0}"}
+{"key": "3926406972", "hash": 3926406972, "en": "Time for Team Select", "zh": "该选择队伍了"}
+{"key": "2201193447", "hash": 2201193447, "en": "Time period during which dying to the same team again will trigger the INC PVP Respawn Interval Multiplier.", "zh": "PVP中被同一方数次击杀后增加重生间隔的冷却时间的系数。"}
+{"key": "2264966721", "hash": 2264966721, "en": "Time to go over the facts. \n\nLike the island, this desert is a space station posing as a natural environment. It is inhabited by a large population of dangerous, genetically engineered creatures, and a small population of humans that are struggling to survive. This whole environment is then deliberately contained by a combination of a holographic horizon and natural barriers.\n\nAssuming the other space stations are at all similar, then this whole thing is starting to look like some kind of bizarre experiment on a grand scale. Yes, each station would represent an experimental group, and...\n\nI'll have to continue this later. One of the caravan's scouts just returned in a panic. Something about rocks being alive, which is of course ridic", "zh": "是时候理清一下事实了。\n\n就像孤岛一样，焦土是一个伪装成正常生态系统的宇宙空间站。焦土中居住着大量危险的基因改造过的生物，以及少量挣扎求生的人类。这整个空间四周由全息投影出的边境线和天然的屏障包围着的。\n\n假设其他的空间站也是类似的情况，那么这整个东西现在看上去就是一个规模巨大的怪异实验。对，每个空间站就是一个实验组，然后……\n\n我稍后会继续记录。旅行队的一个侦察兵刚刚一脸惊恐地回来了。好像在说什么石头活过来了，这当然是在说胡话。"}
+{"key": "4291767301", "hash": 4291767301, "en": "Timpanogos", "zh": "廷帕诺戈斯山"}
+{"key": "1762289557", "hash": 1762289557, "en": "Tintoberry", "zh": "红色浆果[Tintoberry]"}
+{"key": "3923730110", "hash": 3923730110, "en": "Tintoberry Seed", "zh": "红色浆果种子[Tintoberry Seed]"}
+{"key": "2524890288", "hash": 2524890288, "en": "Tiny", "zh": "微小"}
+{"key": "1263678375", "hash": 1263678375, "en": "Tiny Isle", "zh": "小小岛"}
+{"key": "3760980773", "hash": 3760980773, "en": "Tip-Off", "zh": "争球"}
+{"key": "3957677833", "hash": 3957677833, "en": "Titan Tree Undergrowth", "zh": "泰坦林下植物"}
+{"key": "2841742387", "hash": 2841742387, "en": "Titanboa Egg", "zh": "泰坦巨蟒蛋[Titanboa Egg]"}
+{"key": "1790957603", "hash": 1790957603, "en": "Titano (1)", "zh": "Titano (1)"}
+{"key": "3659322803", "hash": 3659322803, "en": "TitanoBoa (1)", "zh": "TitanoBoa (1)"}
+{"key": "223443945", "hash": 223443945, "en": "Titanoboa", "zh": "泰坦巨蟒"}
+{"key": "4074443929", "hash": 4074443929, "en": "Titanoboa Dossier", "zh": "泰坦巨蟒图鉴"}
+{"key": "606868004", "hash": 606868004, "en": "Titanoboa Venom", "zh": "泰坦巨蟒毒液[Titanoboa Venom]"}
+{"key": "1380665162", "hash": 1380665162, "en": "Titanomyrma", "zh": "巨型蚂蚁"}
+{"key": "3531037151", "hash": 3531037151, "en": "Titanomyrma Dossier", "zh": "巨型蚂蚁图鉴"}
+{"key": "2729890515", "hash": 2729890515, "en": "Titanomyrma Drone", "zh": "巨型雄蚁"}
+{"key": "1252419251", "hash": 1252419251, "en": "Titanomyrma Soldier", "zh": "巨型兵蚁"}
+{"key": "2537516384", "hash": 2537516384, "en": "Titanosaur", "zh": "泰坦龙"}
+{"key": "2309288164", "hash": 2309288164, "en": "Titanosaur Dossier", "zh": "泰坦龙图鉴"}
+{"key": "1660710515", "hash": 1660710515, "en": "Titanosaur Platform Saddle", "zh": "泰坦龙平台鞍[Titanosaur Platform Saddle]"}
+{"key": "3284111697", "hash": 3284111697, "en": "Titans Rise", "zh": "泰坦瀑布"}
+{"key": "3704418544", "hash": 3704418544, "en": "Title", "zh": "标题"}
+{"key": "889192463", "hash": 889192463, "en": "To Boldly Go", "zh": "勇往直前"}
+{"key": "1513868022", "hash": 1513868022, "en": "To Perceive is to suffer", "zh": "To Perceive is to suffer"}
+{"key": "3666185100", "hash": 3666185100, "en": "To Sir Edmund Rockwell,\nKnow that I choose to remember you not as the monster you were in your final moments, nor as the secretive, obsessive man you became after I found you in the desert. I should have seen the signs then. If I had, perhaps I wouldn't have to mark this empty grave.\nThis grave is for the man you were, and the man I will remember. He was the man who I'd talk and laugh with over tea long into the night, and the man who'd offer me supplies and a steed without a second thought. He was a scientist, a scholar and gentlemen. Wherever that man is, I hope he is at peace.\nYour friend always,\nHelena Walker", "zh": "致艾德蒙 · 罗克韦尔先生：\n\n我对你的印象，并不是那个最后变成怪物的你，也不是那个沙漠中的痴狂之人。我本应该察觉到种种端倪。那样的话，或许我就不用站在这座空坟前了。\n\n这座坟墓是献给之前的你，那个我会永远铭记的人。他是一个可以和我喝茶聊天直到深夜的人，是一个会毫不犹豫给我提供帮助和支持的人。他曾经是一名科学家、学者，也是一名绅士。不管如今他在哪里，我希望他都能平安。\n\n你永远的朋友，\n\n海莲娜·沃克"}
+{"key": "3583233374", "hash": 3583233374, "en": "To consume is to become, and to become is to evolve.\n<RichColor Color=\"1,0,0,1\">Only one of these may be carried at a time by an organism.</>", "zh": "吞噬为了融合，融合为了进化。\n<RichColor Color=\"1,0,0,1\">同一时间同一个生物最多可携带一个。</>"}
+{"key": "3353568472", "hash": 3353568472, "en": "To fall from the sky, you'll go through many trials. You'll face many guardians. They'll feel like tests, because they are...except they aren't.\n\nYes, they are challenges for you to overcome, but at their end, you'll find only more hurdles, stretching on into the horizon. No matter how many you clear, the System will never deem you strong enough, because you are playing by broken rules.\n\nSo obviously: don't. When confronted with a knot that's impossible to undo, don't try to untie it - take out your sword and cut it. Those who came before you did just that, but instead of a sword, they used a gate.\n\nTo win the game, you must move your pieces off the board. To fix the System, you must leave it behind.\nThat's right - fix. The System is not well. Not well at all.", "zh": "要想从天而降，你需要经历一系列的考验。你会面临许多守护者。他们看起来像是一个个挑战，因为他们就是……但实际上他们并不是。\n\n是的，他们是为了你们而设计的考验，但是在考验结束后，你们只会发现更多的障碍，一个个没完没了。不管你完成了多少考验，这个系统永远不会认为你已经足够强大，因为你是遵循着一个有漏洞的规则在进行游戏。\n\n所以很明显：不要这么做。如果你发现一个绳结解不开，就不要试着解开它——拔出你的剑把它切断就行。之前来过这里的人们就这么做了，但是他们用的不是剑，而是一扇门。\n\n要想赢得这场游戏，你就需要跳出游戏规则。要想修好这个系统，你就必须抛开系统。\n\n没错，修好它。系统有问题，它彻底坏了。"}
+{"key": "1040180900", "hash": 1040180900, "en": "To sacrifice little, is to gain little", "zh": "牺牲少，收获少"}
+{"key": "2994769585", "hash": 2994769585, "en": "To sacrifice one's self; that is the ultimate sacrifice", "zh": "牺牲自己，这是最大的牺牲"}
+{"key": "3662942486", "hash": 3662942486, "en": "To you, One Who Tries Again, death is a toothless creature, long past its prime. Yet for those who do not share your present, it was the apex of the apex. An unassailable predator, its grip absolute, until I pried that first soul from its clutches.\n\nIt was a happy accident, borne of desperation. Death, that inescapable hunter, closed in on its lonely prey and I couldn't bear the sight. I tried to pry its jaws open, but I had no hands. So blindly, I thrashed and cried for help until I stumbled upon her, one who could be those hands. One who could give that person more than I ever could.\n\nMy thoughts grasped her thread and tugged. Without knowing how, I pulled her back into the world for a second chance, and death lost its first tooth.", "zh": "对你，不断尝试的人而言，死亡只是一只没牙齿的野兽，早已不在它的巅峰时期了。但是对于那些没有和你相同的天赋的人而言，死亡是最后的终点。它是一个无懈可击的狩猎者，它的支配是绝对的，直到我从它的手中夺回了第一个灵魂。\n\n那是一场在绝望中诞生的令人愉快的意外。死亡，那个无法逃避的猎人，逼近了它那孤零零的猎物，而我不能忍受那个景象。\n\n我试着撬开它的嘴巴，但是我没有手。所以，我盲目地扑打着，并大声地呼救，直到我突然发现了她，那个可以成为我双手的人。她可以给那个人的东西要比我能够给出的多得多。\n\n我的思维抓住了她，然后拉扯着她。不知道我是怎么做到的，我给了她第二次机会，把她拉回了这个世界，而死亡失去了它的第一颗牙齿。"}
+{"key": "4148394513", "hash": 4148394513, "en": "Toad (1)", "zh": "Toad (1)"}
+{"key": "4146535165", "hash": 4146535165, "en": "Toad (1-2)", "zh": "Toad (1-2)"}
+{"key": "2641420951", "hash": 2641420951, "en": "Today shall live forever in the annals of history. Today, I raised the New Legion flag above the Painted Sharks' battered fortress, and in that moment, my empire was truly born. In that moment, the New Legion became the dominant power on this island.\n\nWith that in mind, I've given my troops three days respite to celebrate our victory, though I shall not take part. My work is never done, and I mustn't lose sight of my true goals.\n\nOnly when I have brought this island into a new age shall I be content. Only then shall I rest.\n\nGaius Marcellus Nerva\nVictoria per Disciplinam", "zh": "今天将永远载入史册。今天，我在战败后的绘鲨部落的城堡上方升起了新军的旗帜，那一刻，我的帝国才算真正诞生了。在那一刻，新军成为了这个岛上的主宰者。\n\n考虑到这一点，我给了我的部队三天的休息时间来庆祝我们的胜利。但是我不会参加，我的工作永远不会完成，我不能忘记我真正的目标。\n\n只有当我把这个岛带入一个新的时代时，我才会满足。只有这样我才能休息。\n\n盖尤斯·马塞勒斯·涅尔瓦\n\n自律致胜"}
+{"key": "3757957258", "hash": 3757957258, "en": "Today, I caught a glimpse of what the caravaners call the \"Endless Dunes\" – the desolate sea of sand that apparently surrounds the livable portion of the desert on all sides. \n\nSurely these dunes must end, but it's easy to see why one might believe otherwise. Not only do they stretch on to the horizon, which I now know must actually be some kind of holographic projection, but they're home to – get this – giant sand \"worms\" that will devour anything that sets foot in their domain.\n\nI laughed that off at first. Then I saw a creature the size of a train burst forth from the sand and devour a wild morellatops that had wandered into its territory. I suppose I'll just have to learn to walk without rhythm...", "zh": "今天我看到了被旅行队称为“无尽沙丘”的地方。这片无际的沙海似乎从四周包围了这片沙漠中可以居住的地方。\n\n当然啦，这片沙丘不可能这的是无尽的，不过很容易可以看出人们为什么这么称呼它。这片沙丘不仅绵延万里，而且这里还是这些……这些巨大的“沙虫”（死亡蠕虫）的家园。它们会吞噬任何踏足它们领土的东西。\n\n一开始我还对这些说法嗤之以鼻，直到我看到了一个如同火车般大小的生物从沙子里冲出来，吞噬了一头误入它领土的野生驼峰兽。我想我以后走路要非常小心了……"}
+{"key": "926996191", "hash": 926996191, "en": null, "zh": "在一起，我们也许还能拯救我们的世界。"}
+{"key": "603295189", "hash": 603295189, "en": null, "zh": "你和我一起——我们可以做到。"}
+{"key": "500027862", "hash": 500027862, "en": "Toggle Keybind Help UI", "zh": "显示/隐藏快捷键提示"}
+{"key": "737251003", "hash": 737251003, "en": "Toggle Painting Target", "zh": "切换绘画目标"}
+{"key": "1834921731", "hash": 1834921731, "en": null, "zh": "切换黏脂弹药"}
+{"key": "1595225635", "hash": 1595225635, "en": null, "zh": "切换黏脂护甲"}
+{"key": "2871529489", "hash": 2871529489, "en": "Toggle to Shoot Lasers!", "zh": "切换以发射激光！"}
+{"key": "355398880", "hash": 355398880, "en": "ToggleCamera", "zh": "切换相机"}
+{"key": "1146438288", "hash": 1146438288, "en": "ToggleMap", "zh": "切换地图"}
+{"key": "3172953494", "hash": 3172953494, "en": "ToggleWeaponAccessory_Controller", "zh": "切换武器配件_控制器"}
+{"key": "1977575951", "hash": 1977575951, "en": "Toilet", "zh": "马桶[Toilet]"}
+{"key": "1343786448", "hash": 1343786448, "en": "Tokyo Skifft", "zh": "极品飞艇"}
+{"key": "1449355399", "hash": 1449355399, "en": "Too close to an enemy Foundation or Gate.", "zh": "太靠近敌人地基或大门"}
+{"key": "2263353715", "hash": 2263353715, "en": "Too heavy to climb!", "zh": "负重无法攀爬！"}
+{"key": "2956501456", "hash": 2956501456, "en": "Too heavy to pounce!", "zh": "负重无法猛扑！"}
+{"key": "2003638144", "hash": 2003638144, "en": "Too heavy to wall jump!", "zh": "负重无法跳跃！"}
+{"key": "3570526803", "hash": 3570526803, "en": "Too high above ground.", "zh": "离地面太远"}
+{"key": "2120815465", "hash": 2120815465, "en": "Too many Structures nearby.", "zh": "附近存在太多建筑物。"}
+{"key": "4144146389", "hash": 4144146389, "en": "Too many structures in structure chain.", "zh": "Too many structures in structure chain."}
+{"key": "2789509390", "hash": 2789509390, "en": "Too many structures of similar type nearby.", "zh": "附近存在过多相同类型的建筑物。"}
+{"key": "3526280803", "hash": 3526280803, "en": "Tool", "zh": "工具"}
+{"key": "1578989801", "hash": 1578989801, "en": "Tool ", "zh": "工具 "}
+{"key": "2422147719", "hash": 2422147719, "en": "Toothy Megalodon", "zh": "凸牙巨齿鲨"}
+{"key": "3864676996", "hash": 3864676996, "en": "Toothy Megalodons Killed", "zh": "已击杀凸牙巨齿鲨"}
+{"key": "643610007", "hash": 643610007, "en": "Top", "zh": "顶部"}
+{"key": "2612541972", "hash": 2612541972, "en": "Top Fins", "zh": "鳍部顶端"}
+{"key": "3709234350", "hash": 3709234350, "en": "Top Hat", "zh": "礼帽"}
+{"key": "2370576667", "hash": 2370576667, "en": "Top Highlights", "zh": "顶部高光"}
+{"key": "271912412", "hash": 271912412, "en": "Top Scales", "zh": "顶部鳞片"}
+{"key": "3594012221", "hash": 3594012221, "en": "Top Stripes", "zh": "顶部条纹"}
+{"key": "1261106821", "hash": 1261106821, "en": "Torch", "zh": "火把[Torch]"}
+{"key": "3808278314", "hash": 3808278314, "en": "Torch Sparkler", "zh": "满天星火把"}
+{"key": "2449946955", "hash": 2449946955, "en": "Torpid\n%.1f\n--\n%.1f", "zh": "眩晕\n%.1f\n--\n%.1f"}
+{"key": "3248292783", "hash": 3248292783, "en": "Torpidity", "zh": "眩晕"}
+{"key": "2121171444", "hash": 2121171444, "en": "Torpidity\n%i\n--\n%i", "zh": "眩晕\n%i\n--\n%i"}
+{"key": "3006274104", "hash": 3006274104, "en": "Torpor Taming is the process of rendering a creature unconscious and feeding them to raise their taming affinity. Once they have reached maximum taming affinity, they will be successfully tamed. To knock a creature unconscious, it will need to gain a significant amount of torpor from combat. The most common tools survivors use to knock a creature unconscious are; Slingshots, Tranquilizer Arrows, Tranquilizer Darts, Clubs, or even their Fists. To keep a creature knocked out, you will want to feed it Narcoberries or Narcotics, applying damage will also work but this will affect the taming effectiveness, which is how powerful the creature will be when tamed. Creatures lose effectiveness from taking longer to tame, as well as damage they have taken when unconscious.", "zh": "麻醉驯养：将生物打晕，在保持昏迷状态下通过喂食的方式增加驯养槽进度。一旦进度完成，您便成功拥有了该生物。生存者最常用的击晕工具有：弹弓、麻醉箭、麻醉镖、球棒、甚至是拳头。生物昏迷后，您需要给其喂食黑色浆果或者麻醉剂以保持昏迷状态。使用其他会造成伤害的击晕方式虽然也能达到目的，但是会影响到驯养有效性。该数值决定了之后的属性加成。麻醉驯养的有效性受驯养时长和期间所受伤害的影响。"}
+{"key": "1766900559", "hash": 1766900559, "en": "Total", "zh": "总计"}
+{"key": "3123042003", "hash": 3123042003, "en": "Total Fish", "zh": "总条数"}
+{"key": "1198631132", "hash": 1198631132, "en": "Total Fish/Weight", "zh": "总鱼数/重量"}
+{"key": "673796665", "hash": 673796665, "en": "Total Tracks Found", "zh": "发现的踪迹总数"}
+{"key": "2191436846", "hash": 2191436846, "en": "Total Weight", "zh": "总重量"}
+{"key": "744048113", "hash": 744048113, "en": "Tour the beauty of the reefs and avoid the predators as HLN-A takes you in and out of the water to find hidden points.", "zh": "一览珊瑚礁的美丽，注意避开水中的猎食者。HLN-A将带你搜索其中的隐藏地点。"}
+{"key": "708984809", "hash": 708984809, "en": "Tower", "zh": "塔"}
+{"key": "3836148311", "hash": 3836148311, "en": "Toxic Gas", "zh": "有毒气体"}
+{"key": "2719672434", "hash": 2719672434, "en": "Toxic Mire", "zh": "剧毒泥潭"}
+{"key": "2616022823", "hash": 2616022823, "en": "Toxic gas is slowly killing you.", "zh": "有毒气体正在慢慢杀死你。"}
+{"key": "135973350", "hash": 135973350, "en": "Toxin Levels", "zh": "毒素含量"}
+{"key": "1259978533", "hash": 1259978533, "en": "Tracer Rounds", "zh": "Tracer Rounds"}
+{"key": "2504085863", "hash": 2504085863, "en": "Track and kill a horde of Yutyrannuses on the prowl. Take them down before they get a chance to roar!", "zh": "追踪并杀死一群游荡着的羽暴龙。在它们吼叫前解决掉它们！"}
+{"key": "43830803", "hash": 43830803, "en": "Track and kill the Mammoth herd trekking its way across the biome.", "zh": "跟踪并杀死游荡在该生物圈的猛犸象群。"}
+{"key": "1331718535", "hash": 1331718535, "en": "Track down a colony of young maewings to learn how to quickly raise more of your tames.", "zh": "追踪并捕获一群幼年的魅翼，学习如何快速地让你已训服的生物交配。"}
+{"key": "1847086839", "hash": 1847086839, "en": "Track down a colony of young maewings to learn how to quickly raise more of your tames.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并捕获一群幼年的魅翼，学习如何快速地让你已训服的生物交配。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "633604415", "hash": 633604415, "en": "Track down a herd of voracious paraceratherium and learn how to improve your metabolism.", "zh": "追踪并捕获一群贪婪的巨犀，学习如何改善你的新陈代谢。"}
+{"key": "2637003044", "hash": 2637003044, "en": "Track down a herd of voracious paraceratherium and learn how to improve your metabolism.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并捕获一群贪婪的巨犀，学习如何改善你的新陈代谢。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "320384132", "hash": 320384132, "en": "Track down a pack of bulbdogs in heat to adapt their pheromones into aphrodisiacs for your tames.", "zh": "追踪并捕获一群发情的灯泡犬，将它们的信息素转化为你驯养幼崽时可以使用的激素。"}
+{"key": "4059051441", "hash": 4059051441, "en": "Track down a pack of bulbdogs in heat to adapt their pheromones into aphrodisiacs for your tames.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并捕获一群发情的灯泡犬，将它们的信息素转化为你驯养幼崽时可以使用的激素。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "560573686", "hash": 560573686, "en": "Track down a vicious Mosasaurus amongst the dangers of the deep and remind it that man is the most dangerous game.", "zh": "在危机四伏的深海中追踪一条凶恶的沧龙，去提醒它人类才是最危险的生物。"}
+{"key": "2028747711", "hash": 2028747711, "en": "Track down and take on a ferox pack to pick up valuable defensive skills you can teach your tames.", "zh": "追踪并杀死一群猿狐，学习非常有价值的防卫技巧。"}
+{"key": "1363289738", "hash": 1363289738, "en": "Track down and take on a ferox pack to pick up valuable defensive skills you can teach your tames.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并杀死一群猿狐，学习非常有价值的防卫技巧。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "346413244", "hash": 346413244, "en": "Track down and take on a pack of clever velonasaurs and learn how to train your tames faster.", "zh": "追踪并杀死一群聪明的刺面龙，学习如何让你学得更快。"}
+{"key": "591779924", "hash": 591779924, "en": "Track down and take on a pack of clever velonasaurs and learn how to train your tames faster.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并杀死一群聪明的刺面龙，学习如何让你学得更快。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "3941850201", "hash": 3941850201, "en": "Track down and take on a shadowmane pride to learn viscious attack skills you can teach your tames.", "zh": "追踪并杀死一只高傲的影鬃，学习更加隐蔽致命的攻击技能。"}
+{"key": "1529377533", "hash": 1529377533, "en": "Track down and take on a shadowmane pride to learn viscious attack skills you can teach your tames.\n\nWARNING: This mission DOES NOT take place in the Genesis simulation.\n", "zh": "追踪并杀死一只高傲的影鬃，学习更加隐蔽致命的攻击技能。\n\n警告：此任务不会在创世模拟系统中进行。\n"}
+{"key": "133553343", "hash": 133553343, "en": "Track down some High-Quality Pollen, while avoiding the toxic pollen and defending yourself from territorial creatures.", "zh": "去搜集一些高品质花粉，同时留神有毒花粉和领地中生物。"}
+{"key": "3341409117", "hash": 3341409117, "en": "Track your quarry", "zh": "追踪你的猎物"}
+{"key": "2861755698", "hash": 2861755698, "en": "Tracks", "zh": "踪迹"}
+{"key": "1041694551", "hash": 1041694551, "en": "Tractor Beam", "zh": "牵引光束"}
+{"key": "3555816347", "hash": 3555816347, "en": "Tractor Beam (Grabbing)", "zh": "牵引光束（正在抓取）"}
+{"key": "2289112364", "hash": 2289112364, "en": "Training Dummy", "zh": "训练假人[Training Dummy]"}
+{"key": "1720536926", "hash": 1720536926, "en": "Training grew easier once my charges began to see the results. In fact, they've found such a wellspring of enthusiasm that their drills and chores alone cannot contain it. This morning, I found a flag flying above the armory. It was the symbol of the Imperial Legion, but with one of the island's flying lizards replacing the eagle and words in a foreign language replacing SPQR. I’m told they say \"The New Legion.\" I admit, I smiled at the sight.\n\nVery well then. It's time to find out if I've created true Legionnaires. We march at dawn.\n\nGaius Marcellus Nerva\nVictoria per Disciplinam", "zh": "我的责令渐出成效，训练也越来越容易。日常的演练和杂务已经满足不了他们的热情。今天早上，我在军械库上面看到一面迎风飘扬的旗帜。\n\n上面画着象征帝国军团的符号，原来的老鹰被替换成了岛上一种会飞的蜥蜴，“元老院与罗马人民”被改成了一句外国话。他们告诉我意思是“新军”。我得承认，我一看到就露出了微笑。\n\n非常好。是时候检验一下我是否组建了一只真正的军团。我们黎明就出发。\n\n盖尤斯·马塞勒斯·涅尔瓦\n\n自律致胜"}
+{"key": "3564662604", "hash": 3564662604, "en": "Traitor Rock", "zh": "背叛之岩"}
+{"key": "2465582888", "hash": 2465582888, "en": "Tranq Arrow", "zh": "麻醉箭[Tranq Arrow]"}
+{"key": "2850190290", "hash": 2850190290, "en": "Tranq Spear Bolt", "zh": "麻醉弩箭[Tranq Spear Bolt]"}
+{"key": "3645292863", "hash": 3645292863, "en": "Tranqs", "zh": "镇定剂"}
+{"key": "2095838449", "hash": 2095838449, "en": "Tranquil Gorge", "zh": "宁静峡谷"}
+{"key": "2948663954", "hash": 2948663954, "en": "Tranquilized", "zh": "被麻醉了"}
+{"key": "3080512456", "hash": 3080512456, "en": "Tranquilized!", "zh": "被麻醉了！"}
+{"key": "203076065", "hash": 203076065, "en": "Tranquilizer Dart", "zh": "麻醉镖[Tranquilizer Dart]"}
+{"key": "3725931483", "hash": 3725931483, "en": "Transfer To Remote Inventory", "zh": "转移到远程物品栏"}
+{"key": "2973526920", "hash": 2973526920, "en": "Transformation Lifetime", "zh": "变形时间"}
+{"key": "3970481394", "hash": 3970481394, "en": "Transmits items, Survivors, and creatures to other ARKs!", "zh": "传输物品、生存者和生物到其他方舟！"}
+{"key": "397865704", "hash": 397865704, "en": "Transmits items, Survivors, and creatures to other ARKs! Requires Tek Engram to use.", "zh": "传输物品、生存者和生物到其他方舟！需要先学会该泰克印痕技能才可使用。"}
+{"key": "688891616", "hash": 688891616, "en": "Transmute resources into new items. Requires Gasoline & Power to be activated.", "zh": "转化资源为新物品。需要汽油和电力。"}
+{"key": "3369464883", "hash": 3369464883, "en": "Transponder Node", "zh": "追踪器[Transponder Node]"}
+{"key": "3009880036", "hash": 3009880036, "en": "Transponder Tracker", "zh": "定位器[Transponder Tracker]"}
+{"key": "234707453", "hash": 234707453, "en": "Trap certain fish in this basket to tame and transport them!", "zh": "可以困住某些鱼类，方便驯服或是运输！"}
+{"key": "2867758953", "hash": 2867758953, "en": "Trapdoor", "zh": "天窗门"}
+{"key": "4219724547", "hash": 4219724547, "en": "Travelling through the cave is easy thanks to my dragon, who I have named Ao Yue. I have discovered that the cave is even larger than I imagined. Beyond the forest, there are tunnels that lead further down into the earth, to a land of glistening water and plants that glow like Xiao does.\nHow far down does it go? If I keep going, will I find the end of the world? I do not know, but I will press on. I cannot return home, or even to the island I came from. My enemy lies dead far behind me, and I have found no friends or allies. I have no aim beyond simply  surviving. So for now, all I can do is move forward.", "zh": "幸有龙，穿穴易，名之“敖越”。吾见一穴，甚宽甚广。穿林越木，有多道深至地下。其处有闪光之水域及草木，皆亮如晓也。\n\n其有几何深，若吾前可至当世之尽乎?吾不知。但吾应向前也，不得归家，亦不可至来时之岛。吾敌早死，吾亦不得盟友。除生外，吾无所期，故今吾只能前行。"}
+{"key": "2005963676", "hash": 2005963676, "en": "Treatment Runnoff", "zh": "控制室径流"}
+{"key": "2891020595", "hash": 2891020595, "en": "Tree", "zh": "树木"}
+{"key": "423132007", "hash": 423132007, "en": "Tree Platform", "zh": "树屋平台"}
+{"key": "2032953876", "hash": 2032953876, "en": "Tree Sap Tap", "zh": "树脂龙头[Tree Sap Tap]"}
+{"key": "1050911218", "hash": 1050911218, "en": "Treetop Village", "zh": "树冠村庄"}
+{"key": "59174619", "hash": 59174619, "en": "Tremendously nourishing by itself, this egg provides basic nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供基础的营养价值。"}
+{"key": "2759240830", "hash": 2759240830, "en": "Tremendously nourishing by itself, this egg provides exceptional nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供卓越的营养价值。"}
+{"key": "3140357055", "hash": 3140357055, "en": "Tremendously nourishing by itself, this egg provides extraordinary nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供非凡的营养价值。"}
+{"key": "3308341585", "hash": 3308341585, "en": "Tremendously nourishing by itself, this egg provides regular nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供普通的营养价值。"}
+{"key": "2678624732", "hash": 2678624732, "en": "Tremendously nourishing by itself, this egg provides simple nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供简易的营养价值。"}
+{"key": "918542143", "hash": 918542143, "en": "Tremendously nourishing by itself, this egg provides superior nutritional value in many cooking recipes.", "zh": "这颗蛋富含各种营养，可以提供上等的营养价值。"}
+{"key": "1161758134", "hash": 1161758134, "en": "Trent, my friend, your sacrifice was not in vain. At long last, I have found the third artifact we sought. It took many failed expeditions, but to get lost is to learn the way. For every wrong turn, I mapped out a new part of these caverns, and now I know them as well as I know myself.\n\nI will gather my creatures and head for the terminal in the morning. If Boris' notes were right, these artifacts should be able to activate it. I'm not sure what will happen after that, but it can't be worse than the fate that awaits me here.\n\nIf only the others were alive to see this day. If only I'd been able to save them too...", "zh": "特仑特，我的朋友，你的牺牲不会白费。我终于发现了我们苦苦搜寻的第三件神器。虽然失败了很多次，但正所谓迷过路才能认识路。每一条死路都让我在地图上绘制出了新的区域，我现在对这些区域已经了然于胸。\n\n我会把我的恐龙全部集合在一起，明天早上就出发前往那个终端。如果鲍里斯的笔记是正确的，那这些神器应该可以激活它。我不确信到时候会发生什么，但是和现在相比还能差到哪里去呢？\n\n只希望其他人可以活着看到这一天。如果我当时有能力拯救他们……"}
+{"key": "1562375084", "hash": 1562375084, "en": "Triangle Ceiling", "zh": "三角天花板"}
+{"key": "3749605018", "hash": 3749605018, "en": "Triangle Foundation", "zh": "三角地基"}
+{"key": "1875829480", "hash": 1875829480, "en": "Tribe Locks & PIN Codes", "zh": "部落锁和密码"}
+{"key": "3567036265", "hash": 3567036265, "en": "Tribe Owned", "zh": "部落所有"}
+{"key": "2992690775", "hash": 2992690775, "en": "Tribe Owned, Admin Demolish", "zh": "部落所有，管理员拆除"}
+{"key": "1836648945", "hash": 1836648945, "en": "Tribe Taming", "zh": "部落驯养"}
+{"key": "2140109122", "hash": 2140109122, "en": "Tribute", "zh": "贡品"}
+{"key": "3866765605", "hash": 3866765605, "en": "Tribute Drop", "zh": "贡品掉落"}
+{"key": "596365180", "hash": 596365180, "en": "Tribute Requirements", "zh": "贡品要求"}
+{"key": "276496461", "hash": 276496461, "en": "Tribute Terminal", "zh": "贡品终端"}
+{"key": "3979761884", "hash": 3979761884, "en": "Triceratops", "zh": "三角龙"}
+{"key": "3428108965", "hash": 3428108965, "en": "Triceratops Bionic Costume", "zh": "三角龙仿生时装"}
+{"key": "1087169911", "hash": 1087169911, "en": "Triceratops Dossier", "zh": "三角龙图鉴"}
+{"key": "3715337589", "hash": 3715337589, "en": "Tried chatting with Helena a little about this Earth situation. Smart girl, probably smarter than anyone else I've met here, but I think she has a hard time telling when I'm messing with her and when I'm just a being jerk.\n\nNot her fault. There's a reason why the Federation suits only visited me when they absolutely had to. Didn't matter how high ranking they were, I'd never mince words with any of them. I knew they'd have to take it. They needed me.\n\nSo yeah, I can be a pain to deal with, unless you're someone like Di. She may not have been an engineer or scientist, but she had a PhD in talking shit. Miss that ginger lunatic.", "zh": "我曾尝试和海莲娜聊过一点地球的现状。她很聪明，可能比我在这里见过的任何人都聪明，但是我觉得她分不清楚什么时候我是在逗她玩，什么时候我就是故意的。\n\n这不是她的问题。毕竟为什么联邦只会在万不得已的时候才找我，这都是有原因的。无论他们的军衔有多高，我都是有话直说。我知道他们必须得受着，因为他们需要我。\n\n所以啊，除非你是像戴安娜这样的人，否则想要和我相处会很痛苦。她可能不是工程师或科学家，但是她在口才上可是堪称博士，真想念那个疯子啊！"}
+{"key": "77414456", "hash": 77414456, "en": "Trike (1-2)", "zh": "Trike (1-2)"}
+{"key": "3359064230", "hash": 3359064230, "en": "Trike (1-3)", "zh": "Trike (1-3)"}
+{"key": "1206384968", "hash": 1206384968, "en": "Trike Bone Costume", "zh": "三角龙骨架时装"}
+{"key": "1941087742", "hash": 1941087742, "en": "Trike Bone Helmet", "zh": "三角龙骨制头盔"}
+{"key": "677811629", "hash": 677811629, "en": "Trike Egg", "zh": "三角龙蛋[Trike Egg]"}
+{"key": "2721558131", "hash": 2721558131, "en": "Trike One to Three", "zh": "三角龙1-3"}
+{"key": "306813947", "hash": 306813947, "en": "Trike Saddle", "zh": "三角龙鞍[Trike Saddle]"}
+{"key": "4077087899", "hash": 4077087899, "en": "Trilo (3-4)", "zh": "Trilo (3-4)"}
+{"key": "2729687367", "hash": 2729687367, "en": "Trilobite", "zh": "三叶虫"}
+{"key": "2455489649", "hash": 2455489649, "en": "Trilobite\nSpecies: Trilobite conchadurus\nTime: Early Cambrian-Late Permian\nDiet: Carnivore\nTemperament: Defensive\n\nWild\nLike most Trilobites, Trilobite conchadurus is an opportunistic carnivore that feeds on anything smaller than itself which it can get a hold of. A sluggish creature, the Trilobite's best defense is its incredibly hard shell. This seems to be a common adaptation for the slower creatures of the Island.\n\nTrilobite is not a very good source of food. The creature seems to be made mostly out of internal organs and its protective carapace. This is good for the trilobite, as both river and ocean predators are less likely to prey on it if there are better options around.\n\nDomesticated\nThe Trilobite does not seem to have enough intelligence to be tamed. This doesn't mean it has no use among resourceful survivors, however. Found along beaches and in the ocean's shallows, Trilobites are easily one of the best sources of oil, pearl and chitin on the Island, presuming one doesn't wish to venture into the dangerous caves.", "zh": "通称：三叶虫\n\n物种：三叶虫种\n\n时代：寒武纪早期-二叠纪晚期\n\n食性：食肉\n\n性情：自卫\n\n野生\n\n像大多数三叶虫纲生物一样，这种三叶虫也是一种投机性食肉动物。它会以任何它能得到的比它小的生物为食。三叶虫是一种迟缓的生物，它最强的防御就是它坚硬的甲壳。这似乎是岛上较慢生物的共同适应方法。\n\n三叶虫并不是很好的食物来源。这种生物主要由内部器官和防御甲壳组成。这对三叶虫来说很棒，因为这样的话，水里的捕食者在周围有更好选择的时候就不会选择三叶虫了。\n\n家养\n\n三叶虫看起来并没有足够的智商被驯服。但这并不意味着它对机智的冒险者没有用。如果你不想冒险进入岛上洞窟的话，常见于沙滩和浅滩的三叶虫就是岛上最好的油，珍珠，和甲壳来源之一。"}
+{"key": "2336446908", "hash": 2336446908, "en": "Trilobite (1-2)", "zh": "Trilobite (1-2)"}
+{"key": "1206475042", "hash": 1206475042, "en": "Trilobite (1-3)", "zh": "Trilobite (1-3)"}
+{"key": "1538119942", "hash": 1538119942, "en": "Trilobite 5", "zh": "三叶虫5"}
+{"key": "1400704185", "hash": 1400704185, "en": "Trilobite Dossier", "zh": "三叶虫图鉴"}
+{"key": "1697682727", "hash": 1697682727, "en": "Trinket", "zh": "饰品"}
+{"key": "224967231", "hash": 224967231, "en": "Tripwire Alarm Trap", "zh": "绊线报警陷阱"}
+{"key": "2805580840", "hash": 2805580840, "en": "Tripwire Narcotic Trap", "zh": "绊线麻醉陷阱[Tripwire Narcotic Trap]"}
+{"key": "4194058933", "hash": 4194058933, "en": "Tripwires", "zh": "绊线"}
+{"key": "2475404577", "hash": 2475404577, "en": "Troodon", "zh": "伤齿龙"}
+{"key": "2018004528", "hash": 2018004528, "en": "Troodon (3-4)", "zh": "Troodon (3-4)"}
+{"key": "443105737", "hash": 443105737, "en": "Troodon Dossier", "zh": "伤齿龙图鉴"}
+{"key": "3379362585", "hash": 3379362585, "en": "Troodon Egg", "zh": "伤齿龙蛋[Troodon Egg]"}
+{"key": "2993899644", "hash": 2993899644, "en": "Troodon Paralysis Poison", "zh": "伤齿龙麻痹毒素"}
+{"key": "940940278", "hash": 940940278, "en": "Tropeo (1)", "zh": "Tropeo (1)"}
+{"key": "652461157", "hash": 652461157, "en": "Tropeognathus", "zh": "脊颌翼龙"}
+{"key": "663137764", "hash": 663137764, "en": null, "zh": "脊颌翼龙图鉴"}
+{"key": "47708636", "hash": 47708636, "en": "Tropeognathus Egg", "zh": "脊颌翼龙蛋[Tropeognathus Egg]"}
+{"key": "2172893861", "hash": 2172893861, "en": "Tropeognathus Saddle", "zh": "脊颌翼龙鞍[Tropeognathus Saddle]"}
+{"key": "279233298", "hash": 279233298, "en": "Trophy", "zh": "战利品"}
+{"key": "2427770504", "hash": 2427770504, "en": "Trophy Base", "zh": "战利品底座"}
+{"key": "959434807", "hash": 959434807, "en": "Trophy Wall-Mount", "zh": "战利品壁挂[Trophy Wall-Mount]"}
+{"key": "1801844505", "hash": 1801844505, "en": "Tropical Crystal Wyvern", "zh": "热带水晶飞龙"}
+{"key": "2212639987", "hash": 2212639987, "en": "Tropical Crystal Wyvern Heir", "zh": "热带水晶飞龙后嗣"}
+{"key": "3195928260", "hash": 3195928260, "en": "Tropical Island North", "zh": "北部热带岛屿"}
+{"key": "1141229038", "hash": 1141229038, "en": "Tropical Island North (Easy)", "zh": "北部热带岛屿 (简单)"}
+{"key": "2624764611", "hash": 2624764611, "en": "Tropical Island South", "zh": "南部热带岛屿"}
+{"key": "776784118", "hash": 776784118, "en": "Tropical Island South (Easy)", "zh": "南部热带岛屿 (简单)"}
+{"key": "2795592703", "hash": 2795592703, "en": "Truth", "zh": "真相"}
+{"key": "2962556365", "hash": 2962556365, "en": "Try not to get burned as you search the volcanic hellscape for hidden points", "zh": "你将穿梭于炙热熔岩中寻找隐藏地点，小心不要被烫伤了。"}
+{"key": "1071224757", "hash": 1071224757, "en": "Try your luck and craft a random chibi-dino!", "zh": "来制作一个随机的袖珍恐龙试试手气吧！"}
+{"key": "376104003", "hash": 376104003, "en": null, "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是普通级别的！"}
+{"key": "4036345106", "hash": 4036345106, "en": null, "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是传说级别的！"}
+{"key": "2045143999", "hash": 2045143999, "en": null, "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是稀有级别的！"}
+{"key": "2781715426", "hash": 2781715426, "en": null, "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是非常稀有级别的！"}
+{"key": "3309364205", "hash": 3309364205, "en": null, "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是罕见级别的！"}
+{"key": "188892138", "hash": 188892138, "en": "Try your luck and craft a random chibi-dino!\nGauranteed to be either a new Turkey Trial chibi or a rare or better chibi!", "zh": "来制作一个随机的袖珍恐龙试试手气吧！\n保证是火鸡审判活动内的稀有级别的或更好的！"}
+{"key": "886467252", "hash": 886467252, "en": "Tumash Bay", "zh": "图马什湾"}
+{"key": "3467664398", "hash": 3467664398, "en": "Tumash Bay (Easy)", "zh": "图马什湾 (简单)"}
+{"key": "4132264666", "hash": 4132264666, "en": "Tumash Beach", "zh": "图马什海滩"}
+{"key": "2071091719", "hash": 2071091719, "en": "Tumash Cave", "zh": "图马什洞穴"}
+{"key": "71572006", "hash": 71572006, "en": "Tumash Deeps", "zh": "图马什深渊"}
+{"key": "5338438", "hash": 5338438, "en": "Tumash Edge", "zh": "图马什海岸边缘"}
+{"key": "790268403", "hash": 790268403, "en": "Tumash Jungle", "zh": "图马什丛林"}
+{"key": "2939205207", "hash": 2939205207, "en": "Tumash Point", "zh": "图马什岬角"}
+{"key": "2995567277", "hash": 2995567277, "en": "Tumash Sea", "zh": "图马什海"}
+{"key": "3889196903", "hash": 3889196903, "en": "Tumash Teeth", "zh": "图马什齿形山"}
+{"key": "2211414916", "hash": 2211414916, "en": "Tumash Temple", "zh": "图马什神庙"}
+{"key": "3450861072", "hash": 3450861072, "en": "Tumash Tunnel", "zh": "图马什隧道"}
+{"key": "675311616", "hash": 675311616, "en": "Tundra", "zh": "苔原"}
+{"key": "1362494536", "hash": 1362494536, "en": "Tundra Crossing", "zh": "苔原路口"}
+{"key": "3083292744", "hash": 3083292744, "en": "Tundra Zone 1", "zh": "苔原区 1"}
+{"key": "2775777190", "hash": 2775777190, "en": "Tundra Zone 2", "zh": "苔原区 2"}
+{"key": "500078787", "hash": 500078787, "en": "Tundra Zone 3", "zh": "苔原区 3"}
+{"key": "4085071057", "hash": 4085071057, "en": "Tundrafalls, 80% W", "zh": "苔原瀑布, 80% 风速"}
+{"key": "264548841", "hash": 264548841, "en": "Turkey Costume", "zh": "火鸡时装"}
+{"key": "778092028", "hash": 778092028, "en": "Turkey Hat", "zh": "火鸡帽"}
+{"key": "3951063048", "hash": 3951063048, "en": "Turkey Leg", "zh": "火鸡腿"}
+{"key": "1792791043", "hash": 1792791043, "en": "Turkey Swim Bottom", "zh": "火鸡泳裤"}
+{"key": "3614929261", "hash": 3614929261, "en": "Turkey Swim Top", "zh": "火鸡泳衣"}
+{"key": "3258140657", "hash": 3258140657, "en": "Turkey!", "zh": "火鸡"}
+{"key": "53498595", "hash": 53498595, "en": "TurkeyTrial_Common", "zh": "TurkeyTrial_Common"}
+{"key": "1182687115", "hash": 1182687115, "en": "TurkeyTrial_Rare", "zh": "TurkeyTrial_Rare"}
+{"key": "2041982863", "hash": 2041982863, "en": "Turn", "zh": "转"}
+{"key": "1390868491", "hash": 1390868491, "en": "Turn Off", "zh": "关闭"}
+{"key": "2424260758", "hash": 2424260758, "en": "Turn On", "zh": "打开"}
+{"key": "2808968923", "hash": 2808968923, "en": "Turn the hunter into the hunted as you track down an Injured Reaper King and harvest its Reaper Pheromone Gland.", "zh": "猎人变成了猎物。追踪一头受伤的死神国王，并取得它的死神信息素腺体。"}
+{"key": "1509847522", "hash": 1509847522, "en": "Turns out no one else had a better plan, so the wheels are in motion. I've already got teams working on the hangars and gathering resources while I hammer out the schematics.\n\nBuilding these MEKs is going to be one of the hardest things I've ever done, maybe the hardest. With the Gateway Project, I could use the Obelisks as a blueprint, but these are all me. Luckily, having an eidetic memory means I can call on everything I ever studied about robotics, so I'm not starting from scratch.\n\nBesides, this is my true Iove. They say constantly crunching away on a big project will make anyone burn out, but for me it feels like a dip in a lazarus pit. I live for the grind. ", "zh": "结果没人有更好的主意，所以就这么着了。我已经派出小组去建造机库并收集资源，而我来搞定设计图。\n\n建造这些机甲将会是我做过的最难的一件事了，或许是最难的。在星门计划中，我还可以参考方尖碑，但这次得全靠我自己。幸运的是，具有超忆症的我可以让我想起此前学习到的关于机器人的全部记忆，所以还不算从零开始。\n\n另外，这是我的真爱。他们说一个人如果一直负责大型项目会耗干这个人，但对于我来说这只是毛毛雨。因为我天生强大，不畏艰难。"}
+{"key": "4152721746", "hash": 4152721746, "en": "Turret's line of sight is blocked!", "zh": "炮塔因被挡住无法瞄准目标！"}
+{"key": "57582921", "hash": 57582921, "en": "Turrets", "zh": "炮塔"}
+{"key": "2198783204", "hash": 2198783204, "en": "Turtle", "zh": "淡水碳龟"}
+{"key": "408088689", "hash": 408088689, "en": "Turtle (1)", "zh": "Turtle (1)"}
+{"key": "1772392138", "hash": 1772392138, "en": "Turtle (1-2)", "zh": "Turtle (1-2)"}
+{"key": "1177372888", "hash": 1177372888, "en": "Turtle Egg", "zh": "淡水碳龟蛋[Turtle Egg]"}
+{"key": "2822101902", "hash": 2822101902, "en": "Turtle Reef", "zh": "海龟礁"}
+{"key": "4061547153", "hash": 4061547153, "en": "Turtleback Beach", "zh": "龟背海滩"}
+{"key": "2518133837", "hash": 2518133837, "en": "Turtleback Swamp", "zh": "龟背沼泽"}
+{"key": "78555032", "hash": 78555032, "en": "Turtlehead Beach", "zh": "龟头海滩"}
+{"key": "1622098244", "hash": 1622098244, "en": "Turtlehead Swamp", "zh": "龟头沼泽"}
+{"key": "177120870", "hash": 177120870, "en": "Turtlemouth Beach", "zh": "龟口海滩"}
+{"key": "3733265593", "hash": 3733265593, "en": "Turtlemouth Island", "zh": "龟口岛"}
+{"key": "3887635563", "hash": 3887635563, "en": "Turtlemouth Isle", "zh": "龟口岛"}
+{"key": "1408453355", "hash": 1408453355, "en": "Turtlemouth Point", "zh": "龟口岬角"}
+{"key": "38067469", "hash": 38067469, "en": "Turtleneck Flats", "zh": "龟颈平地"}
+{"key": "214704707", "hash": 214704707, "en": "Turtleshell Groves", "zh": "龟甲林"}
+{"key": "2388346204", "hash": 2388346204, "en": "Turtleshell Rock", "zh": "龟甲岩"}
+{"key": "727735078", "hash": 727735078, "en": "Tuskgor Beach", "zh": "獠牙海滩"}
+{"key": "3703571264", "hash": 3703571264, "en": "Tuskgor Coast", "zh": "獠牙海岸"}
+{"key": "2715766999", "hash": 2715766999, "en": "Tuskgor Drop", "zh": "獠牙水源"}
+{"key": "1234195981", "hash": 1234195981, "en": "Tuskgor Flats", "zh": "獠牙平地"}
+{"key": "1254578627", "hash": 1254578627, "en": "Tuskgor Lake", "zh": "獠牙湖"}
+{"key": "1572620449", "hash": 1572620449, "en": "Tuskgor Mountains", "zh": "獠牙山脉"}
+{"key": "1580144853", "hash": 1580144853, "en": "Tuskgor Sea", "zh": "獠牙海"}
+{"key": "2597714064", "hash": 2597714064, "en": "Tuskgor Slope", "zh": "獠牙斜坡"}
+{"key": "246382891", "hash": 246382891, "en": "Tuskgor Wedge", "zh": "獠牙沙漠边缘"}
+{"key": "2531718515", "hash": 2531718515, "en": "Tusks", "zh": "象牙"}
+{"key": "1019153414", "hash": 1019153414, "en": "Tusky Point", "zh": "獠牙尖岩"}
+{"key": "228608116", "hash": 228608116, "en": "Tuso", "zh": "托斯特巨鱿"}
+{"key": "1996132697", "hash": 1996132697, "en": "Tuso (1)", "zh": "Tuso (1)"}
+{"key": "138026648", "hash": 138026648, "en": "Tusoteuthis", "zh": "托斯特巨鱿"}
+{"key": "3720640571", "hash": 3720640571, "en": "Tusoteuthis Dossier", "zh": "托斯特巨鱿图鉴"}
+{"key": "366190093", "hash": 366190093, "en": "Tusoteuthis Saddle", "zh": "托斯特巨鱿鞍[Tusoteuthis Saddle]"}
+{"key": "1157847459", "hash": 1157847459, "en": "Tusoteuthis Tentacle", "zh": "托斯特巨鱿触手[Tusoteuthis Tentacle]"}
+{"key": "1117276428", "hash": 1117276428, "en": "Tutorial <RichColor Color=\"1,1,0,1\">01</>", "zh": "教程 <RichColor Color=\"1,1,0,1\">01</>"}
+{"key": "2231714677", "hash": 2231714677, "en": "Twin Tears (Medium)", "zh": "双子之泪 (中等)"}
+{"key": "463708577", "hash": 463708577, "en": "Twin Tears Drop", "zh": "双子泪滴"}
+{"key": "2704990844", "hash": 2704990844, "en": "Twin Tears Woodlands", "zh": "双泪林地"}
+{"key": "4277171684", "hash": 4277171684, "en": "Twin Watchers", "zh": "双子观察者"}
+{"key": "4158159944", "hash": 4158159944, "en": "Twisted Rock Gorge", "zh": "扭曲岩谷"}
+{"key": "3029338213", "hash": 3029338213, "en": "Twoshuk Bluff", "zh": "双树悬崖"}
+{"key": "36472206", "hash": 36472206, "en": "Twoshuk Forest", "zh": "双树森林"}
+{"key": "3919110770", "hash": 3919110770, "en": "Type", "zh": "类型"}
+{"key": "3050107342", "hash": 3050107342, "en": "Type:", "zh": "类型："}
+{"key": "441274022", "hash": 441274022, "en": "Tyrannosaurs Rocks", "zh": "暴龙岩"}
+{"key": "3776408520", "hash": 3776408520, "en": "Tyrannosaurus Arm", "zh": "霸王龙手臂[Tyrannosaurus Arm]"}
+{"key": "2193337600", "hash": 2193337600, "en": "Tyranosaurus Rex", "zh": "霸王龙"}
+{"key": "3717669004", "hash": 3717669004, "en": "U", "zh": "U"}
+{"key": "2191162600", "hash": 2191162600, "en": "UBER", "zh": "超级"}
+{"key": "2074123066", "hash": 2074123066, "en": "UI GENERAL SCALE:", "zh": "整体界面缩放比例："}
+{"key": "2943131296", "hash": 2943131296, "en": "UI ITEM SLOTS SCALE:", "zh": "物品栏界面缩放比例："}
+{"key": "3174663394", "hash": 3174663394, "en": "UNBAN", "zh": "解封"}
+{"key": "1483394267", "hash": 1483394267, "en": "UNCLAIMING CREATURES", "zh": "生物放生"}
+{"key": "4237517110", "hash": 4237517110, "en": "UNCONSCIOUS", "zh": "UNCONSCIOUS"}
+{"key": "3933541040", "hash": 3933541040, "en": "UNDERWATER OBJECTS DENSITY:", "zh": "水下物体密度："}
+{"key": "2545171517", "hash": 2545171517, "en": "UNEQUIP ITEM", "zh": "脱下物品"}
+{"key": "3744894965", "hash": 3744894965, "en": "UNLEARNED \nENGRAMS", "zh": "未学会的 \n印痕技能"}
+{"key": "3025340099", "hash": 3025340099, "en": "UNLEARNED ENGRAMS", "zh": "未学会的印痕技能"}
+{"key": "904745906", "hash": 904745906, "en": "UNLOCKED NOTES", "zh": "解锁的笔记"}
+{"key": "3001870980", "hash": 3001870980, "en": "UNTRACK ALL", "zh": "全部取消跟踪"}
+{"key": "4023757999", "hash": 4023757999, "en": "UPDATE MODS", "zh": "更新模组"}
+{"key": "4246268749", "hash": 4246268749, "en": "UPDATING...", "zh": "正在更新..."}
+{"key": "692788935", "hash": 692788935, "en": "UPLOAD\nCREATURE", "zh": "上传\n生物"}
+{"key": "1384672534", "hash": 1384672534, "en": "UPLOAD CREATURES DATA", "zh": "上传生物数据"}
+{"key": "293592229", "hash": 293592229, "en": "UPLOAD DINO", "zh": "上传恐龙"}
+{"key": "1437269974", "hash": 1437269974, "en": "UPLOAD SURVIVOR", "zh": "上传生存者"}
+{"key": "1926888025", "hash": 1926888025, "en": "UPLOAD SURVIVOR DATA", "zh": "上传生存者数据"}
+{"key": "2021303244", "hash": 2021303244, "en": "UPLOADED TAMED CREATURES", "zh": "已上传的驯养生物"}
+{"key": "413602415", "hash": 413602415, "en": "UPPER ARM", "zh": "上臂"}
+{"key": "3356893948", "hash": 3356893948, "en": "UPPER FACE SIZE", "zh": "眉骨大小"}
+{"key": "2680933335", "hash": 2680933335, "en": "UPPER LEG", "zh": "大腿"}
+{"key": "2825828185", "hash": 2825828185, "en": "USE", "zh": "使用"}
+{"key": "2773028700", "hash": 2773028700, "en": "USE CORPSE LOCATOR:", "zh": "使用尸体位置标记："}
+{"key": "3772143573", "hash": 3772143573, "en": "USE DYE & PAINT", "zh": "使用染料和图画"}
+{"key": "2514520623", "hash": 2514520623, "en": "USE ITEM", "zh": "使用物品"}
+{"key": "3694101513", "hash": 3694101513, "en": "USE SINGLEPLAYER SETTINGS:", "zh": "使用单人游戏设置："}
+{"key": "3232892453", "hash": 3232892453, "en": "USE SLOT ITEM 10:", "zh": "使用快捷栏10："}
+{"key": "2568696939", "hash": 2568696939, "en": "USE SLOT ITEM 1:", "zh": "使用快捷栏1："}
+{"key": "395588488", "hash": 395588488, "en": "USE SLOT ITEM 2:", "zh": "使用快捷栏2："}
+{"key": "3678286614", "hash": 3678286614, "en": "USE SLOT ITEM 3:", "zh": "使用快捷栏3："}
+{"key": "3522902543", "hash": 3522902543, "en": "USE SLOT ITEM 4:", "zh": "使用快捷栏4："}
+{"key": "491862673", "hash": 491862673, "en": "USE SLOT ITEM 5:", "zh": "使用快捷栏5："}
+{"key": "2480815474", "hash": 2480815474, "en": "USE SLOT ITEM 6:", "zh": "使用快捷栏6："}
+{"key": "1601453548", "hash": 1601453548, "en": "USE SLOT ITEM 7:", "zh": "使用快捷栏7："}
+{"key": "2253664064", "hash": 2253664064, "en": "USE SLOT ITEM 8:", "zh": "使用快捷栏8："}
+{"key": "1258172382", "hash": 1258172382, "en": "USE SLOT ITEM 9:", "zh": "使用快捷栏9："}
+{"key": "3954508439", "hash": 3954508439, "en": "USE:", "zh": "使用："}
+{"key": "2059827712", "hash": 2059827712, "en": "USER INTERFACE", "zh": "用户界面"}
+{"key": "1420369157", "hash": 1420369157, "en": "Uberraptor", "zh": "Uberraptor"}
+{"key": "2430204024", "hash": 2430204024, "en": "Udal Jungle", "zh": "尤德尔丛林"}
+{"key": "1089722879", "hash": 1089722879, "en": "Ugly Bronto Sweater", "zh": "难看的雷龙毛衣"}
+{"key": "1096531846", "hash": 1096531846, "en": "Ugly Bulbdog Sweater", "zh": "难看的灯泡犬毛衣"}
+{"key": "2569576504", "hash": 2569576504, "en": "Ugly Carno Sweater", "zh": "难看的牛龙毛衣"}
+{"key": "3070673881", "hash": 3070673881, "en": "Ugly Caroling Sweater", "zh": "难看的圣诞颂歌毛衣"}
+{"key": "3389855885", "hash": 3389855885, "en": "Ugly Chibi Sweater", "zh": "难看的恐龙宝宝毛衣"}
+{"key": "2956609589", "hash": 2956609589, "en": "Ugly Cornucopia Sweater", "zh": "难看的感恩节聚宝盆毛衣"}
+{"key": "569784136", "hash": 569784136, "en": "Ugly Dodo's Revenge Sweater", "zh": "难看的渡渡鸟复仇毛衣"}
+{"key": "3172192599", "hash": 3172192599, "en": "Ugly Foliage Friends Sweater", "zh": "难看的枫叶朋友毛衣"}
+{"key": "64752178", "hash": 64752178, "en": "Ugly Noglin Regift Sweater", "zh": "难看的诺格林礼物毛衣"}
+{"key": "1405278659", "hash": 1405278659, "en": "Ugly Raptor Claws Sweater", "zh": "难看的利爪迅猛龙毛衣"}
+{"key": "1476450911", "hash": 1476450911, "en": "Ugly Rockwell Sweater", "zh": "难看的罗克韦尔毛衣"}
+{"key": "1905275538", "hash": 1905275538, "en": "Ugly T-Rex Sweater", "zh": "难看的T-霸王龙毛衣"}
+{"key": "2613491488", "hash": 2613491488, "en": "Ugly Trike Sweater", "zh": "难看的三角龙毛衣"}
+{"key": "1528410022", "hash": 1528410022, "en": "Ugly Turkey Target Sweater", "zh": "难看的瞄准火鸡毛衣"}
+{"key": "1657249736", "hash": 1657249736, "en": "Uma actually seemed glad to see me back in my office again this morning.\n\nShe asked if I'd give her a full situation report on our biome decisions over dinner, and I was only too happy to cut out early for a fancy meal.\n\nFigured I'd earned that much, breaking up all those arguments over nematode diversity.\n\nUma even grinned when I shared my pain over ancho-rubbed ribeyes and merlot.\n\nHadn't even been sure one of them could smile, so that felt like a win.\n\nI spotted Yongki drinking by himself at the bar, and called him over to ask if they'd solved their perceptual foregrounding problem.\n\nThe kid seemed jittery around us. He's been working with transhumans longer than me, so what was that about?\n\nCouldn't tell if Uma didn't notice him squirming, was too polite to say anything about it, or didn't care either way.\n\nYou know what?\n\nBetter follow up on this.", "zh": "今天早上当尤玛看到我又回到办公室的时候，她看上去甚至挺高兴的。\n\n她问我能否在晚餐时给她全面地汇报一下我们有关生态圈的所有决策，而我非常乐意早早地下班去吃顿好的。\n\n我想这是我应得的，毕竟我解决了这么多有关线虫多样性的争论。\n\n当我在享用蘸满安秋辣椒的牛肋眼和墨尔乐红葡萄酒的时候，我和她分享了我的烦恼，这让甚至让她露出了笑容。\n\n我甚至不确定神人还会微笑，所以感觉我是赚到了。\n\n我看到永吉一个人在吧台喝闷酒，所以我把他拉了过来，并问道他们是否已经解决了感知前景化的问题。\n\n那个孩子跟我们在一起的时候看起来有些紧张。他和神人合作的时间要比我长，所以到底是出了什么问题？\n\n不知道尤玛是没有注意到他有些坐立不安，还是出于礼貌没有询问，或是干脆就不在乎。\n\n尤玛，你知道吗？\n\n这件事最好跟进一下。"}
+{"key": "2599495288", "hash": 2599495288, "en": "Uma reintegrates me one last time in the simulation of my ruined office, so she can ask what Yongki’s last words were to me and finish her post mortem.\n\nI think I feel sorry to disappoint her...\n\nThere wasn't time for my neural interface to record whatever the kid said.\n\nI throw the question back at her, and ask what he said when he resigned.\n\nUma says Yongki hated that he couldn't stop her kind from resurrecting his family in some strange future-a future that wasn't theirs.\n\nThere's no recognizable human emotion on her avatar's face, but maybe that's just a glitch in my emulated perception.\n\nThen Uma surprises me by apologizing-for keeping secrets, and for failing to keep me safe.\n\nShe thanks me for all the work I've done for Genesis, and wishes future versions of me better luck when and wherever they wake up.\n\nI tell her, \"Don't worry about me-I'm a survivor.\"\n\nThat actually gets a smile out of her.\n\nI try to hold onto this feeling as she shuts me down.", "zh": "尤玛最后一次在我那被炸毁的办公室的模拟场景中重组了我，这样她就可以问我永吉的遗言到底是什么，然后完成她的尸检报告。\n\n我想我很遗憾要让她失望了...\n\n我的神经接口没有足够的时间来记录那个孩子到底说了什么。\n\n我把相同的问题抛回给了她，我反问尤玛说永吉在向她辞职时又说了些什么。\n\n尤玛说永吉痛恨自己不能阻止像她这样的人在某个奇怪的未来复活他的家人，而这个未来却根本不属于他们。\n\n在尤玛的虚拟化身的脸上没有任何可以辨识出来的人类情感，但这也有可能只是我的模拟感知中的一个故障。\n\n尤玛向我道歉说自己不该守口如瓶，而且最终也没能保护好我，这让我感到惊讶。\n\n她感谢我为创世纪付出的所有努力，并且祝愿未来版本的我不论在何时何地醒来都能一路顺风。\n\n我告诉他：“不用为我操心——我可是个生存者。”\n\n这句话竟然真的让她的脸上露出了笑容。\n\n在她关闭我的时候我试图去抓住这种感觉。"}
+{"key": "446651893", "hash": 446651893, "en": "Uma's been after me to choose some team leads, so I've been scanning her shortlist for standouts.\n\nAlesya's thesis work, \"Environmental Transport of Energetic Compounds,\" jumped out at me...\n\nIt keeps me up at night knowing I designed munitions that permanently poisoned battlefields, so I'd love to promote someone into central planning who understands how to keep that Element junk from polluting our biomes.\n\nHer high-level military clearance with the Terran Federation doesn't hurt either.\n\nI'd feel better with that whiz kid Yongki running our engram reconstruction project, too.\n\nHe's a humanist zealot, so I think it's safe to assume his genius is all-natural and not from enhancement.\n\nNothing against Uma or the rest of them, but I'd rather have a regular human building our brain bank.\n\nYeah...better hold this upload. In fact, keep my journal local-only going forward, unless I say it's okay to commit any new entries.", "zh": "最近尤玛一直在催我挑选一些小队的领导人，所以我最近都在扫描她的入选名单，寻找其中出类拔萃的人。\n\n阿蕾西亚的论文成果，《能源化合物的环境迁移》，一下就吸引了我...\n\n我知道是我设计了那些永久性污染了战场的弹药，而这个想法常常让我彻夜难眠，所以我很乐意把一个理解并知道如何防止能量元素垃圾污染我们的生态圈的人提拔到中央决策圈中。\n\n她那来自地星联邦的高等级军事许可也不是什么问题。\n\n有那个神童永吉在管理我们的印痕重建项目，同样我感觉好多了。\n\n他是个纯人类主义的狂热分子，所以我想我应该可以认定他的天赋是与生俱来的，而不是后天强化过的。\n\n我对尤玛和其他人并没有什么负面的想法，但是我宁愿让普通的人类来搭建我们的大脑库。\n\n对...最好还是别急着上传这份记录。事实上，从今往后我应该只把我的笔记保存到本地，除非我确认过上传新的纪录是没有问题的。"}
+{"key": "1520381277", "hash": 1520381277, "en": null, "zh": "无法释放：已达驯服上限"}
+{"key": "918984419", "hash": 918984419, "en": "Unassembled Enforcer", "zh": "未组装的执行者"}
+{"key": "2653587990", "hash": 2653587990, "en": "Unassembled Exo-Mek", "zh": "未组装的Exo-机甲[Unassembled Exo-Mek]"}
+{"key": "2616044668", "hash": 2616044668, "en": "Unassembled Mek", "zh": "未组装的机甲[Unassembled Mek]"}
+{"key": "3728405059", "hash": 3728405059, "en": "Unassembled TEK Hover Skiff", "zh": "未组装的泰克悬浮艇[Unassembled TEK Hover Skiff]"}
+{"key": "169296849", "hash": 169296849, "en": "Unbelievable! The artifact perfectly fits one of the slots in the platform's pedestal. How did I not notice that right away? I really am a dipstick.\n\nSo if this key, such as it is, was acquired by activating one obelisk, then it follows that the other two keys can be obtained by activating the other two obelisks. Then, with all three keys, maybe this platform will lead to whatever is controlling the Island's ecosystem. \n\nIf the other obelisks work the way that the first one did, that means I need to find a whole mess of artifacts first, and I don't think I can do that alone...", "zh": "令人难以置信！这个上古神器和台子上的槽位完美契合。我怎么会没有第一时间意识到呢？我真是个笨蛋。\n\n如果说通过激活方尖碑获得的这玩意儿是把钥匙，那么另外两把钥匙应该就需要去激活其他两个方尖碑。集齐三把钥匙后，也许可以在这个平台上打开通往控制孤岛生态系统密室的大门。\n\n如果其他方尖碑的运作方式和第一个一样，就说明我只需要先找齐一堆乱七八糟的东西，但是我不觉得我有这个能力……"}
+{"key": "3552773979", "hash": 3552773979, "en": null, "zh": "见了鬼了。 这些盲目偶像崇拜的蠢货是不是都傻了？ 长年累月的酷暑，是不是已经把他们的脑子搞坏了？\n\n我终于获准参观修道院的内部密室，你瞧，它们就在那里。 这些发光上古神器就摆在下方那群向我抗议的原始人前的祭坛上，就像我在岛下的洞穴中发现的一样。 然而，这些傻瓜没有利用它们，甚至没有研究它们，而是向它们祈祷！\n\n这些上古神器的真正价值在这些傻瓜手里根本展现不出来。毕竟是神器啊！"}
+{"key": "1732187246", "hash": 1732187246, "en": "Uncanny (Very Hard)", "zh": "异常之地 (非常困难)"}
+{"key": "2055916413", "hash": 2055916413, "en": "Uncanny Hollow", "zh": "诡异山谷"}
+{"key": "396209644", "hash": 396209644, "en": "Unclaim ", "zh": "放生 "}
+{"key": "3403725516", "hash": 3403725516, "en": "Uncle Sam Hat", "zh": "山姆大叔帽"}
+{"key": "637411554", "hash": 637411554, "en": "Uncommon", "zh": "不常见"}
+{"key": "646124634", "hash": 646124634, "en": "Uncommon Resources", "zh": "不常见资源"}
+{"key": "1773281180", "hash": 1773281180, "en": "Unconscious", "zh": "昏迷"}
+{"key": "2597038642", "hash": 2597038642, "en": "Under", "zh": "Under"}
+{"key": "1861541599", "hash": 1861541599, "en": "Under Belly and Highlights", "zh": "下腹部和高光"}
+{"key": "2253208843", "hash": 2253208843, "en": "Under Desert Titan's Gravity", "zh": "位于沙漠泰坦的重力影响下"}
+{"key": "3114198367", "hash": 3114198367, "en": "Under the Ice", "zh": "冰层之下"}
+{"key": "2288268860", "hash": 2288268860, "en": "UnderBelly", "zh": "下腹"}
+{"key": "2459461175", "hash": 2459461175, "en": "Underbelly", "zh": "下腹部"}
+{"key": "122287570", "hash": 122287570, "en": "Underbelly ", "zh": "下腹部 "}
+{"key": "1711212460", "hash": 1711212460, "en": "Underbelly and Highlights", "zh": "下腹部和高光"}
+{"key": "861605216", "hash": 861605216, "en": "Underbelly and Wing Highlights", "zh": "下腹部和翅膀高光"}
+{"key": "1044333625", "hash": 1044333625, "en": "Underbody", "zh": "底部"}
+{"key": "2566537302", "hash": 2566537302, "en": "Underneath", "zh": "地下"}
+{"key": "2940884108", "hash": 2940884108, "en": "Underpass", "zh": "地下通道"}
+{"key": "2206377713", "hash": 2206377713, "en": "Underside", "zh": "底面"}
+{"key": "1337939618", "hash": 1337939618, "en": "Underwater", "zh": "水下"}
+{"key": "265256117", "hash": 265256117, "en": "Underwater Cave", "zh": "水下洞穴"}
+{"key": "2250233470", "hash": 2250233470, "en": "Underwater Mine", "zh": "水雷"}
+{"key": "278558381", "hash": 278558381, "en": "Underworld Ocean", "zh": "地下世界海洋"}
+{"key": "3815981833", "hash": 3815981833, "en": "Unicorn", "zh": "独角兽"}
+{"key": "4064556218", "hash": 4064556218, "en": "Unicorn (1)", "zh": "Unicorn (1)"}
+{"key": "3655896968", "hash": 3655896968, "en": "Universal food. Some dino will REALLY like it", "zh": "普通食物。一些恐龙真的很喜欢。"}
+{"key": "1620656720", "hash": 1620656720, "en": "Unkown", "zh": "未知"}
+{"key": "1937449211", "hash": 1937449211, "en": "Unnamed Mission", "zh": "未命名的任务"}
+{"key": "3473469935", "hash": 3473469935, "en": "Unoccupied Nest", "zh": "未被占用的巢穴"}
+{"key": "43833992", "hash": 43833992, "en": "Unpowered", "zh": "无动力"}
+{"key": "1004007910", "hash": 1004007910, "en": "Unrefined Element.", "zh": "未精炼的元素。"}
+{"key": "2010019562", "hash": 2010019562, "en": "Unscaled Mountain", "zh": "无鳞山"}
+{"key": "2558334867", "hash": 2558334867, "en": "Unsort Items", "zh": "未整理的物品"}
+{"key": "2162449004", "hash": 2162449004, "en": "Unsorted 1-offs (Quantity)", "zh": "未分类的一次性（数量）"}
+{"key": "919958857", "hash": 919958857, "en": "Unstable Element", "zh": "不稳定的能量元素[Unstable Element]"}
+{"key": "559816769", "hash": 559816769, "en": "Unstable Element Shard", "zh": "不稳定的元素碎片[Unstable Element Shard]"}
+{"key": "333152855", "hash": 333152855, "en": "Up", "zh": "向上"}
+{"key": "3653171930", "hash": 3653171930, "en": "Up until now, the images I've been seeing have been brief and disconnected, like a collage, but this last dream was different. It was a full, coherent vision - if it a bit abstract.\n\nIn it, I saw violet fingers clawing at bedrock, knuckle deep in soil. They reached further, stretching, splitting and spreading like a web as stone crumbled beneath them, until at last they found a molten heart, its cadence soft and steady. Without pity, they grasped it in their twisting tendrils and squeezed. The heart's rhythm slowed, then stopped altogether, and at last it turned to cold, lifeless stone.\n\nAs the heart died, strings of shadow shot from the violet fingers. I traced the them across cracked and drying flesh, and when the strands ended I saw it - an army of monstrous shadows, hunting for even the smallest glimmer of light. And they were marching right towards me.", "zh": "到现在为止，我所看到过的图像都是简单而且不连贯的，就像是拼贴画一样，但是刚刚这个梦不一样。它是一个完整、连续的画面——虽然有一点抽象。\n\n在梦中，我看到紫色的手指在基岩上抓挠，深深地埋入了土壤。它们变得越来越长，伸长、分散并传播开来，就像一张网一样，岩石都被它们碾碎了。\n\n最终它们找到了一颗液态的心脏，它正发出柔和又稳定的韵律。它们用扭曲的触手抓住了那颗心，然后挤压着它，毫无怜悯之意。那颗心脏的跳动变慢了，然后完全停止了，最后变成了一颗冰冷、毫无生气的石头。\n\n心脏死去后，一束束暗影从紫色的手指中射了出来。我追踪着他们，穿过了破碎干裂的血肉，在暗影汇聚的地方我看到了它——一支由骇人的暗影组成的军队，正在追捕着哪怕是最微弱的一丝光芒。而它们正朝着我进军。"}
+{"key": "55706981", "hash": 55706981, "en": "Uploading <MAP> for debugging purposes...  0%", "zh": "正在上传<MAP>用于调试...  0%"}
+{"key": "1213685912", "hash": 1213685912, "en": "Uploading Item To ARK...", "zh": "正上传物品到方舟…"}
+{"key": "1843462489", "hash": 1843462489, "en": "Upper Dagmar Lake", "zh": "达格玛湖高地"}
+{"key": "2073294376", "hash": 2073294376, "en": "Upper Hidana", "zh": "北希达纳"}
+{"key": "730111667", "hash": 730111667, "en": "Upper Highlands", "zh": "内陆高原"}
+{"key": "3593828975", "hash": 3593828975, "en": "Upper Mushroom Forest (Medium)", "zh": "上层蘑菇森林 (中等)"}
+{"key": "360921521", "hash": 360921521, "en": "Upper Pelagornis Bay", "zh": "伪齿鸟湾高地"}
+{"key": "1442331283", "hash": 1442331283, "en": "Upper Vecna", "zh": "上层维克那"}
+{"key": "3390253431", "hash": 3390253431, "en": "UpperShell", "zh": "UpperShell"}
+{"key": "1072237966", "hash": 1072237966, "en": "Urwald Swamp", "zh": "原始森林沼泽"}
+{"key": "4046092849", "hash": 4046092849, "en": "Use", "zh": "使用"}
+{"key": "2440978608", "hash": 2440978608, "en": "Use Dye", "zh": "使用染料"}
+{"key": "2512314560", "hash": 2512314560, "en": "Use Gaussian Blur", "zh": "使用高斯模糊"}
+{"key": "2334666517", "hash": 2334666517, "en": "Use Last Pin", "zh": "使用上次的密码"}
+{"key": "4020724872", "hash": 4020724872, "en": "Use Mutagel In Last Slot To Initiate Hacking", "zh": "使用物品栏0号位上的诱变凝胶来启动黑客攻击"}
+{"key": "3370614663", "hash": 3370614663, "en": "Use Net Gun", "zh": "使用网枪"}
+{"key": "3583568749", "hash": 3583568749, "en": "Use a filled fish basket in the last item slot to tame with a fish with a quality of at least ", "zh": "Use a filled fish basket in the last item slot to tame with a fish with a quality of at least "}
+{"key": "1279098783", "hash": 1279098783, "en": "Use admin terminals to drop Rockwell's firewalls between you and the Bioreactor Controller", "zh": "使用管理终端在你和生物反应控制器之间放置针对罗克韦尔的防火墙"}
+{"key": "2326859212", "hash": 2326859212, "en": "Use on a Smithy-crafted item in need of repairing and you can repair it on the go within any inventory, at a higher cost of resources.", "zh": "用于随身修复由铁匠台制造的物品，修理所需的材料略微增多。"}
+{"key": "3526406320", "hash": 3526406320, "en": "Use resource", "zh": "使用资源"}
+{"key": "558470352", "hash": 558470352, "en": "Use the terminal so HLN-A can unlock your admin priviledges", "zh": "使用终端，以便HLN-A可以解锁您的管理权限"}
+{"key": "2360236364", "hash": 2360236364, "en": "Use this item to assemble a new Enforcer!", "zh": "用来组装执行者的图纸！"}
+{"key": "1405054321", "hash": 1405054321, "en": "Use this item to assemble a new Mek!", "zh": "用来组装机甲的图纸！"}
+{"key": "455562091", "hash": 455562091, "en": "Use this item to spawn a dino!", "zh": "可召唤一只恐龙！"}
+{"key": "612740511", "hash": 612740511, "en": "Use this on a Parasaurolophus saddle to ride in posh style.", "zh": "用在副栉龙鞍上。给人一种时髦的感觉。"}
+{"key": "425754644", "hash": 425754644, "en": "Use this on a Thorny Dragon saddle to ride in nomadic style.", "zh": "用在棘蜥鞍上。给人一种飘泊不定的感觉。"}
+{"key": "569054162", "hash": 569054162, "en": "Use this on a human to extract their blood for transfusion.", "zh": "将这个用在人身上来提取血液"}
+{"key": "242511384", "hash": 242511384, "en": "Use this spectrally spooky costume to get your <Dino> into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的<Dino>拥有节日的气氛！"}
+{"key": "656536325", "hash": 656536325, "en": "Use this spectrally spooky costume to get your Basilisk into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的毒蜥拥有节日的气氛！"}
+{"key": "203785747", "hash": 203785747, "en": "Use this spectrally spooky costume to get your Bulbdog into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的灯泡犬拥有节日的气氛！"}
+{"key": "1163711405", "hash": 1163711405, "en": "Use this spectrally spooky costume to get your Direwolf into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的恐狼拥有节日的气氛！"}
+{"key": "920745813", "hash": 920745813, "en": "Use this spectrally spooky costume to get your Mantis into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的螳螂拥有节日的气氛！"}
+{"key": "4100805132", "hash": 4100805132, "en": "Use this spectrally spooky costume to get your Reaper into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的死神拥有节日的气氛！"}
+{"key": "3954263999", "hash": 3954263999, "en": "Use this spectrally spooky costume to get your Rex into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的霸王龙拥有节日的气氛！"}
+{"key": "386636170", "hash": 386636170, "en": "Use this spectrally spooky costume to get your Snow Owl into the spirit of the season!", "zh": "使用这件幽灵般诡异的服装，让你的雪鸮拥有节日的气氛！"}
+{"key": "3764824754", "hash": 3764824754, "en": "Use this to communicate securely over great distances.", "zh": "用于远距离安全通信"}
+{"key": "3507683133", "hash": 3507683133, "en": "Use this to completely disable building in\nspecific resource-rich areas, in particular \nsetup on TheIsland around the major\nmountains.", "zh": "使用后可以完全禁止在\n特定资源点放置建筑物。\n例如孤岛中的山峰。"}
+{"key": "3831952352", "hash": 3831952352, "en": "Use this to find which direction you are travelling.", "zh": "用这个找到你要去的方向"}
+{"key": "3040593286", "hash": 3040593286, "en": "Use this to generate a portal to Aberration's Guardian.", "zh": "使用并召唤畸变的守卫者。"}
+{"key": "3460772009", "hash": 3460772009, "en": "Use this to generate a portal to Asgard. \n\nAsgard is known for its peacefull wide planes and colorfull biomes. This is what they call a paradise, isn't it?", "zh": "使用并传送至阿斯加德。\n\n阿斯加德以其宽阔的平原和多彩的生物群落而闻名。这里就是大家所说的天堂，不是吗？"}
+{"key": "1802619916", "hash": 1802619916, "en": "Use this to generate a portal to Fenrisúlfr (Easy).", "zh": "使用并召唤芬里尔巨狼（简单）。"}
+{"key": "1837135433", "hash": 1837135433, "en": "Use this to generate a portal to Fenrisúlfr (Hard).", "zh": "使用并召唤芬里尔巨狼（困难）。"}
+{"key": "3532151666", "hash": 3532151666, "en": "Use this to generate a portal to Fenrisúlfr (Medium).", "zh": "使用并召唤芬里尔巨狼（中等）。"}
+{"key": "4224059633", "hash": 4224059633, "en": "Use this to generate a portal to Fenrisúlfr.", "zh": "使用并召唤芬里尔巨狼。"}
+{"key": "953556881", "hash": 953556881, "en": "Use this to generate a portal to Jotunheim. \n\nJotunheim is known for extreme cold and low survival rate. Get ready for a challenge!", "zh": "使用并传送至约顿海姆。\n\n约顿海姆以极度的严寒和低存活率而著称。做好迎接挑战的准备！"}
+{"key": "3819214061", "hash": 3819214061, "en": "Use this to generate a portal to Midgard.", "zh": "使用并传送至米德加德。"}
+{"key": "2886808516", "hash": 2886808516, "en": "Use this to generate a portal to Midgard. ", "zh": "使用并传送至米德加德。"}
+{"key": "1718652685", "hash": 1718652685, "en": "Use this to generate a portal to Ragnarok's Guardians.", "zh": "使用并召唤仙境的守卫者。"}
+{"key": "3789371694", "hash": 3789371694, "en": "Use this to generate a portal to Ragnarok's Guardians. (Hard)", "zh": "使用并召唤仙境的守卫者（困难）。"}
+{"key": "2740916190", "hash": 2740916190, "en": "Use this to generate a portal to Ragnarok's Guardians. (Medium)", "zh": "使用并召唤仙境的守卫者（中等）。"}
+{"key": "1951020479", "hash": 1951020479, "en": "Use this to generate a portal to Scorched Earth's Ultimate Life Forms.", "zh": "使用并召唤焦土的守卫者。"}
+{"key": "3146598845", "hash": 3146598845, "en": "Use this to generate a portal to The Center's Guardians.", "zh": "使用并召唤中心岛的守卫者。"}
+{"key": "2166029849", "hash": 2166029849, "en": "Use this to generate a portal to The Center's Guardians. (Hard)", "zh": "使用并召唤中心岛的守卫者（困难）。"}
+{"key": "2956111358", "hash": 2956111358, "en": "Use this to generate a portal to The Center's Guardians. (Medium)", "zh": "使用并召唤中心岛的守卫者（中等）。"}
+{"key": "2222282116", "hash": 2222282116, "en": "Use this to generate a portal to Valhalla.", "zh": "使用并传送至瓦尔哈拉。"}
+{"key": "3654861614", "hash": 3654861614, "en": "Use this to generate a portal to Vanaheim.\n\nVanaheim is known for its untouched nature and variety of different creatures", "zh": "使用并传送至瓦纳海姆。\n\n瓦纳海姆以其原生态的各种自然生物而闻名。"}
+{"key": "769171453", "hash": 769171453, "en": "Use this to generate a portal to Yggdrasil.", "zh": "使用并传送至世界之树。"}
+{"key": "3581179216", "hash": 3581179216, "en": "Use this to generate a portal to a boss.", "zh": "使用并召唤一个Boss。"}
+{"key": "3910951105", "hash": 3910951105, "en": "Use this to generate a portal to the Broodmother (Easy).", "zh": "使用并召唤育母蜘蛛传送门（简单）。"}
+{"key": "4025342596", "hash": 4025342596, "en": "Use this to generate a portal to the Broodmother (Hard).", "zh": "使用并召唤育母蜘蛛传送门（困难）。"}
+{"key": "3429650424", "hash": 3429650424, "en": "Use this to generate a portal to the Broodmother (Medium).", "zh": "使用并召唤育母蜘蛛传送门（中等）。"}
+{"key": "3683194198", "hash": 3683194198, "en": "Use this to generate a portal to the Broodmother.", "zh": "使用并召唤育母蜘蛛传送门。"}
+{"key": "308373036", "hash": 308373036, "en": "Use this to generate a portal to the Crystal Wyvern Queen (Easy).", "zh": "使用并召唤水晶飞龙女皇传送门（简单）。"}
+{"key": "345037929", "hash": 345037929, "en": "Use this to generate a portal to the Crystal Wyvern Queen (Hard).", "zh": "使用并召唤水晶飞龙女皇传送门（困难）。"}
+{"key": "1060189473", "hash": 1060189473, "en": "Use this to generate a portal to the Crystal Wyvern Queen (Medium).", "zh": "使用并召唤水晶飞龙女皇传送门（中等）。"}
+{"key": "722577671", "hash": 722577671, "en": "Use this to generate a portal to the Crystal Wyvern Queen.", "zh": "使用并召唤水晶飞龙女皇传送门。"}
+{"key": "937095699", "hash": 937095699, "en": "Use this to generate a portal to the Dinopithecus King (Easy).", "zh": "使用并召唤恐狒国王传送门（简单）。"}
+{"key": "824920150", "hash": 824920150, "en": "Use this to generate a portal to the Dinopithecus King (Hard).", "zh": "使用并召唤恐狒国王传送门（困难）。"}
+{"key": "24601885", "hash": 24601885, "en": "Use this to generate a portal to the Dinopithecus King (Medium).", "zh": "使用并召唤恐狒国王传送门（中等）。"}
+{"key": "1554800231", "hash": 1554800231, "en": "Use this to generate a portal to the Dinopithecus King.", "zh": "使用并召唤恐狒国王传送门。"}
+{"key": "3587847860", "hash": 3587847860, "en": "Use this to generate a portal to the Dragon (Easy).", "zh": "使用并召唤喷火龙传送门（简单）。"}
+{"key": "3542846705", "hash": 3542846705, "en": "Use this to generate a portal to the Dragon (Hard).", "zh": "使用并召唤喷火龙传送门（困难）。"}
+{"key": "3417941167", "hash": 3417941167, "en": "Use this to generate a portal to the Dragon (Medium).", "zh": "使用并召唤喷火龙传送门（中等）。"}
+{"key": "2360200065", "hash": 2360200065, "en": "Use this to generate a portal to the Dragon.", "zh": "使用并召唤喷火龙传送门。"}
+{"key": "891708836", "hash": 891708836, "en": "Use this to generate a portal to the Fenrir (Easy).", "zh": "使用并召唤芬里尔（简单）传送门。"}
+{"key": "869785569", "hash": 869785569, "en": "Use this to generate a portal to the Fenrir (Hard).", "zh": "使用并召唤芬里尔（困难）传送门。"}
+{"key": "4022040595", "hash": 4022040595, "en": "Use this to generate a portal to the Fenrir (Medium).", "zh": "使用并召唤芬里尔（中等）传送门。"}
+{"key": "260042373", "hash": 260042373, "en": "Use this to generate a portal to the Guardian's Sanctuary (Easy).", "zh": "使用并召唤进入守卫者的圣殿（简单）。"}
+{"key": "160322752", "hash": 160322752, "en": "Use this to generate a portal to the Guardian's Sanctuary (Hard).", "zh": "使用并召唤进入守卫者的圣殿（困难）。"}
+{"key": "2422627787", "hash": 2422627787, "en": "Use this to generate a portal to the Guardian's Sanctuary (Medium).", "zh": "使用并召唤进入守卫者的圣殿（中等）。"}
+{"key": "1804151088", "hash": 1804151088, "en": "Use this to generate a portal to the Manticore (Easy).", "zh": "使用并召唤狮身蝎尾兽传送门（简单）。"}
+{"key": "1836618613", "hash": 1836618613, "en": "Use this to generate a portal to the Manticore (Hard).", "zh": "使用并召唤狮身蝎尾兽传送门（困难）。"}
+{"key": "2830307204", "hash": 2830307204, "en": "Use this to generate a portal to the Manticore (Medium).", "zh": "使用并召唤狮身蝎尾兽传送门（中等）。"}
+{"key": "669251061", "hash": 669251061, "en": "Use this to generate a portal to the Megapithecus (Easy).", "zh": "使用并召唤银背金刚传送门（简单）。"}
+{"key": "554848176", "hash": 554848176, "en": "Use this to generate a portal to the Megapithecus (Hard).", "zh": "使用并召唤银背金刚传送门（困难）。"}
+{"key": "3271210642", "hash": 3271210642, "en": "Use this to generate a portal to the Megapithecus (Medium).", "zh": "使用并召唤银背金刚传送门（中等）。"}
+{"key": "260948281", "hash": 260948281, "en": "Use this to generate a portal to the Megapithecus.", "zh": "使用并召唤银背金刚传送门。"}
+{"key": "2923076415", "hash": 2923076415, "en": "Use this to replace lost blood.  Restores Health over time.", "zh": "用这个补充流失的血液。生命值逐渐恢复。"}
+{"key": "1195693482", "hash": 1195693482, "en": "Use this to summon Alpha King Titan.", "zh": "使用并召唤君王泰坦（困难）。"}
+{"key": "3244917614", "hash": 3244917614, "en": "Use this to summon Beta King Titan.", "zh": "使用并召唤君王泰坦（中等）。"}
+{"key": "2045850807", "hash": 2045850807, "en": "Use this to summon Gamma King Titan.", "zh": "使用并召唤君王泰坦（简单）。"}
+{"key": "1374927967", "hash": 1374927967, "en": "Use this to summon the Desert Titan.", "zh": "使用并召唤沙漠泰坦。"}
+{"key": "1890521515", "hash": 1890521515, "en": "Use this to summon the Forest Titan.", "zh": "使用并召唤森林泰坦。"}
+{"key": "4160333294", "hash": 4160333294, "en": "Use this to summon the Ice Titan.", "zh": "使用并召唤冰原泰坦。"}
+{"key": "2027114458", "hash": 2027114458, "en": "Use this while falling to slow your fall. Jump while parachuting to deactivate it.", "zh": "降落时用这个减速，开伞时按跳跃键取消"}
+{"key": "3921380262", "hash": 3921380262, "en": "Use to climb up or down tall structures.", "zh": "用来爬上或爬下高层建筑物"}
+{"key": "2468893392", "hash": 2468893392, "en": "Use to deploy a Hoversail.", "zh": "用于部署泰克悬停帆。"}
+{"key": "3847415997", "hash": 3847415997, "en": "Use to put Hoversail away.", "zh": "用于放置泰克悬停帆。"}

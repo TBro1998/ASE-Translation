@@ -1,0 +1,214 @@
+{"key": "502888247", "hash": 502888247, "en": "Transfer Survivor", "zh": "传送生存者"}
+{"key": "3479802941", "hash": 3479802941, "en": "Transfer Tribe Ownership", "zh": "转让部落所有权"}
+{"key": "3512792956", "hash": 3512792956, "en": "Transfer failed. Please try again.", "zh": "传输失败。 请再试一次。"}
+{"key": "1330405885", "hash": 1330405885, "en": "Transferring Character", "zh": "正在传送角色"}
+{"key": "3876396019", "hash": 3876396019, "en": "Tribe", "zh": "部落"}
+{"key": "2167525845", "hash": 2167525845, "en": "Tribe %i", "zh": "部落%i"}
+{"key": "119028306", "hash": 119028306, "en": "Tribe %s Tamed %s %s!", "zh": "部落%s驯养了%s%s！"}
+{"key": "304899894", "hash": 304899894, "en": "Tribe %s, ID %llu: %s)", "zh": "部落%s, ID %llu: %s)"}
+{"key": "821382989", "hash": 821382989, "en": "Tribe '%s' has accepted War with your Tribe!", "zh": "部落%s接受了你们部落的宣战！"}
+{"key": "1744489273", "hash": 1744489273, "en": "Tribe '%s' has rejected War with your Tribe!", "zh": "部落%s拒绝了你们部落的宣战！"}
+{"key": "343494303", "hash": 343494303, "en": "Tribe '%s' requests War with your Tribe!", "zh": "部落%s发起了你们部落的宣战！"}
+{"key": "662685719", "hash": 662685719, "en": "Tribe Activation Rank: %i", "zh": "\n 使用等级: %i"}
+{"key": "506238269", "hash": 506238269, "en": "Tribe Eliminated", "zh": "被消灭的部落"}
+{"key": "2781142588", "hash": 2781142588, "en": "Tribe Inventory Rank: %i", "zh": "\n 物品栏等级: %i"}
+{"key": "1738440048", "hash": 2559905959, "en": "Tribe Owner was changed to <RichColor Color=\"0, 1, 1, 1\">%s</>!", "zh": "部落长变更为<RichColor Color=\"0, 1, 1, 1\">%s</>！"}
+{"key": "688127006", "hash": 688127006, "en": "Tribe War with '%s' has begun!!!", "zh": "与%s的宣战开始！"}
+{"key": "2703132780", "hash": 2703132780, "en": "Tribe War with '%s' has ended!!", "zh": "与%s的宣战结束！"}
+{"key": "1126277047", "hash": 1126277047, "en": "Tribe of ", "zh": "部落 "}
+{"key": "3140391240", "hash": 3140391240, "en": "Tribe of %s", "zh": "%s的部落"}
+{"key": "3813338222", "hash": 3813338222, "en": "Tribe: ", "zh": "部落: "}
+{"key": "1843943110", "hash": 1843943110, "en": "Tribe: %s", "zh": "部落：%s"}
+{"key": "2136086752", "hash": 2136086752, "en": "Tribemember ", "zh": "部落成员 "}
+{"key": "2830722988", "hash": 2830722988, "en": "Trouble Connecting", "zh": "无法连接"}
+{"key": "2493165263", "hash": 2493165263, "en": "UNEQUIP", "zh": "取消装备"}
+{"key": "238875774", "hash": 238875774, "en": "UNOFFICIAL", "zh": "非官方服务器"}
+{"key": "2472487029", "hash": 2472487029, "en": "UNOFFICIAL PC SESSIONS", "zh": "非官方电脑游戏"}
+{"key": "2737476202", "hash": 2737476202, "en": "UNSELECT ITEM", "zh": "取消选中物品"}
+{"key": "3462359032", "hash": 3462359032, "en": "UNSORT", "zh": "未整理"}
+{"key": "3645590918", "hash": 3645590918, "en": "UNSORTED", "zh": "未整理"}
+{"key": "2998649292", "hash": 2998649292, "en": "UNUSED", "zh": "未使用"}
+{"key": "2610137512", "hash": 2610137512, "en": "UPDATE TRIBE GOVERNANCE", "zh": "更新管理设置"}
+{"key": "2825828185", "hash": 2825828185, "en": "USE", "zh": "使用"}
+{"key": "1165897993", "hash": 1165897993, "en": "Unable to complete action. Please check account privileges.", "zh": "无法完成。请检查账户权限。"}
+{"key": "58911699", "hash": 58911699, "en": "Unable to continue", "zh": "无法继续"}
+{"key": "3414585065", "hash": 3414585065, "en": "Unable to make request auth request, Cloudflare may be having issues. Please check back later.", "zh": "无法发出请求身份验证请求，云服务可能有问题。 请稍后再回来查看。"}
+{"key": "2561207804", "hash": 2561207804, "en": "Unapproved", "zh": "反对"}
+{"key": "1775990755", "hash": 1775990755, "en": "Unassigned", "zh": "未分配"}
+{"key": "738554022", "hash": 738554022, "en": "Unclaim %s", "zh": "放生 %s"}
+{"key": "653946195", "hash": 653946195, "en": "Unequip", "zh": "取消装备"}
+{"key": "1632164304", "hash": 1632164304, "en": "Unfreeze ", "zh": "解冻 "}
+{"key": "243298641", "hash": 243298641, "en": "Unhide ", "zh": "取消隐藏 "}
+{"key": "1380939206", "hash": 1380939206, "en": "Unlock", "zh": "解锁"}
+{"key": "1886357040", "hash": 1886357040, "en": "Unnamed", "zh": "未命名"}
+{"key": "43833992", "hash": 43833992, "en": "Unpowered", "zh": "未供电"}
+{"key": "84485595", "hash": 84485595, "en": "Unpowered (Has Battery)", "zh": "未供能（有电池）"}
+{"key": "3551539197", "hash": 3551539197, "en": "Unpowered (Solar Blocked)", "zh": "未供能（太阳能被阻挡）"}
+{"key": "1833218830", "hash": 1833218830, "en": "Unpowered (Using Battery)", "zh": "未供能（正在使用电池）"}
+{"key": "2196331038", "hash": 2196331038, "en": "Unsort", "zh": "未整理"}
+{"key": "1363182467", "hash": 1363182467, "en": "Unwire", "zh": "断开连接"}
+{"key": "1099670519", "hash": 1099670519, "en": "Upload Creature Data", "zh": "上传生物数据"}
+{"key": "1073379456", "hash": 1073379456, "en": "Upload Dedicated Server Save", "zh": "上传专用服务器存档"}
+{"key": "1724448966", "hash": 1724448966, "en": "Upload Survivor Data", "zh": "上传生存者数据"}
+{"key": "3968052610", "hash": 3968052610, "en": "Upload Timer: %s", "zh": "\n上传时间: %s"}
+{"key": "88610109", "hash": 88610109, "en": "Uploaded From ARK: %s", "zh": "上传于：%s"}
+{"key": "2410518709", "hash": 2410518709, "en": "Uploading item To ARK", "zh": "上传物品到方舟"}
+{"key": "4046092849", "hash": 4046092849, "en": "Use", "zh": "使用"}
+{"key": "51647495", "hash": 51647495, "en": "Use Soap to Remove Paint", "zh": "用肥皂去除图画"}
+{"key": "2412632422", "hash": 2412632422, "en": "UseItem", "zh": "使用物品"}
+{"key": "3547077137", "hash": 3547077137, "en": "VALGUERO", "zh": "瓦尔盖罗"}
+{"key": "3641094586", "hash": 3641094586, "en": "VOLCANIC BIOME MISSIONS", "zh": "火山生态圈任务"}
+{"key": "2104588972", "hash": 2104588972, "en": "View Embryo Stats", "zh": "查看胚胎属性"}
+{"key": "3164621771", "hash": 3164621771, "en": "View Info for Tribe: %s", "zh": "查看部落信息: %s"}
+{"key": "4291907975", "hash": 4291907975, "en": "WAITING TO JOIN", "zh": "等待加入"}
+{"key": "1800647523", "hash": 1800647523, "en": "WAITING TO JOIN SESSION", "zh": "正在等待加入服务器……"}
+{"key": "285529892", "hash": 285529892, "en": "WARNING: Mod Data Loss", "zh": "警告：Mod数据丢失"}
+{"key": "3128555725", "hash": 3128555725, "en": "WEIGHT (ASC)", "zh": "重量（升序）"}
+{"key": "3318244828", "hash": 3318244828, "en": "WEIGHT (DESC)", "zh": "重量（降序）"}
+{"key": "3567046218", "hash": 3567046218, "en": "Wait Until It's Hungry Again!", "zh": "等它再饿的时候！"}
+{"key": "2096370668", "hash": 2096370668, "en": "Waiting on Login Lock. Try again in a few minutes!", "zh": "正在等待登录锁。请几分钟后再试！"}
+{"key": "3025429950", "hash": 3025429950, "en": "Wants Care In: %s", "zh": "关注倒计时: %s"}
+{"key": "2971667555", "hash": 2971667555, "en": "War End Day must be less than 300 days in the future.", "zh": "战争必须在300天内结束"}
+{"key": "573252096", "hash": 573252096, "en": "War Start Day must be less than 100 days in the future.", "zh": "战争开始和结束时间必须在以后！"}
+{"key": "2855363368", "hash": 2855363368, "en": "War Start Time must be less than End Time!", "zh": "战争必须在100天内开始"}
+{"key": "35945227", "hash": 35945227, "en": "War Start and End Times must be in the future!", "zh": "战争开始时间必须在结束时间前！"}
+{"key": "3248925107", "hash": 3248925107, "en": "Warning: %s", "zh": "\n警告： %s"}
+{"key": "2220709843", "hash": 376274248, "en": "Warning: Please verify your NAT Type is \"Open\" when hosting, \"Strict\" type may not work properly.", "zh": "警告：请在托管时确认您的 NAT 类型为“开放”，“严格”类型可能无法正常工作。"}
+{"key": "1922437702", "hash": 1922437702, "en": "Warning: This will destroy your previous Survivor, are you sure you wish to proceed?", "zh": "警告：这会消灭你之前的生存者，你确定要继续吗？"}
+{"key": "1690482229", "hash": 1690482229, "en": "Was killed by %s", "zh": "被 %s 杀死"}
+{"key": "2308440370", "hash": 2308440370, "en": "Was unable to Upload character for transfer, please try again later.", "zh": "无法上传角色，请稍后再试。"}
+{"key": "1883020180", "hash": 1883020180, "en": "Watch your back.", "zh": "小心你的背后。"}
+{"key": "181729206", "hash": 181729206, "en": "Water Retention", "zh": "水分保持"}
+{"key": "353332434", "hash": 353332434, "en": "Water: ", "zh": "水: "}
+{"key": "2346048516", "hash": 2346048516, "en": "Water: %i / %i (Irrigated)", "zh": "\n\n\n\n\n水：%i / %i (已灌溉)"}
+{"key": "4072408674", "hash": 4072408674, "en": "Water: %i / %i (Not Irrigated)", "zh": "\n\n\n\n\n水：%i / %i (未灌溉)"}
+{"key": "2420363974", "hash": 2420363974, "en": "Weight", "zh": "重量"}
+{"key": "155335916", "hash": 155335916, "en": "Weight: ", "zh": "重量: "}
+{"key": "4137120806", "hash": 4137120806, "en": "Weight: %s/%s", "zh": "重量：%s/%s"}
+{"key": "3597513770", "hash": 3597513770, "en": "Whistle Aggressive", "zh": "吹哨 主动攻击"}
+{"key": "2746769704", "hash": 2746769704, "en": "Whistle Attack Target", "zh": "吹哨 攻击目标"}
+{"key": "515678727", "hash": 515678727, "en": "Whistle Follow (All)", "zh": "吹哨 全体跟随"}
+{"key": "3444232472", "hash": 3444232472, "en": "Whistle Follow (One)", "zh": "吹哨 单体跟随"}
+{"key": "3792091874", "hash": 3792091874, "en": "Whistle Land Flyer (One)", "zh": "吹哨 命令该飞行单位着陆（单体）"}
+{"key": "2366790686", "hash": 2366790686, "en": "Whistle Neutral", "zh": "吹哨 中立"}
+{"key": "4169051869", "hash": 4169051869, "en": "Whistle Passive", "zh": "吹哨 被动"}
+{"key": "427222363", "hash": 427222363, "en": "Whistle Passive Flee", "zh": "吹哨 被动逃离"}
+{"key": "968691367", "hash": 968691367, "en": "Whistle Stop (All)", "zh": "吹哨 全体停下"}
+{"key": "3930815928", "hash": 3930815928, "en": "Whistle Stop (One)", "zh": "吹哨 单体停下"}
+{"key": "106861954", "hash": 106861954, "en": "Wild ", "zh": "野生 "}
+{"key": "619804019", "hash": 619804019, "en": "Wild %s %s", "zh": "野生 %s %s"}
+{"key": "177250168", "hash": 177250168, "en": "Wilderness", "zh": "荒野"}
+{"key": "1258736094", "hash": 1258736094, "en": "Would you like to wait to automatically join this session?", "zh": "你想要等到自动加入该服务器吗？"}
+{"key": "790849782", "hash": 790849782, "en": "Write your Note Text:", "zh": "输入内容："}
+{"key": "3431286026", "hash": 3431286026, "en": "Write your Sign Text:", "zh": "输入内容："}
+{"key": "3606361414", "hash": 3606361414, "en": "Write your Text:", "zh": "输入内容："}
+{"key": "3439912692", "hash": 3439912692, "en": "XP : %.1f", "zh": "经验值 : %.1f"}
+{"key": "131056306", "hash": 131056306, "en": "XP : %.1f / %i", "zh": "经验值 : %.1f / %i"}
+{"key": "3597240611", "hash": 3597240611, "en": "YOU", "zh": "你"}
+{"key": "2441691988", "hash": 2441691988, "en": "YOUR BEST SCORE", "zh": "个人最佳"}
+{"key": "2487604531", "hash": 2487604531, "en": "You %s %s!", "zh": "你 %s %s!"}
+{"key": "3003288737", "hash": 3003288737, "en": "You already have a character on this server would you like to overwrite it?", "zh": "您在此服务器上已有角色信息，想要覆盖它吗？"}
+{"key": "780035296", "hash": 780035296, "en": "You are carrying items which are not ready for upload.  Do you want to drop them here and continue transfering?", "zh": "你的物品栏中含有暂时无法上传的物品。你想要丢弃它们并继续传送吗？"}
+{"key": "2368963468", "hash": 2368963468, "en": "You are carrying items which are not ready for upload. You can wait till they are ready or drop those items and try again.", "zh": "你的物品栏中含有暂时无法上传的物品。你可以再等等或是丢弃它们，然后重新开始传送。"}
+{"key": "1581604517", "hash": 1581604517, "en": "You are carrying items which can not be transferred. Drop such items and try again.", "zh": "你带着禁止传送的物品。请丢弃后重试。"}
+{"key": "3183742170", "hash": 3183742170, "en": "You are in a Mission Start zone. If you stay, you will join: ", "zh": "你位于任务开始区域。如果你留下来，则将加入: "}
+{"key": "2433862969", "hash": 2433862969, "en": "You are not authorized to join this exclusive session.", "zh": "你只能在你的配方中加入最多8种材料。"}
+{"key": "2221453171", "hash": 2221453171, "en": "You are thankful", "zh": "你充满了感激之情！"}
+{"key": "1679803467", "hash": 1679803467, "en": "You can drag a dead or unconscious body around, if you're strong enough. Even your Mount can carry bodies!", "zh": "假如你足够强壮，你可以随意拖动一具已死亡或者昏迷中的躯体。你的坐骑也可以做到！"}
+{"key": "681577319", "hash": 681577319, "en": "You can only have up to 8 ingredients in your Recipe!", "zh": "你的食谱中最多只能有8种原材料！"}
+{"key": "1733780435", "hash": 1733780435, "en": "You can replace Thatch structures with Wooden ones.", "zh": "你可以使用木制建筑来取代茅草建筑。"}
+{"key": "1657131883", "hash": 1657131883, "en": "You can use beds to fast-travel across the island, but you can't take items with you.", "zh": "你可以使用床的快速传送功能来瞬移，但是传送时无法携带物品。"}
+{"key": "2646172227", "hash": 2646172227, "en": "You can't join now!", "zh": "你现在无法加入！"}
+{"key": "4053421389", "hash": 4053421389, "en": "You can't ride Dilophosaurs, but they can carry goods for you.", "zh": "你无法骑乘双脊龙，但是他们可以帮你携带物品。"}
+{"key": "3549347995", "hash": 3549347995, "en": "You cheer", "zh": "你大声欢呼！"}
+{"key": "2158740006", "hash": 2158740006, "en": "You defecated.", "zh": "你排泄了。"}
+{"key": "2310035275", "hash": 2310035275, "en": "You died!", "zh": "你死了！"}
+{"key": "3143730257", "hash": 3143730257, "en": "You don't own this DLC.", "zh": "你未曾拥有此DLC。"}
+{"key": "3169742192", "hash": 3169742192, "en": "You feel sorry", "zh": "你感到很抱歉！"}
+{"key": "2685768481", "hash": 2685768481, "en": "You found all the Explorer Notes! +10 Max Levels", "zh": "你找到了所有的探险者笔记！ +10 生存者等级上限 "}
+{"key": "3555946182", "hash": 3555946182, "en": "You have been globally banned.", "zh": "你已被全球封禁"}
+{"key": "4095382835", "hash": 4095382835, "en": "You have been temporarily banned from officials.", "zh": "你暂时被官方服务器封禁。"}
+{"key": "2463370701", "hash": 2463370701, "en": "You have learned the '%s'!", "zh": "你学会了 '%s' ！"}
+{"key": "3496414394", "hash": 3496414394, "en": "You have not yet met the requirements to equip the cosmetic.", "zh": "您尚未满足装备该服饰的要求。"}
+{"key": "1179751339", "hash": 1179751339, "en": "You have tamed ", "zh": "你已成功驯养 "}
+{"key": "4112517128", "hash": 4112517128, "en": "You hide your hat.", "zh": "你隐藏了你的头盔！"}
+{"key": "856986929", "hash": 856986929, "en": "You killed yourself!", "zh": "你自杀了!"}
+{"key": "66315038", "hash": 66315038, "en": "You laugh", "zh": "你哈哈大笑！"}
+{"key": "112765101", "hash": 112765101, "en": "You lower your hands in friendly sign", "zh": "你举起双手表示友好！"}
+{"key": "2050738382", "hash": 2050738382, "en": "You make a taunt", "zh": "你在挑衅！"}
+{"key": "926439071", "hash": 926439071, "en": "You must be at least Level %i to Feed this %s.", "zh": "你必须至少%i级才能喂食%s。"}
+{"key": "2248288884", "hash": 2248288884, "en": "You must enter a name for your Recipe!", "zh": "你必须给你的食谱起个名字"}
+{"key": "635574733", "hash": 635574733, "en": "You must learn this Engram before crafting it.", "zh": "你必须在制作它之前学习这个印痕技能。"}
+{"key": "892483842", "hash": 892483842, "en": "You need to use ingredients in your Recipe!", "zh": "你需要在食谱中添加原材料!"}
+{"key": "2013703145", "hash": 2013703145, "en": "You nod your head affirmatively", "zh": "你点了点头！"}
+{"key": "4233324047", "hash": 4233324047, "en": "You salute", "zh": "你表示敬意！"}
+{"key": "3759295837", "hash": 3759295837, "en": "You shake your head negatively", "zh": "你摇了摇头！"}
+{"key": "3216493591", "hash": 3216493591, "en": "You show your hat.", "zh": "你显示了你的头盔！"}
+{"key": "1654714863", "hash": 1654714863, "en": "You wave your hands", "zh": "你招了招手！"}
+{"key": "2193899430", "hash": 2193899430, "en": "You were killed by", "zh": "你死于"}
+{"key": "4217213296", "hash": 4217213296, "en": "You were killed by %s (Tribe %s)!", "zh": "你被 %s 击杀 (部落 %s)!"}
+{"key": "3664468125", "hash": 3664468125, "en": "You were killed by %s!", "zh": "你被 %s 击杀!"}
+{"key": "2142656071", "hash": 2142656071, "en": "You're heading out of range! You need to get closer to the Host Player!", "zh": "你正在离开主机范围!请返回主机附近！"}
+{"key": "2190166232", "hash": 2190166232, "en": "You've already purchased the maximum amount of this item.", "zh": "您已经购买了该商品的最大数量。"}
+{"key": "1589155107", "hash": 1589155107, "en": "Your %s %s %s!", "zh": "你的 %s %s %s!"}
+{"key": "604707812", "hash": 604707812, "en": "Your %s broke! ", "zh": "你的 %s 已损坏! "}
+{"key": "587818224", "hash": 587818224, "en": "Your %s is repaired! ", "zh": "你的 %s 已修复! "}
+{"key": "420930121", "hash": 420930121, "en": "Your %s was %s by %s!", "zh": "你的 %s %s 击杀者: %s!"}
+{"key": "3351935727", "hash": 3351935727, "en": "Your %s was %s!", "zh": "你的 %s %s!"}
+{"key": "3081390698", "hash": 3081390698, "en": "Your Tribe has accepted war with Tribe '%s'!", "zh": "你的部落已经接受了部落 '%s'的宣战!"}
+{"key": "3768962590", "hash": 3768962590, "en": "Your Tribe has rejected war with Tribe '%s'!", "zh": "你的部落拒绝与部落 '%s' 开战!"}
+{"key": "221554912", "hash": 221554912, "en": "Your Tribe has requested war with Tribe '%s'!", "zh": "你的部落申请与部落 '%s' 宣战!"}
+{"key": "3556984009", "hash": 3556984009, "en": "Your tribe killed %s!", "zh": "你的部落击杀了 %s!"}
+{"key": "4078750094", "hash": 4078750094, "en": "Your tribe's %s (%s) killed %s!", "zh": "你部落的 %s (%s) 击杀了 %s!"}
+{"key": "112338914", "hash": 112338914, "en": "Your tribe's %s killed %s!", "zh": "你部落的 %s 击杀了 %s!"}
+{"key": "1762014408", "hash": 1762014408, "en": "Your tribemate %s killed %s!", "zh": "你的部落伙伴 %s 击杀了 %s!"}
+{"key": "561844742", "hash": 561844742, "en": "Your tribemate %s was killed by %s!", "zh": "你的部落伙伴 %s 被 %s 击杀!"}
+{"key": "3549589168", "hash": 3549589168, "en": "Your tribemate %s was killed!", "zh": "你的部落伙伴 %s 已死亡!"}
+{"key": "3989224143", "hash": 3989224143, "en": "[Add Class To Group]", "zh": "[添加该类恐龙到小组]"}
+{"key": "3182930100", "hash": 3182930100, "en": "[Add Creature To Group]", "zh": "[添加该恐龙到小组]"}
+{"key": "2036814903", "hash": 2036814903, "en": "[Anyone!]", "zh": "[任何人!]"}
+{"key": "4082157016", "hash": 4082157016, "en": "[Back]", "zh": "[返回]"}
+{"key": "134595986", "hash": 134595986, "en": "[Behavior]", "zh": "[行为设置]"}
+{"key": "1181573314", "hash": 1537667703, "en": "[Change Follow Distance From:\n%s]", "zh": "[修改跟随距离：\n%s]"}
+{"key": "3582595260", "hash": 3582595260, "en": "[Change From Activation Rank: %i]", "zh": "[修改使用等级：%i]"}
+{"key": "3985423643", "hash": 3985423643, "en": "[Change From Inventory Rank: %i]", "zh": "[修改物品栏等级：%i]"}
+{"key": "1696558311", "hash": 1696558311, "en": "[Change From Order Rank: %i]", "zh": "[修改命令等级：%i]"}
+{"key": "3451531893", "hash": 3451531893, "en": "[Change From Riding Rank: %i]", "zh": "[修改骑乘等级：%i]"}
+{"key": "1241293607", "hash": 1241293607, "en": "[Change Range From: %s]", "zh": "[修改距离从：%s]"}
+{"key": "2960952260", "hash": 2960952260, "en": "[Change Targeting From: %s]", "zh": "[修改攻击目标：%s]"}
+{"key": "1285794941", "hash": 304085638, "en": "[Change Targeting Range From:\n%s]", "zh": "[修改攻击距离：\n%s]"}
+{"key": "3510315734", "hash": 3510315734, "en": "[Change Warning From: %s]", "zh": "[修改警告：%s]"}
+{"key": "1483330674", "hash": 1483330674, "en": "[Copy Settings Options]", "zh": "[复制设置选项]"}
+{"key": "2960481663", "hash": 2960481663, "en": "[Copy Settings to All Turrets in Range with PIN Code]", "zh": "[使用PIN码将设置复制到范围内的所有炮塔]"}
+{"key": "3591530801", "hash": 3591530801, "en": "[Copy Settings to All Turrets in Range]", "zh": "[将设置复制到范围内的所有炮塔]"}
+{"key": "2878490545", "hash": 2878490545, "en": "[Gestation Monitoring]", "zh": "[妊娠监测]"}
+{"key": "2594271561", "hash": 2594271561, "en": "[Harvest Settings]", "zh": "[采集设置]"}
+{"key": "862491365", "hash": 862491365, "en": "[Hide Copy Settings Visual Range]", "zh": "[隐藏复制设置可视范围]"}
+{"key": "2998529162", "hash": 2998529162, "en": "[Hold for %s Removal Options]", "zh": "[长按可解开%s]"}
+{"key": "4078849840", "hash": 4078849840, "en": "[Hold for Options]", "zh": "[长按获取更多选项]"}
+{"key": "3012644114", "hash": 3012644114, "en": "[Hold for Tribe Invitation Options]", "zh": "[长按获取部落邀请选项]"}
+{"key": "796073616", "hash": 796073616, "en": "[Hold]", "zh": "[长按]"}
+{"key": "1715158895", "hash": 1715158895, "en": "[Hold] Mission In Progress: %s", "zh": "[长按] 正在进行中的任务: %s"}
+{"key": "3514182879", "hash": 3514182879, "en": "[Modify Ordering Groups]", "zh": "[修改命令小组]"}
+{"key": "2502992843", "hash": 2502992843, "en": "[NONE SELECTED]", "zh": "[未选择]"}
+{"key": "208246453", "hash": 208246453, "en": "[No Group]", "zh": "[无小组]"}
+{"key": "858784753", "hash": 858784753, "en": "[No One!]", "zh": "[没有人!]"}
+{"key": "878056056", "hash": 878056056, "en": "[No Tribe]", "zh": "[无部落]"}
+{"key": "3062160157", "hash": 3062160157, "en": "[Options]", "zh": "[选项]"}
+{"key": "2758737394", "hash": 2758737394, "en": "[Passenger Seats]", "zh": "[乘客座位]"}
+{"key": "2866452325", "hash": 2866452325, "en": "[Put Food In Inventory To Tame]", "zh": "[在物品栏放入食物以开始驯养]"}
+{"key": "4043839301", "hash": 4043839301, "en": "[Radio  ", "zh": "[无线电  "}
+{"key": "1542028955", "hash": 1542028955, "en": "[Radio]", "zh": "[无线电]"}
+{"key": "1981718346", "hash": 1981718346, "en": "[Set PIN Code to to All Turrets in Range]", "zh": "[为范围内的所有炮塔设置PIN码]"}
+{"key": "4286083730", "hash": 4286083730, "en": "[Show Copy Settings Visual Range]", "zh": "[显示复制设置可视范围]"}
+{"key": "3645938316", "hash": 3645938316, "en": "[Stance: %s]", "zh": "[状态：%s]"}
+{"key": "2977110897", "hash": 2977110897, "en": "[Structure Variants]", "zh": "[建筑变形]"}
+{"key": "1655078089", "hash": 1655078089, "en": "[This creature can only be Tamed while awake.]", "zh": "[该生物只能在其清醒时被驯养]"}
+{"key": "418775995", "hash": 418775995, "en": "[Too many tamed creatures on the ARK!]", "zh": "[该方舟存在过多已被驯养的生物！]"}
+{"key": "1622027762", "hash": 1622027762, "en": "[Tribe Rank Settings]", "zh": "[部落等级设置]"}
+{"key": "2495910715", "hash": 2495910715, "en": "[Unpowered] ", "zh": "[未供电]"}
+{"key": "2732478330", "hash": 2732478330, "en": "a", "zh": "一只"}
+{"key": "3646017650", "hash": 3646017650, "en": "a ", "zh": "一只 "}
+{"key": "2728066940", "hash": 2728066940, "en": "an", "zh": "一只"}
+{"key": "2909928383", "hash": 2909928383, "en": "an ", "zh": "一只 "}
+{"key": "3093873212", "hash": 3093873212, "en": "was killed", "zh": "被杀死"}

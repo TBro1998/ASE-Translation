@@ -1,0 +1,500 @@
+{"key": "3889023772", "hash": 3889023772, "en": "TimedClearPreventMovement", "zh": "TimedClearPreventMovement"}
+{"key": "4121775508", "hash": 4121775508, "en": "TimedClearTakingExoBeamDam", "zh": "TimedClearTakingExoBeamDam"}
+{"key": "623445667", "hash": 623445667, "en": "TimedClearTargeting", "zh": "TimedClearTargeting"}
+{"key": "3477246230", "hash": 3477246230, "en": "TimedDeactivate", "zh": "TimedDeactivate"}
+{"key": "1770273367", "hash": 1770273367, "en": "TimedDisableTick", "zh": "TimedDisableTick"}
+{"key": "964729681", "hash": 964729681, "en": "TimedExosuitSpawn", "zh": "TimedExosuitSpawn"}
+{"key": "1725320167", "hash": 1725320167, "en": "TimedExpandingAudio", "zh": "TimedExpandingAudio"}
+{"key": "459302766", "hash": 459302766, "en": "TimedMissionModuleEndCheck", "zh": "TimedMissionModuleEndCheck"}
+{"key": "1873313675", "hash": 1873313675, "en": "TimedPlayRoarAnim", "zh": "TimedPlayRoarAnim"}
+{"key": "3031504613", "hash": 3031504613, "en": "TimedRWPrimeActivation", "zh": "TimedRWPrimeActivation"}
+{"key": "1305828993", "hash": 1305828993, "en": "TimedReactivateShield", "zh": "TimedReactivateShield"}
+{"key": "729569673", "hash": 729569673, "en": "TimedRemovePendingPlayers", "zh": "TimedRemovePendingPlayers"}
+{"key": "1697770728", "hash": 1697770728, "en": "TimedReportDPS", "zh": "TimedReportDPS"}
+{"key": "2730351080", "hash": 2730351080, "en": "TimedResetIKSpeed", "zh": "TimedResetIKSpeed"}
+{"key": "2627975428", "hash": 2627975428, "en": "TimedSetExosuitCalledCanbeTriggered", "zh": "TimedSetExosuitCalledCanbeTriggered"}
+{"key": "303145807", "hash": 303145807, "en": "TimedSetFaceManagerBossRef", "zh": "TimedSetFaceManagerBossRef"}
+{"key": "4138334984", "hash": 4138334984, "en": "TimedSetHasFullyAwakened", "zh": "TimedSetHasFullyAwakened"}
+{"key": "354182949", "hash": 354182949, "en": "TimedSkipModule", "zh": "TimedSkipModule"}
+{"key": "996435689", "hash": 996435689, "en": "TimedTeleportTrailingChars", "zh": "TimedTeleportTrailingChars"}
+{"key": "443595687", "hash": 443595687, "en": "TimedUpdateArmsIdle", "zh": "TimedUpdateArmsIdle"}
+{"key": "1336270685", "hash": 1336270685, "en": "TimedUpdateHurtFX", "zh": "TimedUpdateHurtFX"}
+{"key": "1713454059", "hash": 1713454059, "en": "Timed_PlaySpaceWhaleCR", "zh": "Timed_PlaySpaceWhaleCR"}
+{"key": "3750103833", "hash": 3750103833, "en": "Timed_PlayVictoryMusic", "zh": "Timed_PlayVictoryMusic"}
+{"key": "1178250831", "hash": 1178250831, "en": "Timeout Cancel Shield", "zh": "Timeout Cancel Shield"}
+{"key": "878011984", "hash": 878011984, "en": "Timeout Check for Still Holding Right Click", "zh": "Timeout Check for Still Holding Right Click"}
+{"key": "1364224059", "hash": 1364224059, "en": "Timeout Check for Still Holding Spacebar", "zh": "Timeout Check for Still Holding Spacebar"}
+{"key": "2700855409", "hash": 2700855409, "en": "Timeout Check to Determine if Rider Is Still Valid for Charging Big Spacebar Leap", "zh": "Timeout Check to Determine if Rider Is Still Valid for Charging Big Spacebar Leap"}
+{"key": "1867185194", "hash": 1867185194, "en": "Timeout Skip Audio Load", "zh": "Timeout Skip Audio Load"}
+{"key": "3587282762", "hash": 3587282762, "en": "Timer Check Teleport Targets", "zh": "Timer Check Teleport Targets"}
+{"key": "3729239011", "hash": 3729239011, "en": "Timer Restriction For Determining Blue Shot", "zh": "Timer Restriction For Determining Blue Shot"}
+{"key": "1750644751", "hash": 1750644751, "en": "Timer Restriction For Determining Red Shot", "zh": "Timer Restriction For Determining Red Shot"}
+{"key": "3665346742", "hash": 3665346742, "en": "Timer for Spawning is missing", "zh": "Timer for Spawning is missing"}
+{"key": "1897188940", "hash": 1897188940, "en": "TimerClearBrainSlugAttachment", "zh": "TimerClearBrainSlugAttachment"}
+{"key": "2299854612", "hash": 2299854612, "en": "TimerDeactivateWaterfalls", "zh": "TimerDeactivateWaterfalls"}
+{"key": "439134523", "hash": 439134523, "en": "TimerToPreventUnderNetShots", "zh": "TimerToPreventUnderNetShots"}
+{"key": "2767352159", "hash": 2767352159, "en": "TimerUpdateAimedActors {0} TimeSinceLastSpineFire {1}", "zh": "TimerUpdateAimedActors {0} TimeSinceLastSpineFire {1}"}
+{"key": "2579709445", "hash": 2579709445, "en": "TimerUpdateDrones", "zh": "TimerUpdateDrones"}
+{"key": "1907786508", "hash": 1907786508, "en": "Timer_CheckUntilLocalPlayers", "zh": "Timer_CheckUntilLocalPlayers"}
+{"key": "2590437510", "hash": 2590437510, "en": "Timer_DoActivateBeam", "zh": "Timer_DoActivateBeam"}
+{"key": "2061454489", "hash": 2061454489, "en": "Timer_DoDeactivateBeam", "zh": "Timer_DoDeactivateBeam"}
+{"key": "306781982", "hash": 306781982, "en": "Timer_DoOpenBeam", "zh": "Timer_DoOpenBeam"}
+{"key": "1619596180", "hash": 1619596180, "en": "Timer_Server_TickFixing", "zh": "Timer_Server_TickFixing"}
+{"key": "3112172589", "hash": 3112172589, "en": "Timer_Until_Fallback_Able_to_be_Activated_Again", "zh": "Timer_Until_Fallback_Able_to_be_Activated_Again"}
+{"key": "3607872768", "hash": 3607872768, "en": "To", "zh": "To"}
+{"key": "2748799991", "hash": 2748799991, "en": "To Be Determined\\n", "zh": "待定\\n"}
+{"key": "506125380", "hash": 506125380, "en": "To: ", "zh": "To: "}
+{"key": "3216349607", "hash": 3216349607, "en": "Toggle Helmet Visor", "zh": "开关头盔显示"}
+{"key": "2853838226", "hash": 2853838226, "en": "Toggle Not Supported With Keypad Link Enabled! Changed On Target Sighted Response To Activate!", "zh": "连接遥控板时不支持‘切换’功能！已将其调整为‘激活建筑物’！"}
+{"key": "2222645031", "hash": 2222645031, "en": "Toggle Size To Big", "zh": "增大触发范围"}
+{"key": "1843166004", "hash": 1843166004, "en": "Toggle Size To Small", "zh": "减少触发范围"}
+{"key": "1723926860", "hash": 1723926860, "en": "Toggle all OFF in area", "zh": "在整个区域中切换到“全部关闭”使用范围"}
+{"key": "3669691349", "hash": 3669691349, "en": "ToggleAccessory", "zh": "ToggleAccessory"}
+{"key": "2807090949", "hash": 2807090949, "en": "ToggleAllowTameRiding", "zh": "ToggleAllowTameRiding"}
+{"key": "405272965", "hash": 405272965, "en": "ToggleShield", "zh": "ToggleShield"}
+{"key": "1314276153", "hash": 1314276153, "en": "ToggleSleepingState", "zh": "ToggleSleepingState"}
+{"key": "3172953494", "hash": 3172953494, "en": "ToggleWeaponAccessory_Controller", "zh": "ToggleWeaponAccessory_Controller"}
+{"key": "2814903424", "hash": 2814903424, "en": "Too Far From Dispatcher", "zh": "离任务终端太远"}
+{"key": "3501340038", "hash": 3501340038, "en": "Too Far From Ground!!!", "zh": "离地面太远了!!!"}
+{"key": "2875089392", "hash": 2875089392, "en": "Too close to spider!", "zh": "离蜘蛛过近！"}
+{"key": "130555995", "hash": 130555995, "en": "Too far from wall) :: ", "zh": "Too far from wall) :: "}
+{"key": "2176167307", "hash": 2176167307, "en": "Too far horizontally to damage the Forest Titan!", "zh": "水平距离太远，无法对森林泰坦造成伤害！"}
+{"key": "819903766", "hash": 819903766, "en": "Too far horizontally to damage the Ice Titan!", "zh": "水平距离太远，无法对冰原泰坦造成伤害！"}
+{"key": "1866775518", "hash": 1866775518, "en": "Too far to deal damage to King Titan!", "zh": "距离太远，无法对君王泰坦造成伤害！"}
+{"key": "1084002733", "hash": 1084002733, "en": "Too far vertically to damage the Forest Titan!", "zh": "垂直距离太远，无法对森林泰坦造成伤害！"}
+{"key": "1455315082", "hash": 1455315082, "en": "Too far vertically to damage the Ice Titan!", "zh": "垂直距离太远，无法对冰原泰坦造成伤害！"}
+{"key": "3834920015", "hash": 3834920015, "en": "Too many ", "zh": "Too many "}
+{"key": "1944494862", "hash": 1944494862, "en": "Too many Turrets in range! Move Turrets to retain functionality!", "zh": "附近存在过多炮塔！"}
+{"key": "557417596", "hash": 557417596, "en": "TooManyTries", "zh": "TooManyTries"}
+{"key": "1423471088", "hash": 1423471088, "en": "Took ", "zh": "Took "}
+{"key": "1525145203", "hash": 1525145203, "en": "Took RAW fall damage: {dmg}", "zh": "Took RAW fall damage: {dmg}"}
+{"key": "514752071", "hash": 514752071, "en": "Took {hpdmg} damage and {infdmg} inflation damage - DMGTYPE={dmgtype}", "zh": "Took {hpdmg} damage and {infdmg} inflation damage - DMGTYPE={dmgtype}"}
+{"key": "14485950", "hash": 14485950, "en": "Top & Bottom Options", "zh": "储物箱顶部与底部的UI显示设置"}
+{"key": "1716036272", "hash": 1716036272, "en": "TorporHit", "zh": "TorporHit"}
+{"key": "941150319", "hash": 941150319, "en": "TorporHitLeft", "zh": "TorporHitLeft"}
+{"key": "1868644852", "hash": 1868644852, "en": "TorporHitRight", "zh": "TorporHitRight"}
+{"key": "3214224561", "hash": 3214224561, "en": "Total Code Keys Deposited: ", "zh": "已存入的码钥总数: "}
+{"key": "4280252519", "hash": 4280252519, "en": "Total tame percent added to slug: ", "zh": "Total tame percent added to slug: "}
+{"key": "2334278405", "hash": 2334278405, "en": "TotalWeightString", "zh": "TotalWeightString"}
+{"key": "135973350", "hash": 135973350, "en": "Toxin Levels", "zh": "毒气浓度"}
+{"key": "766209427", "hash": 766209427, "en": "Trace", "zh": "Trace"}
+{"key": "3497110453", "hash": 3497110453, "en": "TraceForTrackerHits", "zh": "TraceForTrackerHits"}
+{"key": "2726040119", "hash": 2726040119, "en": "TraceGrab", "zh": "TraceGrab"}
+{"key": "41384263", "hash": 41384263, "en": "Training", "zh": "训练"}
+{"key": "863587471", "hash": 863587471, "en": "Training available in {0}", "zh": "训练可用于 {0}"}
+{"key": "1760293348", "hash": 1760293348, "en": "Transfer items to nearby Dedi-Storages", "zh": "向附近其他资源的未连接的泰克专用储物箱传输其他资源"}
+{"key": "861266721", "hash": 861266721, "en": "Transfer to nearby Dedi-Storages", "zh": "传输其他资源到附近其他资源的未连接的泰克专用储物箱"}
+{"key": "2192343374", "hash": 2192343374, "en": "TransformScaling", "zh": "TransformScaling"}
+{"key": "3770706990", "hash": 3770706990, "en": "Transformation Count {0}", "zh": "变形计数 {0}"}
+{"key": "712543525", "hash": 712543525, "en": "Trap Initializing... {0}", "zh": "陷阱启动中……{0}"}
+{"key": "1091720487", "hash": 1091720487, "en": "Trap The Dino To Complete The Mission", "zh": "捕获恐龙来完成任务"}
+{"key": "2346326699", "hash": 2346326699, "en": "Trap {0}", "zh": "陷阱{0}"}
+{"key": "152720519", "hash": 152720519, "en": "TreePlatform", "zh": "TreePlatform"}
+{"key": "331380310", "hash": 331380310, "en": "Tribe Logging", "zh": "设置部落日志功能"}
+{"key": "1159180206", "hash": 1159180206, "en": "Trick Score Display Timer", "zh": "Trick Score Display Timer"}
+{"key": "3312902447", "hash": 3312902447, "en": "TriggerCreepyAudio", "zh": "TriggerCreepyAudio"}
+{"key": "587751124", "hash": 587751124, "en": "TriggerDisconnectFX", "zh": "TriggerDisconnectFX"}
+{"key": "2783572218", "hash": 2783572218, "en": "TriggerHandleMissionModuleBegin", "zh": "TriggerHandleMissionModuleBegin"}
+{"key": "97190431", "hash": 97190431, "en": "TriggerManualOverlapCheck", "zh": "TriggerManualOverlapCheck"}
+{"key": "2719751208", "hash": 2719751208, "en": "TriggerNextDelayedModules", "zh": "TriggerNextDelayedModules"}
+{"key": "705299656", "hash": 705299656, "en": "TriggerRandomEventChance", "zh": "TriggerRandomEventChance"}
+{"key": "3679830581", "hash": 3679830581, "en": "TriggerTimedFillExosuitEnergy", "zh": "TriggerTimedFillExosuitEnergy"}
+{"key": "684332970", "hash": 684332970, "en": "TriggerTimedFireBeams0_", "zh": "TriggerTimedFireBeams0_"}
+{"key": "2045311739", "hash": 2045311739, "en": "TriggerTimedFireBeams1", "zh": "TriggerTimedFireBeams1"}
+{"key": "1801278741", "hash": 1801278741, "en": "TriggerTimedFireBeams2", "zh": "TriggerTimedFireBeams2"}
+{"key": "3554751088", "hash": 3554751088, "en": "TriggerTimedFireBeams3", "zh": "TriggerTimedFireBeams3"}
+{"key": "1312164553", "hash": 1312164553, "en": "TriggerTimedFireBeams4", "zh": "TriggerTimedFireBeams4"}
+{"key": "1972924924", "hash": 1972924924, "en": "TriggerWildAnger", "zh": "TriggerWildAnger"}
+{"key": "3355033337", "hash": 3355033337, "en": "Trigger_RespawnCreatures", "zh": "Trigger_RespawnCreatures"}
+{"key": "735102668", "hash": 735102668, "en": "Triggered {0} {1}", "zh": "已触发 {0} {1}"}
+{"key": "3505014808", "hash": 3505014808, "en": "True", "zh": "True"}
+{"key": "3543756344", "hash": 3543756344, "en": "True Wake Up Other Pack Dinos", "zh": "True Wake Up Other Pack Dinos"}
+{"key": "457684795", "hash": 457684795, "en": "TrueSkyTime =  ", "zh": "TrueSkyTime =  "}
+{"key": "1415415783", "hash": 1415415783, "en": "Try Shut Down", "zh": "Try Shut Down"}
+{"key": "3003589236", "hash": 3003589236, "en": "Try the {0}...", "zh": "Try the {0}..."}
+{"key": "1895351152", "hash": 1895351152, "en": "Try to Land", "zh": "降落至地面"}
+{"key": "2513465900", "hash": 2513465900, "en": "TryAttach::", "zh": "TryAttach::"}
+{"key": "1992493454", "hash": 1992493454, "en": "TryBeg", "zh": "TryBeg"}
+{"key": "335846138", "hash": 335846138, "en": "TryCuttingRope", "zh": "TryCuttingRope"}
+{"key": "3770590803", "hash": 3770590803, "en": "TryLanding", "zh": "TryLanding"}
+{"key": "2573876925", "hash": 2573876925, "en": "TryNextAbility", "zh": "TryNextAbility"}
+{"key": "1476792249", "hash": 1476792249, "en": "TryShakePreyAttack", "zh": "TryShakePreyAttack"}
+{"key": "148387263", "hash": 148387263, "en": "TryStruggle", "zh": "TryStruggle"}
+{"key": "3637551391", "hash": 3637551391, "en": "TryThrowMud", "zh": "TryThrowMud"}
+{"key": "738848623", "hash": 738848623, "en": "TryToLayEgg", "zh": "TryToLayEgg"}
+{"key": "4099138556", "hash": 4099138556, "en": "Turn Headlights OFF", "zh": "关闭前灯"}
+{"key": "4125404625", "hash": 4125404625, "en": "Turn Headlights ON", "zh": "打开前灯"}
+{"key": "1390868491", "hash": 1390868491, "en": "Turn Off", "zh": "关闭"}
+{"key": "3176135033", "hash": 3176135033, "en": "Turn Off Life Steal", "zh": "关闭生命窃取"}
+{"key": "3156182067", "hash": 3156182067, "en": "Turn Off Night Vision", "zh": "关闭夜视"}
+{"key": "2138668907", "hash": 2138668907, "en": "Turn Off Pick-Pocketing", "zh": "关闭窃取"}
+{"key": "2424260758", "hash": 2424260758, "en": "Turn On", "zh": "启动"}
+{"key": "3852879971", "hash": 3852879971, "en": "Turn On (Requires Gasoline)", "zh": "启动（需要汽油）"}
+{"key": "3804676726", "hash": 3804676726, "en": "Turn On Life Steal", "zh": "打开生命窃取"}
+{"key": "1286044221", "hash": 1286044221, "en": "Turn On Night Vision", "zh": "打开夜视"}
+{"key": "187616201", "hash": 187616201, "en": "TurnGeyserOff", "zh": "TurnGeyserOff"}
+{"key": "1574102557", "hash": 1574102557, "en": "TurnOffAoe", "zh": "TurnOffAoe"}
+{"key": "3982619578", "hash": 3982619578, "en": "TurnOffFlock", "zh": "TurnOffFlock"}
+{"key": "666121183", "hash": 666121183, "en": "TurnOffTeleporting", "zh": "TurnOffTeleporting"}
+{"key": "2835430241", "hash": 2835430241, "en": "Turrets In Range {0} / {1}", "zh": "范围内炮塔{0}/{1}"}
+{"key": "2824839905", "hash": 2824839905, "en": "Twitch.tv/survivetheark", "zh": "Twitch.tv/survivetheark"}
+{"key": "3026829599", "hash": 3026829599, "en": "Type {0} Amount {1}", "zh": "类型 {0} 数量 {1}"}
+{"key": "2484904507", "hash": 2484904507, "en": "UPDATE LINKED DEDI STORAGE VARS", "zh": "UPDATE LINKED DEDI STORAGE VARS"}
+{"key": "1860244029", "hash": 1860244029, "en": "UPDATE PATHING", "zh": "UPDATE PATHING"}
+{"key": "3066172344", "hash": 3066172344, "en": "UPDATE VFX", "zh": "UPDATE VFX"}
+{"key": "4071439849", "hash": 4071439849, "en": "UPDATING SPIDER VISION ACTOR STENCIL ", "zh": "UPDATING SPIDER VISION ACTOR STENCIL "}
+{"key": "569342091", "hash": 569342091, "en": "USE AVERAGE TRACE LOCATION", "zh": "USE AVERAGE TRACE LOCATION"}
+{"key": "1509719337", "hash": 1509719337, "en": "USE CENTER TRACE LOCATION", "zh": "USE CENTER TRACE LOCATION"}
+{"key": "3398027148", "hash": 3398027148, "en": "USE to feed", "zh": "使用以喂食"}
+{"key": "3457624176", "hash": 3457624176, "en": "USE to feed and soothe Equus!", "zh": "使用以喂食并安抚庞马！"}
+{"key": "645095763", "hash": 645095763, "en": "USING BACKUP REP VARS", "zh": "USING BACKUP REP VARS"}
+{"key": "3829541213", "hash": 3829541213, "en": "USING BACKUP REP VARS: ", "zh": "USING BACKUP REP VARS: "}
+{"key": "1873360004", "hash": 1873360004, "en": "USING DEFAULT ROTATION FOR ATTACH :: ", "zh": "USING DEFAULT ROTATION FOR ATTACH :: "}
+{"key": "2682068922", "hash": 2682068922, "en": "UberpounceDesyncDetected", "zh": "UberpounceDesyncDetected"}
+{"key": "1518496232", "hash": 1518496232, "en": "UnStunned", "zh": "UnStunned"}
+{"key": "727818119", "hash": 727818119, "en": "UnTransform", "zh": "UnTransform"}
+{"key": "3093920106", "hash": 3093920106, "en": "Unable to Initiate Mass Teleport For Dinos because the Player Controller reference  is invalid", "zh": "Unable to Initiate Mass Teleport For Dinos because the Player Controller reference  is invalid"}
+{"key": "2550371173", "hash": 2550371173, "en": "Unable to dive here.", "zh": "无法在此下潜。"}
+{"key": "1844164372", "hash": 1844164372, "en": "Unavailable", "zh": "Unavailable"}
+{"key": "1637236025", "hash": 1637236025, "en": "UnblockedMotor HitState:", "zh": "UnblockedMotor HitState:"}
+{"key": "941024156", "hash": 941024156, "en": "UnblockedMotor NewState:", "zh": "UnblockedMotor NewState:"}
+{"key": "3739428945", "hash": 3739428945, "en": "Unbury", "zh": "钻出"}
+{"key": "3091911289", "hash": 3091911289, "en": "Unclaimed ", "zh": "Unclaimed "}
+{"key": "1167495699", "hash": 1167495699, "en": "Underwater breathing: ", "zh": "Underwater breathing: "}
+{"key": "2446791413", "hash": 2446791413, "en": "UnhideMesh", "zh": "UnhideMesh"}
+{"key": "3600344212", "hash": 3600344212, "en": "UnhidePassengerSeats", "zh": "UnhidePassengerSeats"}
+{"key": "1746368952", "hash": 1746368952, "en": "Unknown", "zh": "Unknown"}
+{"key": "2843353953", "hash": 2843353953, "en": "Unknown Cheat {0}", "zh": "Unknown Cheat {0}"}
+{"key": "2975120564", "hash": 2975120564, "en": "Unknown Location", "zh": "Unknown Location"}
+{"key": "1565145255", "hash": 1565145255, "en": "Unlimited", "zh": "无限"}
+{"key": "1633372227", "hash": 1633372227, "en": "Unlimited Fuel", "zh": "无限燃料"}
+{"key": "566681245", "hash": 566681245, "en": "Unlink from: ", "zh": "断开连接从: "}
+{"key": "1207272546", "hash": 1207272546, "en": "Unload ", "zh": "卸下 "}
+{"key": "3016571440", "hash": 3016571440, "en": "Unload Warp Backdrop", "zh": "Unload Warp Backdrop"}
+{"key": "2102547760", "hash": 2102547760, "en": "Unload {0}", "zh": "Unload {0}"}
+{"key": "3256252287", "hash": 3256252287, "en": "UnloadAsteroids", "zh": "UnloadAsteroids"}
+{"key": "1377210039", "hash": 1377210039, "en": "UnlockExplorerNote called with index: {0}", "zh": "UnlockExplorerNote called with index: {0}"}
+{"key": "2923912025", "hash": 2923912025, "en": "Unlocking", "zh": "Unlocking"}
+{"key": "2909657763", "hash": 2909657763, "en": "UnpauseTimer", "zh": "UnpauseTimer"}
+{"key": "3847975210", "hash": 3847975210, "en": "UnriddenEndIceState", "zh": "UnriddenEndIceState"}
+{"key": "3088709411", "hash": 3088709411, "en": "UnstasisRegenSpikes", "zh": "UnstasisRegenSpikes"}
+{"key": "1577236153", "hash": 1577236153, "en": "Up Vector has not passed attach from ground dot :: ", "zh": "Up Vector has not passed attach from ground dot :: "}
+{"key": "2471865695", "hash": 2471865695, "en": "Update Indicators", "zh": "Update Indicators"}
+{"key": "3829573680", "hash": 3829573680, "en": "Update Lights", "zh": "Update Lights"}
+{"key": "2876543290", "hash": 2876543290, "en": "Update Location", "zh": "Update Location"}
+{"key": "3711170500", "hash": 3711170500, "en": "Update Mate Boost On Timer", "zh": "Update Mate Boost On Timer"}
+{"key": "4291735412", "hash": 4291735412, "en": "Update Radar", "zh": "Update Radar"}
+{"key": "1015364792", "hash": 1015364792, "en": "Update Ranks", "zh": "更新排名"}
+{"key": "1758591684", "hash": 1758591684, "en": "Update Shared Target Location", "zh": "Update Shared Target Location"}
+{"key": "3173018928", "hash": 3173018928, "en": "Update Whether Deactivate VFX Should Be Seen By Rider", "zh": "Update Whether Deactivate VFX Should Be Seen By Rider"}
+{"key": "921071397", "hash": 921071397, "en": "UpdateAimedActors", "zh": "UpdateAimedActors"}
+{"key": "3842377458", "hash": 3842377458, "en": "UpdateAllJumpRotation", "zh": "UpdateAllJumpRotation"}
+{"key": "181821017", "hash": 181821017, "en": "UpdateAmmoChanges", "zh": "UpdateAmmoChanges"}
+{"key": "1371315379", "hash": 1371315379, "en": "UpdateAreaVisualsVisibility", "zh": "UpdateAreaVisualsVisibility"}
+{"key": "1470359231", "hash": 1470359231, "en": "UpdateAreaVisualsVisibilityEvent", "zh": "UpdateAreaVisualsVisibilityEvent"}
+{"key": "3192816169", "hash": 3192816169, "en": "UpdateAttachedUberpounce", "zh": "UpdateAttachedUberpounce"}
+{"key": "632200269", "hash": 632200269, "en": "UpdateAttackDestOffset", "zh": "UpdateAttackDestOffset"}
+{"key": "3883092323", "hash": 3883092323, "en": "UpdateBabyRiding", "zh": "UpdateBabyRiding"}
+{"key": "4168627787", "hash": 4168627787, "en": "UpdateBackdrop", "zh": "UpdateBackdrop"}
+{"key": "1408505425", "hash": 1408505425, "en": "UpdateBait", "zh": "UpdateBait"}
+{"key": "901571762", "hash": 901571762, "en": "UpdateBeamVFX", "zh": "UpdateBeamVFX"}
+{"key": "2801460483", "hash": 2801460483, "en": "UpdateCrosshair", "zh": "UpdateCrosshair"}
+{"key": "448635546", "hash": 448635546, "en": "UpdateDayCycleManager", "zh": "UpdateDayCycleManager"}
+{"key": "1989467871", "hash": 1989467871, "en": "UpdateDoorInterp", "zh": "UpdateDoorInterp"}
+{"key": "1336582088", "hash": 1336582088, "en": "UpdateDynMats", "zh": "UpdateDynMats"}
+{"key": "3350051390", "hash": 3350051390, "en": "UpdateEffects", "zh": "UpdateEffects"}
+{"key": "1241028976", "hash": 1241028976, "en": "UpdateEnemyAggro", "zh": "UpdateEnemyAggro"}
+{"key": "2213478504", "hash": 2213478504, "en": "UpdateForcedTickSetting", "zh": "UpdateForcedTickSetting"}
+{"key": "1616897203", "hash": 1616897203, "en": "UpdateForgeCharging", "zh": "UpdateForgeCharging"}
+{"key": "1370750348", "hash": 1370750348, "en": "UpdateGauntletBuffDinos", "zh": "UpdateGauntletBuffDinos"}
+{"key": "2784180326", "hash": 2784180326, "en": "UpdateGrabAttackTPVOffset", "zh": "UpdateGrabAttackTPVOffset"}
+{"key": "1944611177", "hash": 1944611177, "en": "UpdateHasFruitInInventory", "zh": "UpdateHasFruitInInventory"}
+{"key": "704173949", "hash": 704173949, "en": "UpdateIdleSound", "zh": "UpdateIdleSound"}
+{"key": "2418103327", "hash": 2418103327, "en": "UpdateIntermissionBar", "zh": "UpdateIntermissionBar"}
+{"key": "1516858469", "hash": 1516858469, "en": "UpdateItemCount", "zh": "UpdateItemCount"}
+{"key": "1203258129", "hash": 1203258129, "en": "UpdateItemName", "zh": "UpdateItemName"}
+{"key": "3844539827", "hash": 3844539827, "en": "UpdateJumpCheck", "zh": "UpdateJumpCheck"}
+{"key": "131921064", "hash": 131921064, "en": "UpdateJumpRotation", "zh": "UpdateJumpRotation"}
+{"key": "182462240", "hash": 182462240, "en": "UpdateKeyColor", "zh": "UpdateKeyColor"}
+{"key": "2548387651", "hash": 2548387651, "en": "UpdateLEDs", "zh": "UpdateLEDs"}
+{"key": "677679683", "hash": 677679683, "en": "UpdateLadderHeight", "zh": "UpdateLadderHeight"}
+{"key": "413821619", "hash": 413821619, "en": "UpdateLaunchYaw", "zh": "UpdateLaunchYaw"}
+{"key": "2812002386", "hash": 2812002386, "en": "UpdateLocalTransform", "zh": "UpdateLocalTransform"}
+{"key": "275072468", "hash": 275072468, "en": "UpdateLoopingEvent", "zh": "UpdateLoopingEvent"}
+{"key": "737613091", "hash": 737613091, "en": "UpdateMaterials", "zh": "UpdateMaterials"}
+{"key": "2005044488", "hash": 2005044488, "en": "UpdateMelee TookDamage {0} Should Flee {1}", "zh": "UpdateMelee TookDamage {0} Should Flee {1}"}
+{"key": "1670425906", "hash": 1670425906, "en": "UpdateMeshRot", "zh": "UpdateMeshRot"}
+{"key": "2483673131", "hash": 2483673131, "en": "UpdateMissionDinos", "zh": "UpdateMissionDinos"}
+{"key": "3577226423", "hash": 3577226423, "en": "UpdateNaturalArmor", "zh": "UpdateNaturalArmor"}
+{"key": "1578483766", "hash": 1578483766, "en": "UpdateNearbyTargets", "zh": "UpdateNearbyTargets"}
+{"key": "2882098861", "hash": 2882098861, "en": "UpdatePack", "zh": "UpdatePack"}
+{"key": "2848557827", "hash": 2848557827, "en": "UpdatePositionErrorTolerance", "zh": "UpdatePositionErrorTolerance"}
+{"key": "1125047078", "hash": 1125047078, "en": "UpdatePounce", "zh": "UpdatePounce"}
+{"key": "1800319927", "hash": 1800319927, "en": "UpdateQuickTurn", "zh": "UpdateQuickTurn"}
+{"key": "1560135231", "hash": 1560135231, "en": "UpdateSaddlePhysics", "zh": "UpdateSaddlePhysics"}
+{"key": "141981404", "hash": 141981404, "en": "UpdateScoutVisionBuff", "zh": "UpdateScoutVisionBuff"}
+{"key": "3560505329", "hash": 3560505329, "en": "UpdateSeekEgg", "zh": "UpdateSeekEgg"}
+{"key": "764970150", "hash": 764970150, "en": "UpdateShieldInterp", "zh": "UpdateShieldInterp"}
+{"key": "1022546851", "hash": 1022546851, "en": "UpdateShieldOpacity", "zh": "UpdateShieldOpacity"}
+{"key": "3005761375", "hash": 3005761375, "en": "UpdateSniffedTargets", "zh": "UpdateSniffedTargets"}
+{"key": "3281893658", "hash": 3281893658, "en": "UpdateStatusValues", "zh": "UpdateStatusValues"}
+{"key": "948415492", "hash": 948415492, "en": "UpdateSublevels", "zh": "UpdateSublevels"}
+{"key": "3759517636", "hash": 3759517636, "en": "UpdateTargetImpactVFX", "zh": "UpdateTargetImpactVFX"}
+{"key": "404153520", "hash": 404153520, "en": "UpdateTetherAfterLoad", "zh": "UpdateTetherAfterLoad"}
+{"key": "3122249486", "hash": 3122249486, "en": "UpdateTimingAndScalars", "zh": "UpdateTimingAndScalars"}
+{"key": "4266479603", "hash": 4266479603, "en": "UpdateUberPounceTargeting", "zh": "UpdateUberPounceTargeting"}
+{"key": "2495089428", "hash": 2495089428, "en": "UpdateUberpounce", "zh": "UpdateUberpounce"}
+{"key": "201495309", "hash": 201495309, "en": "UpdateUndergroundMesh", "zh": "UpdateUndergroundMesh"}
+{"key": "2804201468", "hash": 2804201468, "en": "UpdateVis {0} {1} {2}", "zh": "UpdateVis {0} {1} {2}"}
+{"key": "431455951", "hash": 431455951, "en": "UpdateVisibilityAfterUnstasis", "zh": "UpdateVisibilityAfterUnstasis"}
+{"key": "1396151973", "hash": 1396151973, "en": "UpdateVisuals", "zh": "UpdateVisuals"}
+{"key": "398177937", "hash": 398177937, "en": "UpdateWaterLine", "zh": "UpdateWaterLine"}
+{"key": "1832135007", "hash": 1832135007, "en": "UpdateWaterVisuals", "zh": "UpdateWaterVisuals"}
+{"key": "2691038175", "hash": 2691038175, "en": "UpdateWormsState", "zh": "UpdateWormsState"}
+{"key": "2544512943", "hash": 2544512943, "en": "Updating", "zh": "Updating"}
+{"key": "2164899861", "hash": 2164899861, "en": "Use Control Rot: ", "zh": "Use Control Rot: "}
+{"key": "4174764010", "hash": 4174764010, "en": "Use Element near Ferox to tame {0}", "zh": "在猿狐附近使用能量元素以驯养 {0}"}
+{"key": "4224139950", "hash": 4224139950, "en": "Use Mutagel", "zh": "使用诱变凝胶"}
+{"key": "1916502996", "hash": 1916502996, "en": "Use Mutagen In Last Slot To Tame", "zh": "使用最右侧物品栏上的诱变剂以驯服"}
+{"key": "573623222", "hash": 573623222, "en": "Use Night Vision", "zh": "打开夜视"}
+{"key": "4191406496", "hash": 4191406496, "en": "UseFjordurTraversalBuff", "zh": "UseFjordurTraversalBuff"}
+{"key": "2273454234", "hash": 2273454234, "en": "UsingColor", "zh": "UsingColor"}
+{"key": "472313117", "hash": 472313117, "en": "UsingColorizedColor", "zh": "UsingColorizedColor"}
+{"key": "1144260841", "hash": 1144260841, "en": "UsingColorizedColor{0}", "zh": "UsingColorizedColor{0}"}
+{"key": "1759934716", "hash": 1759934716, "en": "UsingColor{0}", "zh": "UsingColor{0}"}
+{"key": "3245782137", "hash": 3245782137, "en": "UsingFallback: ", "zh": "UsingFallback: "}
+{"key": "4275176322", "hash": 4275176322, "en": "UsingFallback::", "zh": "UsingFallback::"}
+{"key": "2758238887", "hash": 2758238887, "en": "VALID AI SPAWN ATTACH POINT FOUND", "zh": "发现有效AI刷新点"}
+{"key": "1503974493", "hash": 1503974493, "en": "VALID LINKED DEDI-STORAGE:", "zh": "VALID LINKED DEDI-STORAGE:"}
+{"key": "1977570445", "hash": 1977570445, "en": "VOPlayingTick", "zh": "VOPlayingTick"}
+{"key": "530735622", "hash": 530735622, "en": "VR ", "zh": "VR "}
+{"key": "1078970558", "hash": 1078970558, "en": "VR Boss Replicated", "zh": "主宰者已再生"}
+{"key": "1771987083", "hash": 1771987083, "en": "VRBattleCosmeticsManager StartVRBattleCalled!", "zh": "VRBattleCosmeticsManager StartVRBattleCalled!"}
+{"key": "2203563708", "hash": 2203563708, "en": "VRBattle_MatineeActor StartVRBattle called!", "zh": "VRBattle_MatineeActor StartVRBattle called!"}
+{"key": "4074927486", "hash": 4074927486, "en": "VRMainBoss Advancing To Attack State: ", "zh": "主宰者进入攻击状态: "}
+{"key": "1253391872", "hash": 1253391872, "en": "VRMainBoss Canceling Taunt!", "zh": "VRMainBoss Canceling Taunt!"}
+{"key": "2109249374", "hash": 2109249374, "en": "VRMainBoss Playing Taunt!", "zh": "VRMainBoss Playing Taunt!"}
+{"key": "2506174638", "hash": 2506174638, "en": "Valid Found", "zh": "Valid Found"}
+{"key": "2512523854", "hash": 2512523854, "en": "Valid Placer", "zh": "Valid Placer"}
+{"key": "1404976642", "hash": 1404976642, "en": "Valid in inventory!", "zh": "Valid in inventory!"}
+{"key": "570531908", "hash": 570531908, "en": "Valid {0} Distance {1}", "zh": "Valid {0} Distance {1}"}
+{"key": "762557524", "hash": 762557524, "en": "Validating bio grapple target... [Valid: ", "zh": "Validating bio grapple target... [Valid: "}
+{"key": "3664837013", "hash": 3664837013, "en": "Validation complete! [Pullable char: ", "zh": "Validation complete! [Pullable char: "}
+{"key": "2380859221", "hash": 2380859221, "en": "Validation failed! (Invalid hit struct)", "zh": "Validation failed! (Invalid hit struct)"}
+{"key": "1270986937", "hash": 1270986937, "en": "Validation failed! (No spider buff)", "zh": "Validation failed! (No spider buff)"}
+{"key": "3759942025", "hash": 3759942025, "en": "Vanishes into the shadows by night or while roosting.", "zh": "在夜间或栖息时消失在阴影中。"}
+{"key": "112012031", "hash": 112012031, "en": "Vec {0} Dot {1}", "zh": "Vec {0} Dot {1}"}
+{"key": "3171450544", "hash": 3171450544, "en": "Velocity :: ", "zh": "Velocity :: "}
+{"key": "2743214852", "hash": 2743214852, "en": "Velocity too high) :: ", "zh": "速度太高):: "}
+{"key": "1949316097", "hash": 1949316097, "en": "Velocity: ", "zh": "速度："}
+{"key": "1680748166", "hash": 1680748166, "en": "VerifyActivation", "zh": "VerifyActivation"}
+{"key": "2392110894", "hash": 2392110894, "en": "VerifyActiveCamera", "zh": "VerifyActiveCamera"}
+{"key": "3943970757", "hash": 3943970757, "en": "VerifyCameraList", "zh": "VerifyCameraList"}
+{"key": "4081691670", "hash": 4081691670, "en": "VerifyConsoleData", "zh": "VerifyConsoleData"}
+{"key": "1030695539", "hash": 1030695539, "en": "VerifyEscape", "zh": "VerifyEscape"}
+{"key": "1757040453", "hash": 1757040453, "en": "VerifyPossessingSurvivor", "zh": "VerifyPossessingSurvivor"}
+{"key": "720860376", "hash": 720860376, "en": "VerifyPossession", "zh": "VerifyPossession"}
+{"key": "1222309511", "hash": 1222309511, "en": "VerifySeasonPass", "zh": "VerifySeasonPass"}
+{"key": "2450397291", "hash": 2450397291, "en": "View Harvesting Levels      ", "zh": "查看采集等级        "}
+{"key": "3174007952", "hash": 3174007952, "en": "ViewLocation", "zh": "ViewLocation"}
+{"key": "61938817", "hash": 61938817, "en": "VolcanoInterval", "zh": "VolcanoInterval"}
+{"key": "3650318784", "hash": 3650318784, "en": "Volume: ", "zh": "Volume: "}
+{"key": "6341096", "hash": 6341096, "en": "WAIT", "zh": "WAIT"}
+{"key": "3277869616", "hash": 3277869616, "en": "WARNING :: FORWARD INPUT QUEUE FULL!!", "zh": "WARNING :: FORWARD INPUT QUEUE FULL!!"}
+{"key": "3193818270", "hash": 3193818270, "en": "WARNING :: RIGHT INPUT QUEUE FULL!!", "zh": "WARNING :: RIGHT INPUT QUEUE FULL!!"}
+{"key": "4160790401", "hash": 4160790401, "en": "WATER SINKING", "zh": "潜水模式"}
+{"key": "4117941755", "hash": 4117941755, "en": "WATER WALK START: ", "zh": "WATER WALK START: "}
+{"key": "3857536509", "hash": 3857536509, "en": "WE STUCK, JUMPPPPPPPPPPPPPPP!", "zh": "WE STUCK, JUMPPPPPPPPPPPPPPP!"}
+{"key": "268769615", "hash": 268769615, "en": "WEB SHOOTYBANG :: ", "zh": "WEB SHOOTYBANG :: "}
+{"key": "2535485306", "hash": 2535485306, "en": "WEB SHOOTYBANG: FAILURE", "zh": "WEB SHOOTYBANG: FAILURE"}
+{"key": "4048516228", "hash": 4048516228, "en": "WEB SHOOTYBANG: SUCCESS", "zh": "WEB SHOOTYBANG: SUCCESS"}
+{"key": "656548169", "hash": 656548169, "en": "WEB TETHER AUTO BREAK :: ", "zh": "WEB TETHER AUTO BREAK :: "}
+{"key": "104870487", "hash": 104870487, "en": "WEB TETHER BROKEN :: ", "zh": "WEB TETHER BROKEN :: "}
+{"key": "3222422428", "hash": 3222422428, "en": "Wait {0} Seconds before reactivating Commander Mode", "zh": "重新激活指挥官模式前请先等待{0}秒"}
+{"key": "2700351533", "hash": 2700351533, "en": "Wait {0} to pet", "zh": "等待{0}来抚摸"}
+{"key": "1168822405", "hash": 1168822405, "en": "WaitForClient", "zh": "WaitForClient"}
+{"key": "3491620568", "hash": 3491620568, "en": "WaitingForClient", "zh": "WaitingForClient"}
+{"key": "2614152944", "hash": 2614152944, "en": "Wake Up", "zh": "唤醒"}
+{"key": "669983583", "hash": 669983583, "en": "WakeUpCharacter", "zh": "WakeUpCharacter"}
+{"key": "725052559", "hash": 725052559, "en": "WakeupCheck", "zh": "WakeupCheck"}
+{"key": "3203326283", "hash": 3203326283, "en": "Wall Stick Trace Hit Angle", "zh": "Wall Stick Trace Hit Angle"}
+{"key": "2448522609", "hash": 2448522609, "en": "Wander Dist {0}", "zh": "Wander Dist {0}"}
+{"key": "922176402", "hash": 922176402, "en": "Want To EXE:  ", "zh": "Want To EXE:  "}
+{"key": "3393237799", "hash": 3393237799, "en": "Want To Reverse:  ", "zh": "Want To Reverse:  "}
+{"key": "3905464793", "hash": 3905464793, "en": "Warming up...", "zh": "正在变暖……"}
+{"key": "1693071198", "hash": 1693071198, "en": "Warning! No Battle Group Specified! Using Default!", "zh": "警告！未指定战斗小组！将使用默认值！"}
+{"key": "1536827986", "hash": 1536827986, "en": "Warning: Low Fuel - Disconnect Imminent", "zh": "警告：燃料不足，即将离线"}
+{"key": "844307300", "hash": 844307300, "en": "Warning: Low {0} remaining.", "zh": "警告：{0} 即将耗尽。"}
+{"key": "4291266865", "hash": 4291266865, "en": "Warning: Nearing {0} operational range. Proceeding will result in a disconnect.", "zh": "警告：接近 {0} 的最大工作距离。继续远离将导致系统离线。"}
+{"key": "2100379788", "hash": 2100379788, "en": "Warning: no control scheme set up", "zh": "Warning: no control scheme set up"}
+{"key": "570681084", "hash": 570681084, "en": "Warning: only use 1 control scheme bool", "zh": "Warning: only use 1 control scheme bool"}
+{"key": "332261645", "hash": 332261645, "en": "Warp Warmup Complete", "zh": "Warp Warmup Complete"}
+{"key": "3756776828", "hash": 3756776828, "en": "WarpWarmUpComplete", "zh": "WarpWarmUpComplete"}
+{"key": "197578432", "hash": 197578432, "en": "Warptube", "zh": "Warptube"}
+{"key": "1961651921", "hash": 1961651921, "en": "Water ", "zh": "水 "}
+{"key": "353332434", "hash": 353332434, "en": "Water: ", "zh": "水： "}
+{"key": "1606946766", "hash": 1606946766, "en": "Wave ", "zh": "波数 "}
+{"key": "3612638494", "hash": 3612638494, "en": "Wave Complete +{1} ({2} + Time Bonus {3})", "zh": "完成这波任务 +{1} ({2} + 时间奖励加成 {3})"}
+{"key": "3644894903", "hash": 3644894903, "en": "Wave Hit {0}", "zh": "Wave Hit {0}"}
+{"key": "1301289457", "hash": 1301289457, "en": "Wave {wave}", "zh": "第{wave}波"}
+{"key": "4120704721", "hash": 4120704721, "en": "We're not a baryonyx", "zh": "We're not a baryonyx"}
+{"key": "408435050", "hash": 408435050, "en": "Weapon Durability: ", "zh": "     武器耐久: "}
+{"key": "2351025793", "hash": 2351025793, "en": "WeaponFired", "zh": "WeaponFired"}
+{"key": "3290762510", "hash": 3290762510, "en": "Web below auto-detach length / Outlived web lifetime / Grappled char hard attached", "zh": "Web below auto-detach length / Outlived web lifetime / Grappled char hard attached"}
+{"key": "3350315", "hash": 3350315, "en": "Web trace valid, tracing for special blockers (-WorldGeometry-) [Special blockers found: ", "zh": "Web trace valid, tracing for special blockers (-WorldGeometry-) [Special blockers found: "}
+{"key": "4097488862", "hash": 4097488862, "en": "Weight {2}  HasLOSFromBelow {1}", "zh": "Weight {2}  HasLOSFromBelow {1}"}
+{"key": "1837582152", "hash": 1837582152, "en": "Welcome back", "zh": "欢迎回来"}
+{"key": "106861954", "hash": 106861954, "en": "Wild ", "zh": "野生 "}
+{"key": "386403565", "hash": 386403565, "en": "Wild Dino Deactivate", "zh": "Wild Dino Deactivate"}
+{"key": "487161937", "hash": 487161937, "en": "Wild Dinos", "zh": "野生恐龙"}
+{"key": "3339693636", "hash": 3339693636, "en": "Wild Dinos {0}", "zh": "野生恐龙 {0}"}
+{"key": "2361788789", "hash": 2361788789, "en": "Wild Shot Cooldown", "zh": "Wild Shot Cooldown"}
+{"key": "292678189", "hash": 292678189, "en": "WildLookForCorpses", "zh": "WildLookForCorpses"}
+{"key": "3855520923", "hash": 3855520923, "en": "WindGust180End", "zh": "WindGust180End"}
+{"key": "3996351033", "hash": 3996351033, "en": "WindGust180Tick", "zh": "WindGust180Tick"}
+{"key": "657346948", "hash": 657346948, "en": "Windows", "zh": "Windows"}
+{"key": "3858183598", "hash": 3858183598, "en": "WingSocketLeft", "zh": "WingSocketLeft"}
+{"key": "792566678", "hash": 792566678, "en": "WingSocketRight", "zh": "WingSocketRight"}
+{"key": "2860325556", "hash": 2860325556, "en": "WithQuality", "zh": "WithQuality"}
+{"key": "4210937012", "hash": 4210937012, "en": "Withdraw 1", "zh": "取出 1"}
+{"key": "665851302", "hash": 665851302, "en": "Withdraw 10", "zh": "取出 10"}
+{"key": "1973378019", "hash": 1973378019, "en": "Withdraw 5", "zh": "取出 5"}
+{"key": "1172836508", "hash": 1172836508, "en": "Withdraw Stack", "zh": "取出一格"}
+{"key": "2369189000", "hash": 2369189000, "en": "X {0} Y {1}", "zh": "X {0} Y {1}"}
+{"key": "4037742451", "hash": 4037742451, "en": "X:  ", "zh": "X:  "}
+{"key": "906355937", "hash": 906355937, "en": "XRay: Disabled", "zh": "X射线：已禁用"}
+{"key": "946444485", "hash": 946444485, "en": "XRay: Enabled", "zh": "X射线：已启用"}
+{"key": "2387537922", "hash": 2387537922, "en": "XboxOne", "zh": "XboxOne"}
+{"key": "1563575813", "hash": 1563575813, "en": "YEAH, WE'RE HERE, should stop = ", "zh": "YEAH, WE'RE HERE, should stop = "}
+{"key": "2844480449", "hash": 2844480449, "en": "YawOverride: ", "zh": "YawOverride: "}
+{"key": "2541418900", "hash": 2541418900, "en": "You Cannot Bury Here!", "zh": "无法在这里钻地！"}
+{"key": "3856641474", "hash": 3856641474, "en": "You activated a {1} floor plate", "zh": "你触发了一个 {1} 地板"}
+{"key": "4106306789", "hash": 4106306789, "en": "You are being targeted by a Flock!", "zh": "你被兽群盯上了！"}
+{"key": "2039791257", "hash": 2039791257, "en": "You collected a {1} key", "zh": "你已经收集了一个 {1} 钥匙"}
+{"key": "1676916380", "hash": 1676916380, "en": "You froze ", "zh": "你冷藏了 "}
+{"key": "2670217155", "hash": 2670217155, "en": "You killed a {1} {2}", "zh": "你杀死了一只 {1} {2}"}
+{"key": "1462579226", "hash": 1462579226, "en": "You killed {num} dinos!", "zh": "你杀死了 {num} 个恐龙！"}
+{"key": "2325514673", "hash": 2325514673, "en": "You must be in a Tribe to claim!", "zh": "你必须加入一个部落才能认领！"}
+{"key": "2164861550", "hash": 2164861550, "en": "You must be under the effects of an insulating soup to tame.", "zh": "你必须在保温汤的作用下才能驯服"}
+{"key": "2465996152", "hash": 2465996152, "en": "You were dismounted by Flocks!", "zh": "你被兽群解除了骑乘状态！"}
+{"key": "33443389", "hash": 33443389, "en": "You're igniting quickly! {1}%", "zh": "你身上火势迅速蔓延! {1}%"}
+{"key": "1595545643", "hash": 1595545643, "en": "You've been rewarded a Fenrir!", "zh": "你被奖励了一只芬里尔！"}
+{"key": "611103653", "hash": 611103653, "en": "YouCaught", "zh": "YouCaught"}
+{"key": "3469683201", "hash": 3469683201, "en": "Your  ", "zh": "你的 "}
+{"key": "440802547", "hash": 440802547, "en": null, "zh": "你的恐龙无法听从你的命令！"}
+{"key": "1783810775", "hash": 1783810775, "en": null, "zh": "你的恐龙被惊吓并且不受控制！"}
+{"key": "2323349392", "hash": 2323349392, "en": "Zip Gas", "zh": "滑索燃料"}
+{"key": "2835252467", "hash": 2835252467, "en": "Zipline blocked!", "zh": "滑索被阻挡了！"}
+{"key": "1048971356", "hash": 1048971356, "en": "ZiplineJumpNoti passed", "zh": "ZiplineJumpNoti passed"}
+{"key": "1028151231", "hash": 1028151231, "en": "[", "zh": "["}
+{"key": "2355346434", "hash": 2355346434, "en": "[Alert Settings]", "zh": "[警报设置]"}
+{"key": "59669769", "hash": 59669769, "en": "[Allow to use]", "zh": "[允许使用]"}
+{"key": "4082157016", "hash": 4082157016, "en": "[Back]", "zh": "[返回]"}
+{"key": "340075354", "hash": 340075354, "en": "[CHECKPOINT] ", "zh": "[CHECKPOINT] "}
+{"key": "2252364868", "hash": 2252364868, "en": "[Change Alert Targeting Mode From: {currentMode}]", "zh": "[修改警报目标模式: {currentMode}]"}
+{"key": "141832369", "hash": 141832369, "en": "[Change Light Intensity From: ", "zh": "[调整光照强度: "}
+{"key": "218015099", "hash": 218015099, "en": "[Consume Level Up to Improve Scouting]", "zh": "[消耗升级点数以强化侦察]"}
+{"key": "1318593024", "hash": 1318593024, "en": "[DEBUG MODE]", "zh": "[DEBUG MODE]"}
+{"key": "1558685669", "hash": 1558685669, "en": "[Fish Spawn Area] TriggerKey = ", "zh": "[Fish Spawn Area] TriggerKey = "}
+{"key": "1763142513", "hash": 1763142513, "en": "[Has Engram]", "zh": "[已解锁印痕]"}
+{"key": "3012881634", "hash": 3012881634, "en": "[Hit component: ", "zh": "[Hit component: "}
+{"key": "4078849840", "hash": 4078849840, "en": "[Hold for Options]", "zh": "[长按获取更多选项]"}
+{"key": "2338231969", "hash": 2338231969, "en": "[Horde Dino Spawner] TriggerKey = ", "zh": "[Horde Dino Spawner] TriggerKey = "}
+{"key": "1397151687", "hash": 1397151687, "en": "[Locations]", "zh": "[目的地]"}
+{"key": "766379304", "hash": 766379304, "en": "[No Engram]]", "zh": "[没有解锁印痕]"}
+{"key": "1878238749", "hash": 1878238749, "en": "[Not allow to use]", "zh": "[不允许使用]"}
+{"key": "2082265373", "hash": 2082265373, "en": "[POWER UP] ", "zh": "[POWER UP] "}
+{"key": "1108220672", "hash": 1108220672, "en": "[Packed] Forward: ", "zh": "[Packed] Forward: "}
+{"key": "184368752", "hash": 184368752, "en": "[Radius Options]", "zh": "[半径设置]"}
+{"key": "2933985338", "hash": 2933985338, "en": "[Scout - Range {range} - Recharge Time {recharge} sec]", "zh": "[侦查-范围 {range} - 冷却时间 {recharge} 秒]"}
+{"key": "1530687921", "hash": 1530687921, "en": "[Server: ", "zh": "[服务器: "}
+{"key": "2602208461", "hash": 2602208461, "en": "[Set Creature Targeting Level Range]", "zh": "[设置要攻击的目标生物等级范围]"}
+{"key": "1445336446", "hash": 1445336446, "en": "[Set Maximum Creature Target Level", "zh": "[设置目标生物的最高等级"}
+{"key": "671885535", "hash": 671885535, "en": "[Set Minimum Creature Target Level", "zh": "[设置目标生物的最低等级"}
+{"key": "1787648046", "hash": 1787648046, "en": "[Set Targeting Options]", "zh": "[设置攻击目标]"}
+{"key": "3412555414", "hash": 3412555414, "en": "[Targeting: Add Nearby Creature Classes to Exclude]", "zh": "[攻击目标：添加附近恐龙到例外名单中]"}
+{"key": "1192920950", "hash": 1192920950, "en": "[Targeting: Add Nearby Creature Classes to Include]", "zh": "[攻击目标：添加附近恐龙到包含名单中]"}
+{"key": "3466154430", "hash": 3466154430, "en": "[Targeting: Remove Creature Classes to Exclude]", "zh": "[攻击目标：从例外名单中移除恐龙]"}
+{"key": "1122279518", "hash": 1122279518, "en": "[Targeting: Remove Creature Classes to Include]", "zh": "[攻击目标：从包含名单中移除恐龙]"}
+{"key": "3892336865", "hash": 3892336865, "en": "[Tribe Logging Requires PIN Set and a Tribe]", "zh": "[使用部落日志功能需要设置密码并加入部落]"}
+{"key": "4040619062", "hash": 4040619062, "en": "[Unpacked] Forward: ", "zh": "[Unpacked] Forward: "}
+{"key": "1858235386", "hash": 1858235386, "en": "[for inventory check] ", "zh": "[for inventory check] "}
+{"key": "3685440887", "hash": 3685440887, "en": "[not for inventory check]", "zh": "[not for inventory check]"}
+{"key": "3611242806", "hash": 3611242806, "en": "[{PassengerNum}]: Saved Forward Axis: {ForwardInput} || Saved Right Axis: {RightInput}", "zh": "[{PassengerNum}]: Saved Forward Axis: {ForwardInput} || Saved Right Axis: {RightInput}"}
+{"key": "2547916635", "hash": 2547916635, "en": "[{number}] {Distance}m - {BaseString}", "zh": "[{number}] {Distance}米 - {BaseString}"}
+{"key": "2842206065", "hash": 2842206065, "en": "[{socket}: {dot} -> {intensity}]", "zh": "[{socket}: {dot} -> {intensity}]"}
+{"key": "3159538128", "hash": 3159538128, "en": "\\n", "zh": "\\n"}
+{"key": "4179932224", "hash": 4179932224, "en": "\\n<RichColor Color=\"1, 1, 0, 1\">Chibi-Dino Level-Ups: {0}, Max Level: +{0} -- Get a Chibi-Dino to Level {1} to advance!</>", "zh": "\\n<RichColor Color=\"1, 1, 0, 1\">恐龙宝宝等级：{0}，最高等级上限：+{0} -- 将一只恐龙宝宝升到 {1} 级以提高！</>"}
+{"key": "2477486458", "hash": 2477486458, "en": "\\n<RichColor Color=\"1, 1, 0, 1\">Find 100 Runes for +5 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 0, 1\">找到 100 处符文来 +5 最高等级上限</>"}
+{"key": "4224271480", "hash": 4224271480, "en": "\\n<RichColor Color=\"1, 1, 0, 1\">Find 200 Runes for +5 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 0, 1\">找到 200 处符文来 +5 最高等级上限</>"}
+{"key": "2841899257", "hash": 2841899257, "en": "\\n<RichColor Color=\"1, 1, 0, 1\">Find all Explorer Notes for +10 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 0, 1\">找到所有探险者笔记来 +10 最高等级上限</>"}
+{"key": "4152320806", "hash": 4152320806, "en": "\\n<RichColor Color=\"1, 1, 1, 1\">100 Runes Found +5 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 1, 1\">100 处符文已找到 +5 最高等级上限</>"}
+{"key": "2743041139", "hash": 2743041139, "en": "\\n<RichColor Color=\"1, 1, 1, 1\">200 Runes Found +5 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 1, 1\">200 处符文已找到 +5 最高等级上限</>"}
+{"key": "663342298", "hash": 663342298, "en": "\\n<RichColor Color=\"1, 1, 1, 1\">All Explorer Notes Found +10 Max Levels</>", "zh": "\\n<RichColor Color=\"1, 1, 1, 1\">所有探险者笔记已找到 +10 最高等级上限</>"}
+{"key": "3609226380", "hash": 3609226380, "en": "\\n<RichColor Color=\"1, 1, 1, 1\">Chibi-Dino Level-Ups: {0}, Max Level: +{0} -- You've reached maximum Chibi-Levels!</>", "zh": "\\n<RichColor Color=\"1, 1, 1, 1\">恐龙宝宝等级：{0}，最高等级上限：+{0} -- 恐龙宝宝已到最高等级！</>"}
+{"key": "2614331734", "hash": 2614331734, "en": "\\n\\n", "zh": "\\n\\n"}
+{"key": "404949091", "hash": 404949091, "en": "]", "zh": "]"}
+{"key": "187930176", "hash": 187930176, "en": "] ", "zh": "] "}
+{"key": "832885632", "hash": 832885632, "en": "] :: ", "zh": "] :: "}
+{"key": "542521640", "hash": 542521640, "en": "] [At location: ", "zh": "] [At location: "}
+{"key": "1109435453", "hash": 1109435453, "en": "] [Hit component:  ", "zh": "] [Hit component:  "}
+{"key": "1832811782", "hash": 1832811782, "en": "]: ", "zh": "]: "}
+{"key": "2989146344", "hash": 2989146344, "en": "_", "zh": "_"}
+{"key": "420464290", "hash": 420464290, "en": "_0", "zh": "_0"}
+{"key": "1619380688", "hash": 1619380688, "en": "_C", "zh": "_C"}
+{"key": "21420520", "hash": 21420520, "en": "_C_", "zh": "_C_"}
+{"key": "2931320520", "hash": 2931320520, "en": "_Raised", "zh": "_Raised"}
+{"key": "2732478330", "hash": 2732478330, "en": "a", "zh": "a"}
+{"key": "3646017650", "hash": 3646017650, "en": "a ", "zh": "a "}
+{"key": "988234195", "hash": 988234195, "en": "a   ", "zh": "a   "}
+{"key": "2591234291", "hash": 2591234291, "en": "a friendly survivor", "zh": "一名友方生存者"}
+{"key": "2606292574", "hash": 2606292574, "en": "a wild dino", "zh": "一只野生恐龙"}
+{"key": "1475991115", "hash": 1475991115, "en": "aaa", "zh": "aaa"}
+{"key": "1435950384", "hash": 1435950384, "en": "accurate", "zh": "accurate"}
+{"key": "1914402459", "hash": 1914402459, "en": "act", "zh": "act"}
+{"key": "249540151", "hash": 249540151, "en": "actor rot  c", "zh": "actor rot  c"}
+{"key": "2935443213", "hash": 2935443213, "en": "actor rot a", "zh": "actor rot a"}
+{"key": "3158499555", "hash": 3158499555, "en": "actor rot b", "zh": "actor rot b"}
+{"key": "2788358168", "hash": 2788358168, "en": "afterkeytext", "zh": "afterkeytext"}
+{"key": "1248833466", "hash": 1248833466, "en": "air friction velocity set to", "zh": "air friction velocity set to"}
+{"key": "2023209473", "hash": 2023209473, "en": "all Big Spacebar Leap histop stuff ended", "zh": "all Big Spacebar Leap histop stuff ended"}
+{"key": "3562055698", "hash": 3562055698, "en": "all missions completed on minimum {1} difficulty and {2} Mutagen", "zh": "所有任务均以{1}难度完成并且放入{2}个诱变剂"}
+{"key": "3034664826", "hash": 3034664826, "en": "allowed to unroll", "zh": "allowed to unroll"}
+{"key": "1585457072", "hash": 1585457072, "en": "amount set 0", "zh": "amount set 0"}
+{"key": "2029391385", "hash": 2029391385, "en": "amount set to", "zh": "amount set to"}
+{"key": "2743425187", "hash": 2743425187, "en": "an enemy survivor", "zh": "一名敌方生存者"}
+{"key": "2880609083", "hash": 2880609083, "en": "ang", "zh": "ang"}
+{"key": "1471814940", "hash": 1471814940, "en": "array length ", "zh": "array length "}
+{"key": "104054969", "hash": 104054969, "en": "attack index ", "zh": "attack index "}
+{"key": "2551886365", "hash": 2551886365, "en": "attempting to feed with fish of weight ", "zh": "attempting to feed with fish of weight "}
+{"key": "3415481071", "hash": 3415481071, "en": "auto deactivate", "zh": "自动关闭"}
+{"key": "3584941255", "hash": 3584941255, "en": "auto_detatch_dot", "zh": "auto_detatch_dot"}
+{"key": "2959859860", "hash": 2959859860, "en": "b", "zh": "b"}
+{"key": "1474221969", "hash": 1474221969, "en": "b ", "zh": "b "}
+{"key": "670466696", "hash": 670466696, "en": "backup cancel timer", "zh": "backup cancel timer"}
+{"key": "3302350081", "hash": 3302350081, "en": "base affinity add amount", "zh": "base affinity add amount"}
+{"key": "4240753129", "hash": 4240753129, "en": "beforekeytext", "zh": "beforekeytext"}
+{"key": "3253223346", "hash": 3253223346, "en": "begin aerial boosting", "zh": "begin aerial boosting"}
+{"key": "1137566386", "hash": 1137566386, "en": "begin hitstop", "zh": "begin hitstop"}
+{"key": "2147628351", "hash": 2147628351, "en": "blueprint can rider attack is false", "zh": "blueprint can rider attack is false"}
+{"key": "3877700482", "hash": 3877700482, "en": "bored in {0}", "zh": "bored in {0}"}
+{"key": "1405716937", "hash": 1405716937, "en": "boss", "zh": "首领"}
+{"key": "3618528431", "hash": 3618528431, "en": "bossdied", "zh": "bossdied"}
+{"key": "920260792", "hash": 920260792, "en": "br", "zh": "br"}
+{"key": "1411004706", "hash": 1411004706, "en": "brainslug begin play ", "zh": "brainslug begin play "}
+{"key": "3866760374", "hash": 3866760374, "en": "buff", "zh": "buff"}
+{"key": "2476927044", "hash": 2476927044, "en": "buff pinned", "zh": "buff pinned"}
+{"key": "2725789703", "hash": 2725789703, "en": "by a friendly dino", "zh": "一只友方恐龙"}
+{"key": "3288735364", "hash": 3288735364, "en": "by an enemy dino", "zh": "一只敌方恐龙"}
+{"key": "148342769", "hash": 148342769, "en": "c", "zh": "c"}
+{"key": "2608125711", "hash": 2608125711, "en": "c ", "zh": "c "}
+{"key": "2103293439", "hash": 2103293439, "en": "c  ", "zh": "c  "}
+{"key": "2225307345", "hash": 2225307345, "en": "camera", "zh": "camera[camera]"}
+{"key": "2474950580", "hash": 2474950580, "en": "can attack ", "zh": "can attack "}
+{"key": "1444775202", "hash": 1444775202, "en": "can attack index ", "zh": "can attack index "}
+{"key": "1310108916", "hash": 1310108916, "en": "can attack? ", "zh": "can attack? "}
+{"key": "2523203606", "hash": 2523203606, "en": "can rider attack index ", "zh": "can rider attack index "}
+{"key": "4079683880", "hash": 4079683880, "en": "canceled charge release, ", "zh": "canceled charge release, "}
+{"key": "2092689634", "hash": 2092689634, "en": "canceled charge release, no characters in array", "zh": "canceled charge release, no characters in array"}
+{"key": "3664544178", "hash": 3664544178, "en": "cannot use invalid owner", "zh": "cannot use invalid owner"}
+{"key": "2844364599", "hash": 2844364599, "en": "cannot use, server strider invalid", "zh": "cannot use, server strider invalid"}
